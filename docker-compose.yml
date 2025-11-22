@@ -1,0 +1,89 @@
+version: "3.8"
+
+services:
+  mongo:
+    image: mongo:6
+    container_name: mongo_db
+    restart: always
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongodb_data:/data/db
+    networks:
+      - retail_network
+    healthcheck:
+      test: echo 'db.runCommand("ping").ok' | mongosh localhost/test --quiet
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  zookeeper:
+    image: confluentinc/cp-zookeeper:7.3.3
+    ports:
+      - "2181:2181"
+    environment:
+      ZOOKEEPER_CLIENT_PORT: 2181
+    networks:
+      - retail_network
+
+  kafka:
+    image: confluentinc/cp-kafka:7.3.3
+    ports:
+      - "9092:9092"
+    depends_on:
+      - zookeeper
+    environment:
+      KAFKA_ZOOKEEPER_CONNECT: zookeeper:2181
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://localhost:9092
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+    networks:
+      - retail_network
+    healthcheck:
+      test: kafka-broker-api-versions.sh --bootstrap-server kafka:9092 || exit 1
+      interval: 10s
+      timeout: 5s
+      retries: 5
+  
+  grafana:
+    image: grafana/grafana:10.2.2
+    container_name: retail_grafana
+    ports:
+      - "3000:3000"
+    environment:
+      GF_SECURITY_ADMIN_PASSWORD: admin
+      GF_INSTALL_PLUGINS: grafana-clock-panel,grafana-simple-json-datasource
+    volumes:
+      - grafana_data:/var/lib/grafana
+      - ./config/grafana_datasource.yml:/etc/grafana/provisioning/datasources/datasource.yml
+    depends_on:
+      - clickhouse
+    networks:
+      - retail_network
+    healthcheck:
+      test: curl -f http://localhost:3000/api/health || exit 1
+      interval: 10s
+      timeout: 5s
+      retries: 5
+  
+  clickhouse:
+    image: clickhouse/clickhouse-server:23.12
+    container_name: pickcha_clickhouse
+    ports:
+      - "8123:8123"
+      - "9000:9000"
+    environment:
+      CLICKHOUSE_DB: retail
+      CLICKHOUSE_USER: default
+      CLICKHOUSE_PASSWORD: password
+    volumes:
+      - clickhouse_data:/var/lib/clickhouse
+    networks:
+      - retail_network
+    healthcheck:
+      test: wget --quiet --tries=1 --spider http://localhost:8123/ || exit 1
+      interval: 10s
+      timeout: 5s
+      retries: 5
+  
+volumes:
+  mongodb_data:

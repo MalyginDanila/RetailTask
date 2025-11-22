@@ -1,0 +1,39 @@
+{
+  "store_id": "store-005",
+  "store_name": "Большая Пикча — Магазин на пер. Придорожный",
+  "store_network": "Большая Пикча",
+  "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+  "type": "offline",
+  "categories": [
+    "🥖 Зерновые и хлебобулочные изделия",
+    "🥩 Мясо, рыба, яйца и бобовые",
+    "🥛 Молочные продукты",
+    "🍏 Фрукты и ягоды",
+    "🥦 Овощи и зелень"
+  ],
+  "manager": {
+    "name": "Кондратьева Прасковья Андреевна",
+    "phone": "+7 229 787 4090",
+    "email": "milovanpetrov@example.net"
+  },
+  "location": {
+    "country": "Россия",
+    "city": "д. Галич",
+    "street": "наб. 50 лет Октября",
+    "house": "1/9",
+    "postal_code": "945772",
+    "coordinates": {
+      "latitude": 41.8799765,
+      "longitude": 82.146576
+    }
+  },
+  "opening_hours": {
+    "mon_fri": "09:00-21:00",
+    "sat": "10:00-20:00",
+    "sun": "10:00-18:00"
+  },
+  "accepts_online_orders": true,
+  "delivery_available": true,
+  "warehouse_connected": false,
+  "last_inventory_date": "2025-08-27"
+}

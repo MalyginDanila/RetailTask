@@ -1,0 +1,80 @@
+{
+  "purchase_id": "ord-00017",
+  "customer": {
+    "customer_id": "cus-1044",
+    "first_name": "Афиноген",
+    "last_name": "Романова"
+  },
+  "store": {
+    "store_id": "store-011",
+    "store_name": "Большая Пикча — Магазин на ш. Советской Армии",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "д. Усть-Ишим",
+      "street": "ш. Троицкое",
+      "house": "276",
+      "postal_code": "091322",
+      "coordinates": {
+        "latitude": -16.0409895,
+        "longitude": -46.214567
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1008",
+      "name": "Помолчать",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 1,
+      "unit": "шт",
+      "price_per_unit": 112.76,
+      "total_price": 112.76,
+      "kbju": {
+        "calories": 214.0,
+        "protein": 19.3,
+        "fat": 11.1,
+        "carbohydrates": 22.5
+      },
+      "manufacturer": {
+        "name": "ОАО «Сорокин Воронов»",
+        "country": "Россия",
+        "website": "https://ip.ru",
+        "inn": "6330685907"
+      }
+    },
+    {
+      "product_id": "prd-1011",
+      "name": "Тесно",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 5,
+      "unit": "шт",
+      "price_per_unit": 294.57,
+      "total_price": 1472.85,
+      "kbju": {
+        "calories": 144.0,
+        "protein": 6.6,
+        "fat": 7.4,
+        "carbohydrates": 15.1
+      },
+      "manufacturer": {
+        "name": "Национальная медиа группа",
+        "country": "Россия",
+        "website": "https://zao.ru",
+        "inn": "7305447548"
+      }
+    }
+  ],
+  "total_amount": 1585.61,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "ст. Яр-Сале",
+    "street": "ул. Загородная",
+    "house": "72",
+    "apartment": "20",
+    "postal_code": "964832"
+  },
+  "purchase_datetime": "2025-07-16T23:41:54.524639"
+}

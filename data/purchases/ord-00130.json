@@ -1,0 +1,101 @@
+{
+  "purchase_id": "ord-00130",
+  "customer": {
+    "customer_id": "cus-1025",
+    "first_name": "Фока",
+    "last_name": "Ермаков"
+  },
+  "store": {
+    "store_id": "store-012",
+    "store_name": "Большая Пикча — Магазин на пр. Совхозный",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "п. Балашов",
+      "street": "бул. Флотский",
+      "house": "876",
+      "postal_code": "845739",
+      "coordinates": {
+        "latitude": -57.6471125,
+        "longitude": -103.315927
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1016",
+      "name": "Банк",
+      "category": "🥛 Молочные продукты",
+      "quantity": 4,
+      "unit": "шт",
+      "price_per_unit": 54.71,
+      "total_price": 218.84,
+      "kbju": {
+        "calories": 197.8,
+        "protein": 5.8,
+        "fat": 2.9,
+        "carbohydrates": 28.9
+      },
+      "manufacturer": {
+        "name": "НПО «Смирнова-Давыдов»",
+        "country": "Россия",
+        "website": "https://rao.biz",
+        "inn": "7106887162"
+      }
+    },
+    {
+      "product_id": "prd-1014",
+      "name": "Встать",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 1,
+      "unit": "шт",
+      "price_per_unit": 101.48,
+      "total_price": 101.48,
+      "kbju": {
+        "calories": 121.5,
+        "protein": 18.1,
+        "fat": 14.1,
+        "carbohydrates": 31.1
+      },
+      "manufacturer": {
+        "name": "Группа Синара",
+        "country": "Россия",
+        "website": "https://oao.ru",
+        "inn": "2104427261"
+      }
+    },
+    {
+      "product_id": "prd-1010",
+      "name": "Спалить",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 91.37,
+      "total_price": 274.11,
+      "kbju": {
+        "calories": 292.4,
+        "protein": 18.1,
+        "fat": 5.4,
+        "carbohydrates": 10.1
+      },
+      "manufacturer": {
+        "name": "ИП «Якушева, Уварова и Кириллова»",
+        "country": "Россия",
+        "website": "https://ooo.com",
+        "inn": "6445802880"
+      }
+    }
+  ],
+  "total_amount": 594.43,
+  "payment_method": "card",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "г. Нефтекамск",
+    "street": "ул. Запрудная",
+    "house": "8/2",
+    "apartment": "22",
+    "postal_code": "339410"
+  },
+  "purchase_datetime": "2025-08-13T23:41:54.572663"
+}

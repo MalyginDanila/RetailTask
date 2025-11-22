@@ -1,0 +1,101 @@
+{
+  "purchase_id": "ord-00026",
+  "customer": {
+    "customer_id": "cus-1036",
+    "first_name": "Маргарита",
+    "last_name": "Архипов"
+  },
+  "store": {
+    "store_id": "store-013",
+    "store_name": "Большая Пикча — Магазин на алл. Льва Толстого",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "к. Чусовой",
+      "street": "наб. Заречная",
+      "house": "34",
+      "postal_code": "084978",
+      "coordinates": {
+        "latitude": 8.1306685,
+        "longitude": -170.196268
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1009",
+      "name": "Дальний",
+      "category": "🥛 Молочные продукты",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 111.37,
+      "total_price": 334.11,
+      "kbju": {
+        "calories": 76.2,
+        "protein": 4.8,
+        "fat": 14.9,
+        "carbohydrates": 7.7
+      },
+      "manufacturer": {
+        "name": "НПО «Максимова, Кудрявцев и Гусева»",
+        "country": "Россия",
+        "website": "https://burov.net",
+        "inn": "2681948464"
+      }
+    },
+    {
+      "product_id": "prd-1013",
+      "name": "Более",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 119.47,
+      "total_price": 358.41,
+      "kbju": {
+        "calories": 93.3,
+        "protein": 11.4,
+        "fat": 5.5,
+        "carbohydrates": 14.3
+      },
+      "manufacturer": {
+        "name": "РАО «Костина-Лихачева»",
+        "country": "Россия",
+        "website": "https://morozova.biz",
+        "inn": "1743396271"
+      }
+    },
+    {
+      "product_id": "prd-1001",
+      "name": "Идея",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 4,
+      "unit": "шт",
+      "price_per_unit": 246.61,
+      "total_price": 986.44,
+      "kbju": {
+        "calories": 283.0,
+        "protein": 19.7,
+        "fat": 2.5,
+        "carbohydrates": 6.1
+      },
+      "manufacturer": {
+        "name": "Жданов Инкорпорэйтед",
+        "country": "Россия",
+        "website": "https://rao.org",
+        "inn": "2241969306"
+      }
+    }
+  ],
+  "total_amount": 1678.96,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "г. Советский",
+    "street": "ш. Сплавное",
+    "house": "7",
+    "apartment": "82",
+    "postal_code": "220429"
+  },
+  "purchase_datetime": "2025-08-19T23:41:54.527639"
+}

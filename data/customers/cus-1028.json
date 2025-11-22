@@ -1,0 +1,36 @@
+{
+  "customer_id": "cus-1028",
+  "first_name": "Никифор",
+  "last_name": "Никонов",
+  "email": "xknjazev@example.net",
+  "phone": "+7 958 677 2953",
+  "birth_date": "1963-09-28",
+  "gender": "female",
+  "registration_date": "2025-08-27T23:41:54.508979",
+  "is_loyalty_member": true,
+  "loyalty_card_number": "LOYAL-3B90A15C0A",
+  "purchase_location": {
+    "country": "Россия",
+    "city": "д. Шенкурск",
+    "street": "пер. Щорса",
+    "house": "523",
+    "postal_code": "641349",
+    "coordinates": {
+      "latitude": 10.010981,
+      "longitude": 52.492904
+    }
+  },
+  "delivery_address": {
+    "country": "Россия",
+    "city": "д. Шенкурск",
+    "street": "пер. Веселый",
+    "house": "92",
+    "apartment": "39",
+    "postal_code": "355796"
+  },
+  "preferences": {
+    "preferred_language": "ru",
+    "preferred_payment_method": "cash",
+    "receive_promotions": false
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "store_id": "store-034",
+  "store_name": "Маленькая Пикча — Магазин на наб. Солнечная",
+  "store_network": "Маленькая Пикча",
+  "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+  "type": "offline",
+  "categories": [
+    "🥖 Зерновые и хлебобулочные изделия",
+    "🥩 Мясо, рыба, яйца и бобовые",
+    "🥛 Молочные продукты",
+    "🍏 Фрукты и ягоды",
+    "🥦 Овощи и зелень"
+  ],
+  "manager": {
+    "name": "Гришин Фотий Артёмович",
+    "phone": "+7 702 828 3701",
+    "email": "spiridonovchinnikov@example.com"
+  },
+  "location": {
+    "country": "Россия",
+    "city": "г. Томари",
+    "street": "бул. Торговый",
+    "house": "9/1",
+    "postal_code": "889465",
+    "coordinates": {
+      "latitude": -50.8350695,
+      "longitude": 55.791343
+    }
+  },
+  "opening_hours": {
+    "mon_fri": "09:00-21:00",
+    "sat": "10:00-20:00",
+    "sun": "10:00-18:00"
+  },
+  "accepts_online_orders": true,
+  "delivery_available": true,
+  "warehouse_connected": false,
+  "last_inventory_date": "2025-08-27"
+}

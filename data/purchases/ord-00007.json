@@ -1,0 +1,101 @@
+{
+  "purchase_id": "ord-00007",
+  "customer": {
+    "customer_id": "cus-1011",
+    "first_name": "Жанна",
+    "last_name": "Лукин"
+  },
+  "store": {
+    "store_id": "store-038",
+    "store_name": "Маленькая Пикча — Магазин на наб. Горького",
+    "store_network": "Маленькая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "д. Кедровый",
+      "street": "алл. Советов",
+      "house": "410",
+      "postal_code": "903354",
+      "coordinates": {
+        "latitude": -74.625605,
+        "longitude": 85.002637
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1014",
+      "name": "Встать",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 1,
+      "unit": "шт",
+      "price_per_unit": 101.48,
+      "total_price": 101.48,
+      "kbju": {
+        "calories": 121.5,
+        "protein": 18.1,
+        "fat": 14.1,
+        "carbohydrates": 31.1
+      },
+      "manufacturer": {
+        "name": "Группа Синара",
+        "country": "Россия",
+        "website": "https://oao.ru",
+        "inn": "2104427261"
+      }
+    },
+    {
+      "product_id": "prd-1018",
+      "name": "Песенка",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 118.7,
+      "total_price": 237.4,
+      "kbju": {
+        "calories": 232.8,
+        "protein": 19.7,
+        "fat": 7.2,
+        "carbohydrates": 22.0
+      },
+      "manufacturer": {
+        "name": "АО «Филатова, Турова и Титов»",
+        "country": "Россия",
+        "website": "https://rao.ru",
+        "inn": "3944322578"
+      }
+    },
+    {
+      "product_id": "prd-1002",
+      "name": "Прошептать",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 1,
+      "unit": "шт",
+      "price_per_unit": 147.09,
+      "total_price": 147.09,
+      "kbju": {
+        "calories": 59.4,
+        "protein": 1.1,
+        "fat": 9.5,
+        "carbohydrates": 21.5
+      },
+      "manufacturer": {
+        "name": "Ростелеком",
+        "country": "Россия",
+        "website": "https://rao.edu",
+        "inn": "2473523094"
+      }
+    }
+  ],
+  "total_amount": 485.97,
+  "payment_method": "card",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "п. Балашов",
+    "street": "алл. Победа",
+    "house": "2",
+    "apartment": "21",
+    "postal_code": "744947"
+  },
+  "purchase_datetime": "2025-07-31T23:41:54.519639"
+}

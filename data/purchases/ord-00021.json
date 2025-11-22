@@ -1,0 +1,101 @@
+{
+  "purchase_id": "ord-00021",
+  "customer": {
+    "customer_id": "cus-1024",
+    "first_name": "Ефрем",
+    "last_name": "Пахомов"
+  },
+  "store": {
+    "store_id": "store-025",
+    "store_name": "Большая Пикча — Магазин на пер. Строительный",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "д. Великие Луки",
+      "street": "ш. Хвойное",
+      "house": "378",
+      "postal_code": "291536",
+      "coordinates": {
+        "latitude": 32.7529605,
+        "longitude": -101.768152
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1012",
+      "name": "Основание",
+      "category": "🥛 Молочные продукты",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 171.88,
+      "total_price": 343.76,
+      "kbju": {
+        "calories": 145.7,
+        "protein": 11.3,
+        "fat": 4.3,
+        "carbohydrates": 10.1
+      },
+      "manufacturer": {
+        "name": "Уваров Инк",
+        "country": "Россия",
+        "website": "https://rao.ru",
+        "inn": "4118233430"
+      }
+    },
+    {
+      "product_id": "prd-1006",
+      "name": "Горький",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 89.05,
+      "total_price": 267.15,
+      "kbju": {
+        "calories": 137.7,
+        "protein": 19.0,
+        "fat": 8.9,
+        "carbohydrates": 45.5
+      },
+      "manufacturer": {
+        "name": "ОАО «Молчанова Маслова»",
+        "country": "Россия",
+        "website": "https://zatsev.biz",
+        "inn": "4733679289"
+      }
+    },
+    {
+      "product_id": "prd-1015",
+      "name": "Мальчишка",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 4,
+      "unit": "шт",
+      "price_per_unit": 51.88,
+      "total_price": 207.52,
+      "kbju": {
+        "calories": 230.6,
+        "protein": 12.4,
+        "fat": 4.9,
+        "carbohydrates": 19.9
+      },
+      "manufacturer": {
+        "name": "Тетерин и партнеры",
+        "country": "Россия",
+        "website": "https://mosmetrostro.biz",
+        "inn": "9089425727"
+      }
+    }
+  ],
+  "total_amount": 818.43,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "д. Великие Луки",
+    "street": "бул. Докучаева",
+    "house": "8/5",
+    "apartment": "81",
+    "postal_code": "721991"
+  },
+  "purchase_datetime": "2025-06-15T23:41:54.525638"
+}

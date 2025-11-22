@@ -1,0 +1,80 @@
+{
+  "purchase_id": "ord-00099",
+  "customer": {
+    "customer_id": "cus-1003",
+    "first_name": "Галактион",
+    "last_name": "Карпова"
+  },
+  "store": {
+    "store_id": "store-044",
+    "store_name": "Маленькая Пикча — Магазин на ш. Тенистое",
+    "store_network": "Маленькая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "д. Ребриха",
+      "street": "пер. Лазо",
+      "house": "65",
+      "postal_code": "972712",
+      "coordinates": {
+        "latitude": -41.2059925,
+        "longitude": 90.357347
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1001",
+      "name": "Идея",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 5,
+      "unit": "шт",
+      "price_per_unit": 246.61,
+      "total_price": 1233.05,
+      "kbju": {
+        "calories": 283.0,
+        "protein": 19.7,
+        "fat": 2.5,
+        "carbohydrates": 6.1
+      },
+      "manufacturer": {
+        "name": "Жданов Инкорпорэйтед",
+        "country": "Россия",
+        "website": "https://rao.org",
+        "inn": "2241969306"
+      }
+    },
+    {
+      "product_id": "prd-1003",
+      "name": "Тяжелый",
+      "category": "🥛 Молочные продукты",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 278.85,
+      "total_price": 836.55,
+      "kbju": {
+        "calories": 200.0,
+        "protein": 17.7,
+        "fat": 5.5,
+        "carbohydrates": 24.0
+      },
+      "manufacturer": {
+        "name": "ЗАО «Давыдов, Симонов и Соколова»",
+        "country": "Россия",
+        "website": "https://npo.info",
+        "inn": "9405013144"
+      }
+    }
+  ],
+  "total_amount": 2069.6,
+  "payment_method": "cash",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "д. Черусти",
+    "street": "алл. Белорусская",
+    "house": "3",
+    "apartment": "75",
+    "postal_code": "610885"
+  },
+  "purchase_datetime": "2025-08-04T23:41:54.559661"
+}

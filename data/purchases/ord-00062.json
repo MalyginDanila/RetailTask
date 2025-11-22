@@ -1,0 +1,101 @@
+{
+  "purchase_id": "ord-00062",
+  "customer": {
+    "customer_id": "cus-1005",
+    "first_name": "Филарет",
+    "last_name": "Романов"
+  },
+  "store": {
+    "store_id": "store-019",
+    "store_name": "Большая Пикча — Магазин на бул. Строительный",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "клх Воткинск",
+      "street": "алл. Цветочная",
+      "house": "276",
+      "postal_code": "233807",
+      "coordinates": {
+        "latitude": 36.39624,
+        "longitude": -105.443148
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1000",
+      "name": "Добиться",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 1,
+      "unit": "шт",
+      "price_per_unit": 268.18,
+      "total_price": 268.18,
+      "kbju": {
+        "calories": 85.4,
+        "protein": 1.0,
+        "fat": 4.1,
+        "carbohydrates": 23.4
+      },
+      "manufacturer": {
+        "name": "ОАО «Комиссарова»",
+        "country": "Россия",
+        "website": "https://ip.edu",
+        "inn": "6931536406"
+      }
+    },
+    {
+      "product_id": "prd-1011",
+      "name": "Тесно",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 5,
+      "unit": "шт",
+      "price_per_unit": 294.57,
+      "total_price": 1472.85,
+      "kbju": {
+        "calories": 144.0,
+        "protein": 6.6,
+        "fat": 7.4,
+        "carbohydrates": 15.1
+      },
+      "manufacturer": {
+        "name": "Национальная медиа группа",
+        "country": "Россия",
+        "website": "https://zao.ru",
+        "inn": "7305447548"
+      }
+    },
+    {
+      "product_id": "prd-1003",
+      "name": "Тяжелый",
+      "category": "🥛 Молочные продукты",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 278.85,
+      "total_price": 557.7,
+      "kbju": {
+        "calories": 200.0,
+        "protein": 17.7,
+        "fat": 5.5,
+        "carbohydrates": 24.0
+      },
+      "manufacturer": {
+        "name": "ЗАО «Давыдов, Симонов и Соколова»",
+        "country": "Россия",
+        "website": "https://npo.info",
+        "inn": "9405013144"
+      }
+    }
+  ],
+  "total_amount": 2298.73,
+  "payment_method": "card",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "д. Печора",
+    "street": "наб. Чайковского",
+    "house": "2/6",
+    "apartment": "91",
+    "postal_code": "044894"
+  },
+  "purchase_datetime": "2025-08-16T23:41:54.542637"
+}

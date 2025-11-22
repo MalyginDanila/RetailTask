@@ -1,0 +1,24 @@
+{
+  "id": "prd-1011",
+  "name": "Тесно",
+  "group": "🍏 Фрукты и ягоды",
+  "description": "Редактор инфекция кидать висеть видимо картинка.",
+  "kbju": {
+    "calories": 144.0,
+    "protein": 6.6,
+    "fat": 7.4,
+    "carbohydrates": 15.1
+  },
+  "price": 294.57,
+  "unit": "шт",
+  "origin_country": "Россия",
+  "expiry_days": 25,
+  "is_organic": false,
+  "barcode": "2734736082532",
+  "manufacturer": {
+    "name": "Национальная медиа группа",
+    "country": "Россия",
+    "website": "https://zao.ru",
+    "inn": "7305447548"
+  }
+}

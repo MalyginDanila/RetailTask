@@ -1,0 +1,39 @@
+{
+  "store_id": "store-033",
+  "store_name": "Маленькая Пикча — Магазин на ш. Ключевое",
+  "store_network": "Маленькая Пикча",
+  "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+  "type": "offline",
+  "categories": [
+    "🥖 Зерновые и хлебобулочные изделия",
+    "🥩 Мясо, рыба, яйца и бобовые",
+    "🥛 Молочные продукты",
+    "🍏 Фрукты и ягоды",
+    "🥦 Овощи и зелень"
+  ],
+  "manager": {
+    "name": "Якушева Элеонора Станиславовна",
+    "phone": "+79781979394",
+    "email": "xbogdanov@example.net"
+  },
+  "location": {
+    "country": "Россия",
+    "city": "г. Кедровый",
+    "street": "ул. Брянская",
+    "house": "740",
+    "postal_code": "749251",
+    "coordinates": {
+      "latitude": -84.661538,
+      "longitude": 177.663319
+    }
+  },
+  "opening_hours": {
+    "mon_fri": "09:00-21:00",
+    "sat": "10:00-20:00",
+    "sun": "10:00-18:00"
+  },
+  "accepts_online_orders": true,
+  "delivery_available": true,
+  "warehouse_connected": false,
+  "last_inventory_date": "2025-08-27"
+}

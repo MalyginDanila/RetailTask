@@ -1,0 +1,101 @@
+{
+  "purchase_id": "ord-00006",
+  "customer": {
+    "customer_id": "cus-1034",
+    "first_name": "Андроник",
+    "last_name": "Карпова"
+  },
+  "store": {
+    "store_id": "store-030",
+    "store_name": "Большая Пикча — Магазин на наб. Целинная",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "к. Вендинга",
+      "street": "пр. Воровского",
+      "house": "9",
+      "postal_code": "569482",
+      "coordinates": {
+        "latitude": 70.524335,
+        "longitude": -160.095065
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1010",
+      "name": "Спалить",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 5,
+      "unit": "шт",
+      "price_per_unit": 91.37,
+      "total_price": 456.85,
+      "kbju": {
+        "calories": 292.4,
+        "protein": 18.1,
+        "fat": 5.4,
+        "carbohydrates": 10.1
+      },
+      "manufacturer": {
+        "name": "ИП «Якушева, Уварова и Кириллова»",
+        "country": "Россия",
+        "website": "https://ooo.com",
+        "inn": "6445802880"
+      }
+    },
+    {
+      "product_id": "prd-1016",
+      "name": "Банк",
+      "category": "🥛 Молочные продукты",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 54.71,
+      "total_price": 109.42,
+      "kbju": {
+        "calories": 197.8,
+        "protein": 5.8,
+        "fat": 2.9,
+        "carbohydrates": 28.9
+      },
+      "manufacturer": {
+        "name": "НПО «Смирнова-Давыдов»",
+        "country": "Россия",
+        "website": "https://rao.biz",
+        "inn": "7106887162"
+      }
+    },
+    {
+      "product_id": "prd-1006",
+      "name": "Горький",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 89.05,
+      "total_price": 178.1,
+      "kbju": {
+        "calories": 137.7,
+        "protein": 19.0,
+        "fat": 8.9,
+        "carbohydrates": 45.5
+      },
+      "manufacturer": {
+        "name": "ОАО «Молчанова Маслова»",
+        "country": "Россия",
+        "website": "https://zatsev.biz",
+        "inn": "4733679289"
+      }
+    }
+  ],
+  "total_amount": 744.37,
+  "payment_method": "card",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "г. Курск",
+    "street": "бул. Авиационный",
+    "house": "8",
+    "apartment": "72",
+    "postal_code": "593593"
+  },
+  "purchase_datetime": "2025-06-04T23:41:54.519639"
+}

@@ -1,0 +1,36 @@
+{
+  "customer_id": "cus-1030",
+  "first_name": "Ратмир",
+  "last_name": "Гущин",
+  "email": "isakovprokl@example.org",
+  "phone": "+7 (025) 929-8676",
+  "birth_date": "1977-05-24",
+  "gender": "male",
+  "registration_date": "2025-08-27T23:41:54.509979",
+  "is_loyalty_member": true,
+  "loyalty_card_number": "LOYAL-007C55353C",
+  "purchase_location": {
+    "country": "Россия",
+    "city": "клх Тымовское",
+    "street": "ул. Щербакова",
+    "house": "4/5",
+    "postal_code": "963708",
+    "coordinates": {
+      "latitude": -76.078664,
+      "longitude": -83.984932
+    }
+  },
+  "delivery_address": {
+    "country": "Россия",
+    "city": "клх Тымовское",
+    "street": "алл. Труда",
+    "house": "24",
+    "apartment": "3",
+    "postal_code": "383577"
+  },
+  "preferences": {
+    "preferred_language": "ru",
+    "preferred_payment_method": "cash",
+    "receive_promotions": false
+  }
+}

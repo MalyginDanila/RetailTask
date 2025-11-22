@@ -1,0 +1,36 @@
+{
+  "customer_id": "cus-1037",
+  "first_name": "Валерий",
+  "last_name": "Жукова",
+  "email": "vlas_2004@example.net",
+  "phone": "8 (528) 634-6359",
+  "birth_date": "1954-11-01",
+  "gender": "male",
+  "registration_date": "2025-08-27T23:41:54.512979",
+  "is_loyalty_member": true,
+  "loyalty_card_number": "LOYAL-94F1C7C3C3",
+  "purchase_location": {
+    "country": "Россия",
+    "city": "д. Кедровый",
+    "street": "алл. Советов",
+    "house": "410",
+    "postal_code": "903354",
+    "coordinates": {
+      "latitude": -74.625605,
+      "longitude": 85.002637
+    }
+  },
+  "delivery_address": {
+    "country": "Россия",
+    "city": "д. Кедровый",
+    "street": "ул. Строительная",
+    "house": "5",
+    "apartment": "36",
+    "postal_code": "564172"
+  },
+  "preferences": {
+    "preferred_language": "ru",
+    "preferred_payment_method": "card",
+    "receive_promotions": true
+  }
+}

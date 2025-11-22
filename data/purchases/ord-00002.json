@@ -1,0 +1,59 @@
+{
+  "purchase_id": "ord-00002",
+  "customer": {
+    "customer_id": "cus-1040",
+    "first_name": "Наталья",
+    "last_name": "Зыкова"
+  },
+  "store": {
+    "store_id": "store-020",
+    "store_name": "Большая Пикча — Магазин на наб. Высоковольтная",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "ст. Печенга",
+      "street": "наб. Сахалинская",
+      "house": "24",
+      "postal_code": "041632",
+      "coordinates": {
+        "latitude": -61.78412,
+        "longitude": 121.602396
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1016",
+      "name": "Банк",
+      "category": "🥛 Молочные продукты",
+      "quantity": 1,
+      "unit": "шт",
+      "price_per_unit": 54.71,
+      "total_price": 54.71,
+      "kbju": {
+        "calories": 197.8,
+        "protein": 5.8,
+        "fat": 2.9,
+        "carbohydrates": 28.9
+      },
+      "manufacturer": {
+        "name": "НПО «Смирнова-Давыдов»",
+        "country": "Россия",
+        "website": "https://rao.biz",
+        "inn": "7106887162"
+      }
+    }
+  ],
+  "total_amount": 54.71,
+  "payment_method": "cash",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "д. Партизанск",
+    "street": "ш. Угловое",
+    "house": "94",
+    "apartment": "78",
+    "postal_code": "237729"
+  },
+  "purchase_datetime": "2025-08-27T23:41:54.517639"
+}

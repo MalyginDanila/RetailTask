@@ -1,0 +1,101 @@
+{
+  "purchase_id": "ord-00175",
+  "customer": {
+    "customer_id": "cus-1016",
+    "first_name": "Ирина",
+    "last_name": "Исаев"
+  },
+  "store": {
+    "store_id": "store-041",
+    "store_name": "Маленькая Пикча — Магазин на пер. Просвещения",
+    "store_network": "Маленькая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "д. Партизанск",
+      "street": "наб. Сахалинская",
+      "house": "10",
+      "postal_code": "421167",
+      "coordinates": {
+        "latitude": -46.8065635,
+        "longitude": 153.072497
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1005",
+      "name": "Выгнать",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 1,
+      "unit": "шт",
+      "price_per_unit": 37.07,
+      "total_price": 37.07,
+      "kbju": {
+        "calories": 119.1,
+        "protein": 0.7,
+        "fat": 2.4,
+        "carbohydrates": 34.1
+      },
+      "manufacturer": {
+        "name": "АО «Калашникова Тетерина»",
+        "country": "Россия",
+        "website": "https://ip.biz",
+        "inn": "7593243531"
+      }
+    },
+    {
+      "product_id": "prd-1012",
+      "name": "Основание",
+      "category": "🥛 Молочные продукты",
+      "quantity": 4,
+      "unit": "шт",
+      "price_per_unit": 171.88,
+      "total_price": 687.52,
+      "kbju": {
+        "calories": 145.7,
+        "protein": 11.3,
+        "fat": 4.3,
+        "carbohydrates": 10.1
+      },
+      "manufacturer": {
+        "name": "Уваров Инк",
+        "country": "Россия",
+        "website": "https://rao.ru",
+        "inn": "4118233430"
+      }
+    },
+    {
+      "product_id": "prd-1006",
+      "name": "Горький",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 4,
+      "unit": "шт",
+      "price_per_unit": 89.05,
+      "total_price": 356.2,
+      "kbju": {
+        "calories": 137.7,
+        "protein": 19.0,
+        "fat": 8.9,
+        "carbohydrates": 45.5
+      },
+      "manufacturer": {
+        "name": "ОАО «Молчанова Маслова»",
+        "country": "Россия",
+        "website": "https://zatsev.biz",
+        "inn": "4733679289"
+      }
+    }
+  ],
+  "total_amount": 1080.79,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "с. Ачхой Мартан",
+    "street": "пер. Высоковольтный",
+    "house": "7/7",
+    "apartment": "59",
+    "postal_code": "376236"
+  },
+  "purchase_datetime": "2025-06-03T23:41:54.594665"
+}

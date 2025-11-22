@@ -1,0 +1,59 @@
+{
+  "purchase_id": "ord-00058",
+  "customer": {
+    "customer_id": "cus-1031",
+    "first_name": "Ксения",
+    "last_name": "Шашкова"
+  },
+  "store": {
+    "store_id": "store-016",
+    "store_name": "Большая Пикча — Магазин на пр. Рябиновый",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "д. Воркута",
+      "street": "ул. Кузнецкая",
+      "house": "8/4",
+      "postal_code": "431712",
+      "coordinates": {
+        "latitude": -13.2545385,
+        "longitude": -102.821593
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1014",
+      "name": "Встать",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 5,
+      "unit": "шт",
+      "price_per_unit": 101.48,
+      "total_price": 507.4,
+      "kbju": {
+        "calories": 121.5,
+        "protein": 18.1,
+        "fat": 14.1,
+        "carbohydrates": 31.1
+      },
+      "manufacturer": {
+        "name": "Группа Синара",
+        "country": "Россия",
+        "website": "https://oao.ru",
+        "inn": "2104427261"
+      }
+    }
+  ],
+  "total_amount": 507.4,
+  "payment_method": "cash",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "д. Нязепетровск",
+    "street": "алл. Мелиораторов",
+    "house": "1/9",
+    "apartment": "40",
+    "postal_code": "644342"
+  },
+  "purchase_datetime": "2025-08-02T23:41:54.540639"
+}

@@ -1,0 +1,59 @@
+{
+  "purchase_id": "ord-00127",
+  "customer": {
+    "customer_id": "cus-1016",
+    "first_name": "Ирина",
+    "last_name": "Исаев"
+  },
+  "store": {
+    "store_id": "store-011",
+    "store_name": "Большая Пикча — Магазин на ш. Советской Армии",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "д. Усть-Ишим",
+      "street": "ш. Троицкое",
+      "house": "276",
+      "postal_code": "091322",
+      "coordinates": {
+        "latitude": -16.0409895,
+        "longitude": -46.214567
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1017",
+      "name": "Хлеб",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 182.36,
+      "total_price": 364.72,
+      "kbju": {
+        "calories": 210.1,
+        "protein": 1.9,
+        "fat": 11.2,
+        "carbohydrates": 8.9
+      },
+      "manufacturer": {
+        "name": "ООО «Виноградов, Куликов и Носков»",
+        "country": "Россия",
+        "website": "https://kastorama.net",
+        "inn": "7465522321"
+      }
+    }
+  ],
+  "total_amount": 364.72,
+  "payment_method": "card",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "с. Ачхой Мартан",
+    "street": "пер. Высоковольтный",
+    "house": "7/7",
+    "apartment": "59",
+    "postal_code": "376236"
+  },
+  "purchase_datetime": "2025-08-21T23:41:54.571662"
+}

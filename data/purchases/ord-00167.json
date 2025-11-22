@@ -1,0 +1,101 @@
+{
+  "purchase_id": "ord-00167",
+  "customer": {
+    "customer_id": "cus-1035",
+    "first_name": "Ермил",
+    "last_name": "Максимов"
+  },
+  "store": {
+    "store_id": "store-011",
+    "store_name": "Большая Пикча — Магазин на ш. Советской Армии",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "д. Усть-Ишим",
+      "street": "ш. Троицкое",
+      "house": "276",
+      "postal_code": "091322",
+      "coordinates": {
+        "latitude": -16.0409895,
+        "longitude": -46.214567
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1005",
+      "name": "Выгнать",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 4,
+      "unit": "шт",
+      "price_per_unit": 37.07,
+      "total_price": 148.28,
+      "kbju": {
+        "calories": 119.1,
+        "protein": 0.7,
+        "fat": 2.4,
+        "carbohydrates": 34.1
+      },
+      "manufacturer": {
+        "name": "АО «Калашникова Тетерина»",
+        "country": "Россия",
+        "website": "https://ip.biz",
+        "inn": "7593243531"
+      }
+    },
+    {
+      "product_id": "prd-1002",
+      "name": "Прошептать",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 4,
+      "unit": "шт",
+      "price_per_unit": 147.09,
+      "total_price": 588.36,
+      "kbju": {
+        "calories": 59.4,
+        "protein": 1.1,
+        "fat": 9.5,
+        "carbohydrates": 21.5
+      },
+      "manufacturer": {
+        "name": "Ростелеком",
+        "country": "Россия",
+        "website": "https://rao.edu",
+        "inn": "2473523094"
+      }
+    },
+    {
+      "product_id": "prd-1008",
+      "name": "Помолчать",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 112.76,
+      "total_price": 225.52,
+      "kbju": {
+        "calories": 214.0,
+        "protein": 19.3,
+        "fat": 11.1,
+        "carbohydrates": 22.5
+      },
+      "manufacturer": {
+        "name": "ОАО «Сорокин Воронов»",
+        "country": "Россия",
+        "website": "https://ip.ru",
+        "inn": "6330685907"
+      }
+    }
+  ],
+  "total_amount": 962.16,
+  "payment_method": "card",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "г. Тосно",
+    "street": "ш. Песчаное",
+    "house": "2",
+    "apartment": "31",
+    "postal_code": "711713"
+  },
+  "purchase_datetime": "2025-06-08T23:41:54.589663"
+}

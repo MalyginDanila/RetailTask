@@ -1,0 +1,80 @@
+{
+  "purchase_id": "ord-00068",
+  "customer": {
+    "customer_id": "cus-1031",
+    "first_name": "Ксения",
+    "last_name": "Шашкова"
+  },
+  "store": {
+    "store_id": "store-014",
+    "store_name": "Большая Пикча — Магазин на алл. Бригадная",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "с. Надым",
+      "street": "ул. Бабушкина",
+      "house": "970",
+      "postal_code": "709482",
+      "coordinates": {
+        "latitude": -23.834527,
+        "longitude": 174.881015
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1007",
+      "name": "Бровь",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 83.04,
+      "total_price": 249.12,
+      "kbju": {
+        "calories": 98.8,
+        "protein": 11.8,
+        "fat": 5.0,
+        "carbohydrates": 40.3
+      },
+      "manufacturer": {
+        "name": "АО «Аксенова-Бобров»",
+        "country": "Россия",
+        "website": "https://ip.com",
+        "inn": "4772789015"
+      }
+    },
+    {
+      "product_id": "prd-1004",
+      "name": "Июнь",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 1,
+      "unit": "шт",
+      "price_per_unit": 298.74,
+      "total_price": 298.74,
+      "kbju": {
+        "calories": 159.5,
+        "protein": 13.0,
+        "fat": 0.2,
+        "carbohydrates": 4.7
+      },
+      "manufacturer": {
+        "name": "РАО «Назаров Суворов»",
+        "country": "Россия",
+        "website": "https://tatenergosbit.edu",
+        "inn": "9987172661"
+      }
+    }
+  ],
+  "total_amount": 547.86,
+  "payment_method": "card",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "д. Нязепетровск",
+    "street": "алл. Мелиораторов",
+    "house": "1/9",
+    "apartment": "40",
+    "postal_code": "644342"
+  },
+  "purchase_datetime": "2025-06-29T23:41:54.545113"
+}

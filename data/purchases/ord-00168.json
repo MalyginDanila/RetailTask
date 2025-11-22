@@ -1,0 +1,101 @@
+{
+  "purchase_id": "ord-00168",
+  "customer": {
+    "customer_id": "cus-1001",
+    "first_name": "Олимпий",
+    "last_name": "Андреев"
+  },
+  "store": {
+    "store_id": "store-022",
+    "store_name": "Большая Пикча — Магазин на пер. Осипенко",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "г. Пышма",
+      "street": "ш. Мельничное",
+      "house": "3/1",
+      "postal_code": "639615",
+      "coordinates": {
+        "latitude": -56.003641,
+        "longitude": -108.740603
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1017",
+      "name": "Хлеб",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 4,
+      "unit": "шт",
+      "price_per_unit": 182.36,
+      "total_price": 729.44,
+      "kbju": {
+        "calories": 210.1,
+        "protein": 1.9,
+        "fat": 11.2,
+        "carbohydrates": 8.9
+      },
+      "manufacturer": {
+        "name": "ООО «Виноградов, Куликов и Носков»",
+        "country": "Россия",
+        "website": "https://kastorama.net",
+        "inn": "7465522321"
+      }
+    },
+    {
+      "product_id": "prd-1010",
+      "name": "Спалить",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 91.37,
+      "total_price": 182.74,
+      "kbju": {
+        "calories": 292.4,
+        "protein": 18.1,
+        "fat": 5.4,
+        "carbohydrates": 10.1
+      },
+      "manufacturer": {
+        "name": "ИП «Якушева, Уварова и Кириллова»",
+        "country": "Россия",
+        "website": "https://ooo.com",
+        "inn": "6445802880"
+      }
+    },
+    {
+      "product_id": "prd-1013",
+      "name": "Более",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 119.47,
+      "total_price": 238.94,
+      "kbju": {
+        "calories": 93.3,
+        "protein": 11.4,
+        "fat": 5.5,
+        "carbohydrates": 14.3
+      },
+      "manufacturer": {
+        "name": "РАО «Костина-Лихачева»",
+        "country": "Россия",
+        "website": "https://morozova.biz",
+        "inn": "1743396271"
+      }
+    }
+  ],
+  "total_amount": 1151.12,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "с. Астрахань",
+    "street": "ш. Панфилова",
+    "house": "24",
+    "apartment": "45",
+    "postal_code": "508325"
+  },
+  "purchase_datetime": "2025-06-29T23:41:54.589663"
+}

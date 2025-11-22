@@ -1,0 +1,59 @@
+{
+  "purchase_id": "ord-00022",
+  "customer": {
+    "customer_id": "cus-1032",
+    "first_name": "Валерьян",
+    "last_name": "Панов"
+  },
+  "store": {
+    "store_id": "store-024",
+    "store_name": "Большая Пикча — Магазин на пр. Просторный",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "ст. Моршанск",
+      "street": "алл. Колхозная",
+      "house": "5/8",
+      "postal_code": "397242",
+      "coordinates": {
+        "latitude": -36.42093,
+        "longitude": 10.518418
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1007",
+      "name": "Бровь",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 1,
+      "unit": "шт",
+      "price_per_unit": 83.04,
+      "total_price": 83.04,
+      "kbju": {
+        "calories": 98.8,
+        "protein": 11.8,
+        "fat": 5.0,
+        "carbohydrates": 40.3
+      },
+      "manufacturer": {
+        "name": "АО «Аксенова-Бобров»",
+        "country": "Россия",
+        "website": "https://ip.com",
+        "inn": "4772789015"
+      }
+    }
+  ],
+  "total_amount": 83.04,
+  "payment_method": "card",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "г. Кедровый",
+    "street": "алл. Солнечная",
+    "house": "4",
+    "apartment": "56",
+    "postal_code": "947590"
+  },
+  "purchase_datetime": "2025-08-13T23:41:54.526639"
+}

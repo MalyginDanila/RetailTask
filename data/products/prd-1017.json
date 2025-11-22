@@ -1,0 +1,24 @@
+{
+  "id": "prd-1017",
+  "name": "Хлеб",
+  "group": "🍏 Фрукты и ягоды",
+  "description": "Вскинуть потом разнообразный блин палец жидкий.",
+  "kbju": {
+    "calories": 210.1,
+    "protein": 1.9,
+    "fat": 11.2,
+    "carbohydrates": 8.9
+  },
+  "price": 182.36,
+  "unit": "шт",
+  "origin_country": "Россия",
+  "expiry_days": 6,
+  "is_organic": false,
+  "barcode": "0074721410806",
+  "manufacturer": {
+    "name": "ООО «Виноградов, Куликов и Носков»",
+    "country": "Россия",
+    "website": "https://kastorama.net",
+    "inn": "7465522321"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "purchase_id": "ord-00164",
+  "customer": {
+    "customer_id": "cus-1009",
+    "first_name": "Алексей",
+    "last_name": "Бирюкова"
+  },
+  "store": {
+    "store_id": "store-038",
+    "store_name": "Маленькая Пикча — Магазин на наб. Горького",
+    "store_network": "Маленькая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "д. Кедровый",
+      "street": "алл. Советов",
+      "house": "410",
+      "postal_code": "903354",
+      "coordinates": {
+        "latitude": -74.625605,
+        "longitude": 85.002637
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1018",
+      "name": "Песенка",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 118.7,
+      "total_price": 356.1,
+      "kbju": {
+        "calories": 232.8,
+        "protein": 19.7,
+        "fat": 7.2,
+        "carbohydrates": 22.0
+      },
+      "manufacturer": {
+        "name": "АО «Филатова, Турова и Титов»",
+        "country": "Россия",
+        "website": "https://rao.ru",
+        "inn": "3944322578"
+      }
+    }
+  ],
+  "total_amount": 356.1,
+  "payment_method": "card",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "ст. Снежинск",
+    "street": "пр. Степана Разина",
+    "house": "644",
+    "apartment": "96",
+    "postal_code": "131143"
+  },
+  "purchase_datetime": "2025-08-04T23:41:54.588663"
+}

@@ -1,0 +1,80 @@
+{
+  "purchase_id": "ord-00169",
+  "customer": {
+    "customer_id": "cus-1031",
+    "first_name": "Ксения",
+    "last_name": "Шашкова"
+  },
+  "store": {
+    "store_id": "store-011",
+    "store_name": "Большая Пикча — Магазин на ш. Советской Армии",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "д. Усть-Ишим",
+      "street": "ш. Троицкое",
+      "house": "276",
+      "postal_code": "091322",
+      "coordinates": {
+        "latitude": -16.0409895,
+        "longitude": -46.214567
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1013",
+      "name": "Более",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 119.47,
+      "total_price": 238.94,
+      "kbju": {
+        "calories": 93.3,
+        "protein": 11.4,
+        "fat": 5.5,
+        "carbohydrates": 14.3
+      },
+      "manufacturer": {
+        "name": "РАО «Костина-Лихачева»",
+        "country": "Россия",
+        "website": "https://morozova.biz",
+        "inn": "1743396271"
+      }
+    },
+    {
+      "product_id": "prd-1018",
+      "name": "Песенка",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 118.7,
+      "total_price": 237.4,
+      "kbju": {
+        "calories": 232.8,
+        "protein": 19.7,
+        "fat": 7.2,
+        "carbohydrates": 22.0
+      },
+      "manufacturer": {
+        "name": "АО «Филатова, Турова и Титов»",
+        "country": "Россия",
+        "website": "https://rao.ru",
+        "inn": "3944322578"
+      }
+    }
+  ],
+  "total_amount": 476.34,
+  "payment_method": "card",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "д. Нязепетровск",
+    "street": "алл. Мелиораторов",
+    "house": "1/9",
+    "apartment": "40",
+    "postal_code": "644342"
+  },
+  "purchase_datetime": "2025-06-08T23:41:54.590663"
+}

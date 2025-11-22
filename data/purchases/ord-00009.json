@@ -1,0 +1,101 @@
+{
+  "purchase_id": "ord-00009",
+  "customer": {
+    "customer_id": "cus-1034",
+    "first_name": "Андроник",
+    "last_name": "Карпова"
+  },
+  "store": {
+    "store_id": "store-036",
+    "store_name": "Маленькая Пикча — Магазин на наб. Крымская",
+    "store_network": "Маленькая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "г. Тосно",
+      "street": "пр. Коммуны",
+      "house": "61",
+      "postal_code": "729340",
+      "coordinates": {
+        "latitude": -81.8197575,
+        "longitude": 147.628444
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1011",
+      "name": "Тесно",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 5,
+      "unit": "шт",
+      "price_per_unit": 294.57,
+      "total_price": 1472.85,
+      "kbju": {
+        "calories": 144.0,
+        "protein": 6.6,
+        "fat": 7.4,
+        "carbohydrates": 15.1
+      },
+      "manufacturer": {
+        "name": "Национальная медиа группа",
+        "country": "Россия",
+        "website": "https://zao.ru",
+        "inn": "7305447548"
+      }
+    },
+    {
+      "product_id": "prd-1017",
+      "name": "Хлеб",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 182.36,
+      "total_price": 547.08,
+      "kbju": {
+        "calories": 210.1,
+        "protein": 1.9,
+        "fat": 11.2,
+        "carbohydrates": 8.9
+      },
+      "manufacturer": {
+        "name": "ООО «Виноградов, Куликов и Носков»",
+        "country": "Россия",
+        "website": "https://kastorama.net",
+        "inn": "7465522321"
+      }
+    },
+    {
+      "product_id": "prd-1000",
+      "name": "Добиться",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 268.18,
+      "total_price": 536.36,
+      "kbju": {
+        "calories": 85.4,
+        "protein": 1.0,
+        "fat": 4.1,
+        "carbohydrates": 23.4
+      },
+      "manufacturer": {
+        "name": "ОАО «Комиссарова»",
+        "country": "Россия",
+        "website": "https://ip.edu",
+        "inn": "6931536406"
+      }
+    }
+  ],
+  "total_amount": 2556.29,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "г. Курск",
+    "street": "бул. Авиационный",
+    "house": "8",
+    "apartment": "72",
+    "postal_code": "593593"
+  },
+  "purchase_datetime": "2025-08-17T23:41:54.520640"
+}

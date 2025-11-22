@@ -1,0 +1,36 @@
+{
+  "customer_id": "cus-1044",
+  "first_name": "Афиноген",
+  "last_name": "Романова",
+  "email": "emil1970@example.com",
+  "phone": "+7 (384) 852-32-76",
+  "birth_date": "1988-08-06",
+  "gender": "female",
+  "registration_date": "2025-08-27T23:41:54.516629",
+  "is_loyalty_member": true,
+  "loyalty_card_number": "LOYAL-029976396E",
+  "purchase_location": {
+    "country": "Россия",
+    "city": "ст. Яр-Сале",
+    "street": "алл. Черноморская",
+    "house": "8",
+    "postal_code": "273007",
+    "coordinates": {
+      "latitude": 17.49775,
+      "longitude": -105.94532
+    }
+  },
+  "delivery_address": {
+    "country": "Россия",
+    "city": "ст. Яр-Сале",
+    "street": "ул. Загородная",
+    "house": "72",
+    "apartment": "20",
+    "postal_code": "964832"
+  },
+  "preferences": {
+    "preferred_language": "ru",
+    "preferred_payment_method": "card",
+    "receive_promotions": false
+  }
+}

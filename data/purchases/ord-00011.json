@@ -1,0 +1,59 @@
+{
+  "purchase_id": "ord-00011",
+  "customer": {
+    "customer_id": "cus-1039",
+    "first_name": "Василиса",
+    "last_name": "Егорова"
+  },
+  "store": {
+    "store_id": "store-026",
+    "store_name": "Большая Пикча — Магазин на алл. Трудовая",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "г. Нефтекамск",
+      "street": "бул. Ворошилова",
+      "house": "5/5",
+      "postal_code": "275840",
+      "coordinates": {
+        "latitude": -9.4524415,
+        "longitude": 171.192204
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1003",
+      "name": "Тяжелый",
+      "category": "🥛 Молочные продукты",
+      "quantity": 5,
+      "unit": "шт",
+      "price_per_unit": 278.85,
+      "total_price": 1394.25,
+      "kbju": {
+        "calories": 200.0,
+        "protein": 17.7,
+        "fat": 5.5,
+        "carbohydrates": 24.0
+      },
+      "manufacturer": {
+        "name": "ЗАО «Давыдов, Симонов и Соколова»",
+        "country": "Россия",
+        "website": "https://npo.info",
+        "inn": "9405013144"
+      }
+    }
+  ],
+  "total_amount": 1394.25,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "ст. Арсеньев",
+    "street": "наб. Локомотивная",
+    "house": "3",
+    "apartment": "17",
+    "postal_code": "043468"
+  },
+  "purchase_datetime": "2025-07-29T23:41:54.521639"
+}

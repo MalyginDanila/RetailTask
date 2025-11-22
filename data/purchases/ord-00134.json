@@ -1,0 +1,80 @@
+{
+  "purchase_id": "ord-00134",
+  "customer": {
+    "customer_id": "cus-1034",
+    "first_name": "Андроник",
+    "last_name": "Карпова"
+  },
+  "store": {
+    "store_id": "store-020",
+    "store_name": "Большая Пикча — Магазин на наб. Высоковольтная",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "ст. Печенга",
+      "street": "наб. Сахалинская",
+      "house": "24",
+      "postal_code": "041632",
+      "coordinates": {
+        "latitude": -61.78412,
+        "longitude": 121.602396
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1010",
+      "name": "Спалить",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 91.37,
+      "total_price": 274.11,
+      "kbju": {
+        "calories": 292.4,
+        "protein": 18.1,
+        "fat": 5.4,
+        "carbohydrates": 10.1
+      },
+      "manufacturer": {
+        "name": "ИП «Якушева, Уварова и Кириллова»",
+        "country": "Россия",
+        "website": "https://ooo.com",
+        "inn": "6445802880"
+      }
+    },
+    {
+      "product_id": "prd-1011",
+      "name": "Тесно",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 294.57,
+      "total_price": 883.71,
+      "kbju": {
+        "calories": 144.0,
+        "protein": 6.6,
+        "fat": 7.4,
+        "carbohydrates": 15.1
+      },
+      "manufacturer": {
+        "name": "Национальная медиа группа",
+        "country": "Россия",
+        "website": "https://zao.ru",
+        "inn": "7305447548"
+      }
+    }
+  ],
+  "total_amount": 1157.82,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "г. Курск",
+    "street": "бул. Авиационный",
+    "house": "8",
+    "apartment": "72",
+    "postal_code": "593593"
+  },
+  "purchase_datetime": "2025-06-14T23:41:54.574663"
+}

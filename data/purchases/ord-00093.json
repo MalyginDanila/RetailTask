@@ -1,0 +1,80 @@
+{
+  "purchase_id": "ord-00093",
+  "customer": {
+    "customer_id": "cus-1017",
+    "first_name": "Ратмир",
+    "last_name": "Рябов"
+  },
+  "store": {
+    "store_id": "store-007",
+    "store_name": "Большая Пикча — Магазин на алл. Энгельса",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "клх Тура",
+      "street": "наб. Гончарова",
+      "house": "48",
+      "postal_code": "630063",
+      "coordinates": {
+        "latitude": 18.044341,
+        "longitude": -108.614589
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1003",
+      "name": "Тяжелый",
+      "category": "🥛 Молочные продукты",
+      "quantity": 4,
+      "unit": "шт",
+      "price_per_unit": 278.85,
+      "total_price": 1115.4,
+      "kbju": {
+        "calories": 200.0,
+        "protein": 17.7,
+        "fat": 5.5,
+        "carbohydrates": 24.0
+      },
+      "manufacturer": {
+        "name": "ЗАО «Давыдов, Симонов и Соколова»",
+        "country": "Россия",
+        "website": "https://npo.info",
+        "inn": "9405013144"
+      }
+    },
+    {
+      "product_id": "prd-1006",
+      "name": "Горький",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 89.05,
+      "total_price": 267.15,
+      "kbju": {
+        "calories": 137.7,
+        "protein": 19.0,
+        "fat": 8.9,
+        "carbohydrates": 45.5
+      },
+      "manufacturer": {
+        "name": "ОАО «Молчанова Маслова»",
+        "country": "Россия",
+        "website": "https://zatsev.biz",
+        "inn": "4733679289"
+      }
+    }
+  ],
+  "total_amount": 1382.55,
+  "payment_method": "cash",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "к. Рубцовск",
+    "street": "алл. Льва Толстого",
+    "house": "7",
+    "apartment": "33",
+    "postal_code": "507838"
+  },
+  "purchase_datetime": "2025-06-03T23:41:54.557662"
+}

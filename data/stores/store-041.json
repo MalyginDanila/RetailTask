@@ -1,0 +1,39 @@
+{
+  "store_id": "store-041",
+  "store_name": "Маленькая Пикча — Магазин на пер. Просвещения",
+  "store_network": "Маленькая Пикча",
+  "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+  "type": "offline",
+  "categories": [
+    "🥖 Зерновые и хлебобулочные изделия",
+    "🥩 Мясо, рыба, яйца и бобовые",
+    "🥛 Молочные продукты",
+    "🍏 Фрукты и ягоды",
+    "🥦 Овощи и зелень"
+  ],
+  "manager": {
+    "name": "Федорова Марфа Антоновна",
+    "phone": "8 322 118 64 99",
+    "email": "subbotinaksenija@example.net"
+  },
+  "location": {
+    "country": "Россия",
+    "city": "д. Партизанск",
+    "street": "наб. Сахалинская",
+    "house": "10",
+    "postal_code": "421167",
+    "coordinates": {
+      "latitude": -46.8065635,
+      "longitude": 153.072497
+    }
+  },
+  "opening_hours": {
+    "mon_fri": "09:00-21:00",
+    "sat": "10:00-20:00",
+    "sun": "10:00-18:00"
+  },
+  "accepts_online_orders": true,
+  "delivery_available": true,
+  "warehouse_connected": true,
+  "last_inventory_date": "2025-08-27"
+}

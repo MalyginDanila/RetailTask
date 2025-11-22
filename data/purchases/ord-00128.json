@@ -1,0 +1,59 @@
+{
+  "purchase_id": "ord-00128",
+  "customer": {
+    "customer_id": "cus-1020",
+    "first_name": "Валерия",
+    "last_name": "Евсеева"
+  },
+  "store": {
+    "store_id": "store-007",
+    "store_name": "Большая Пикча — Магазин на алл. Энгельса",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "клх Тура",
+      "street": "наб. Гончарова",
+      "house": "48",
+      "postal_code": "630063",
+      "coordinates": {
+        "latitude": 18.044341,
+        "longitude": -108.614589
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1018",
+      "name": "Песенка",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 118.7,
+      "total_price": 237.4,
+      "kbju": {
+        "calories": 232.8,
+        "protein": 19.7,
+        "fat": 7.2,
+        "carbohydrates": 22.0
+      },
+      "manufacturer": {
+        "name": "АО «Филатова, Турова и Титов»",
+        "country": "Россия",
+        "website": "https://rao.ru",
+        "inn": "3944322578"
+      }
+    }
+  ],
+  "total_amount": 237.4,
+  "payment_method": "card",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "к. Печора",
+    "street": "алл. Вишневая",
+    "house": "3",
+    "apartment": "34",
+    "postal_code": "142891"
+  },
+  "purchase_datetime": "2025-07-05T23:41:54.571662"
+}

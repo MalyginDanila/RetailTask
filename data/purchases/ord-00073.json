@@ -1,0 +1,101 @@
+{
+  "purchase_id": "ord-00073",
+  "customer": {
+    "customer_id": "cus-1026",
+    "first_name": "Соломон",
+    "last_name": "Веселов"
+  },
+  "store": {
+    "store_id": "store-016",
+    "store_name": "Большая Пикча — Магазин на пр. Рябиновый",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "д. Воркута",
+      "street": "ул. Кузнецкая",
+      "house": "8/4",
+      "postal_code": "431712",
+      "coordinates": {
+        "latitude": -13.2545385,
+        "longitude": -102.821593
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1005",
+      "name": "Выгнать",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 1,
+      "unit": "шт",
+      "price_per_unit": 37.07,
+      "total_price": 37.07,
+      "kbju": {
+        "calories": 119.1,
+        "protein": 0.7,
+        "fat": 2.4,
+        "carbohydrates": 34.1
+      },
+      "manufacturer": {
+        "name": "АО «Калашникова Тетерина»",
+        "country": "Россия",
+        "website": "https://ip.biz",
+        "inn": "7593243531"
+      }
+    },
+    {
+      "product_id": "prd-1011",
+      "name": "Тесно",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 1,
+      "unit": "шт",
+      "price_per_unit": 294.57,
+      "total_price": 294.57,
+      "kbju": {
+        "calories": 144.0,
+        "protein": 6.6,
+        "fat": 7.4,
+        "carbohydrates": 15.1
+      },
+      "manufacturer": {
+        "name": "Национальная медиа группа",
+        "country": "Россия",
+        "website": "https://zao.ru",
+        "inn": "7305447548"
+      }
+    },
+    {
+      "product_id": "prd-1004",
+      "name": "Июнь",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 298.74,
+      "total_price": 896.22,
+      "kbju": {
+        "calories": 159.5,
+        "protein": 13.0,
+        "fat": 0.2,
+        "carbohydrates": 4.7
+      },
+      "manufacturer": {
+        "name": "РАО «Назаров Суворов»",
+        "country": "Россия",
+        "website": "https://tatenergosbit.edu",
+        "inn": "9987172661"
+      }
+    }
+  ],
+  "total_amount": 1227.86,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "п. Бавлы",
+    "street": "пер. Иркутский",
+    "house": "9",
+    "apartment": "6",
+    "postal_code": "564190"
+  },
+  "purchase_datetime": "2025-06-22T23:41:54.548284"
+}

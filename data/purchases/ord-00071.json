@@ -1,0 +1,101 @@
+{
+  "purchase_id": "ord-00071",
+  "customer": {
+    "customer_id": "cus-1026",
+    "first_name": "Соломон",
+    "last_name": "Веселов"
+  },
+  "store": {
+    "store_id": "store-003",
+    "store_name": "Большая Пикча — Магазин на ул. Демьяна Бедного",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "г. Нарткала",
+      "street": "наб. Больничная",
+      "house": "5",
+      "postal_code": "931826",
+      "coordinates": {
+        "latitude": -61.184223,
+        "longitude": 100.022746
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1009",
+      "name": "Дальний",
+      "category": "🥛 Молочные продукты",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 111.37,
+      "total_price": 334.11,
+      "kbju": {
+        "calories": 76.2,
+        "protein": 4.8,
+        "fat": 14.9,
+        "carbohydrates": 7.7
+      },
+      "manufacturer": {
+        "name": "НПО «Максимова, Кудрявцев и Гусева»",
+        "country": "Россия",
+        "website": "https://burov.net",
+        "inn": "2681948464"
+      }
+    },
+    {
+      "product_id": "prd-1000",
+      "name": "Добиться",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 268.18,
+      "total_price": 536.36,
+      "kbju": {
+        "calories": 85.4,
+        "protein": 1.0,
+        "fat": 4.1,
+        "carbohydrates": 23.4
+      },
+      "manufacturer": {
+        "name": "ОАО «Комиссарова»",
+        "country": "Россия",
+        "website": "https://ip.edu",
+        "inn": "6931536406"
+      }
+    },
+    {
+      "product_id": "prd-1002",
+      "name": "Прошептать",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 4,
+      "unit": "шт",
+      "price_per_unit": 147.09,
+      "total_price": 588.36,
+      "kbju": {
+        "calories": 59.4,
+        "protein": 1.1,
+        "fat": 9.5,
+        "carbohydrates": 21.5
+      },
+      "manufacturer": {
+        "name": "Ростелеком",
+        "country": "Россия",
+        "website": "https://rao.edu",
+        "inn": "2473523094"
+      }
+    }
+  ],
+  "total_amount": 1458.83,
+  "payment_method": "card",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "п. Бавлы",
+    "street": "пер. Иркутский",
+    "house": "9",
+    "apartment": "6",
+    "postal_code": "564190"
+  },
+  "purchase_datetime": "2025-08-25T23:41:54.546393"
+}

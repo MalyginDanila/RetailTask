@@ -1,0 +1,80 @@
+{
+  "purchase_id": "ord-00003",
+  "customer": {
+    "customer_id": "cus-1041",
+    "first_name": "Клавдия",
+    "last_name": "Анисимова"
+  },
+  "store": {
+    "store_id": "store-033",
+    "store_name": "Маленькая Пикча — Магазин на ш. Ключевое",
+    "store_network": "Маленькая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "г. Кедровый",
+      "street": "ул. Брянская",
+      "house": "740",
+      "postal_code": "749251",
+      "coordinates": {
+        "latitude": -84.661538,
+        "longitude": 177.663319
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1006",
+      "name": "Горький",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 89.05,
+      "total_price": 178.1,
+      "kbju": {
+        "calories": 137.7,
+        "protein": 19.0,
+        "fat": 8.9,
+        "carbohydrates": 45.5
+      },
+      "manufacturer": {
+        "name": "ОАО «Молчанова Маслова»",
+        "country": "Россия",
+        "website": "https://zatsev.biz",
+        "inn": "4733679289"
+      }
+    },
+    {
+      "product_id": "prd-1013",
+      "name": "Более",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 119.47,
+      "total_price": 238.94,
+      "kbju": {
+        "calories": 93.3,
+        "protein": 11.4,
+        "fat": 5.5,
+        "carbohydrates": 14.3
+      },
+      "manufacturer": {
+        "name": "РАО «Костина-Лихачева»",
+        "country": "Россия",
+        "website": "https://morozova.biz",
+        "inn": "1743396271"
+      }
+    }
+  ],
+  "total_amount": 417.04,
+  "payment_method": "cash",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "г. Каневская",
+    "street": "пер. Буденного",
+    "house": "45",
+    "apartment": "37",
+    "postal_code": "842632"
+  },
+  "purchase_datetime": "2025-07-16T23:41:54.517639"
+}

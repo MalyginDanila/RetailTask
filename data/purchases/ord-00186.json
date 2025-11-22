@@ -1,0 +1,59 @@
+{
+  "purchase_id": "ord-00186",
+  "customer": {
+    "customer_id": "cus-1016",
+    "first_name": "Ирина",
+    "last_name": "Исаев"
+  },
+  "store": {
+    "store_id": "store-007",
+    "store_name": "Большая Пикча — Магазин на алл. Энгельса",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "клх Тура",
+      "street": "наб. Гончарова",
+      "house": "48",
+      "postal_code": "630063",
+      "coordinates": {
+        "latitude": 18.044341,
+        "longitude": -108.614589
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1002",
+      "name": "Прошептать",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 4,
+      "unit": "шт",
+      "price_per_unit": 147.09,
+      "total_price": 588.36,
+      "kbju": {
+        "calories": 59.4,
+        "protein": 1.1,
+        "fat": 9.5,
+        "carbohydrates": 21.5
+      },
+      "manufacturer": {
+        "name": "Ростелеком",
+        "country": "Россия",
+        "website": "https://rao.edu",
+        "inn": "2473523094"
+      }
+    }
+  ],
+  "total_amount": 588.36,
+  "payment_method": "card",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "с. Ачхой Мартан",
+    "street": "пер. Высоковольтный",
+    "house": "7/7",
+    "apartment": "59",
+    "postal_code": "376236"
+  },
+  "purchase_datetime": "2025-08-22T23:41:54.599661"
+}

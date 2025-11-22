@@ -1,0 +1,101 @@
+{
+  "purchase_id": "ord-00155",
+  "customer": {
+    "customer_id": "cus-1043",
+    "first_name": "Юрий",
+    "last_name": "Родионова"
+  },
+  "store": {
+    "store_id": "store-031",
+    "store_name": "Маленькая Пикча — Магазин на пер. Нагорный",
+    "store_network": "Маленькая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "клх Тымовское",
+      "street": "ул. Щербакова",
+      "house": "4/5",
+      "postal_code": "963708",
+      "coordinates": {
+        "latitude": -76.078664,
+        "longitude": -83.984932
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1008",
+      "name": "Помолчать",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 112.76,
+      "total_price": 225.52,
+      "kbju": {
+        "calories": 214.0,
+        "protein": 19.3,
+        "fat": 11.1,
+        "carbohydrates": 22.5
+      },
+      "manufacturer": {
+        "name": "ОАО «Сорокин Воронов»",
+        "country": "Россия",
+        "website": "https://ip.ru",
+        "inn": "6330685907"
+      }
+    },
+    {
+      "product_id": "prd-1000",
+      "name": "Добиться",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 4,
+      "unit": "шт",
+      "price_per_unit": 268.18,
+      "total_price": 1072.72,
+      "kbju": {
+        "calories": 85.4,
+        "protein": 1.0,
+        "fat": 4.1,
+        "carbohydrates": 23.4
+      },
+      "manufacturer": {
+        "name": "ОАО «Комиссарова»",
+        "country": "Россия",
+        "website": "https://ip.edu",
+        "inn": "6931536406"
+      }
+    },
+    {
+      "product_id": "prd-1005",
+      "name": "Выгнать",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 1,
+      "unit": "шт",
+      "price_per_unit": 37.07,
+      "total_price": 37.07,
+      "kbju": {
+        "calories": 119.1,
+        "protein": 0.7,
+        "fat": 2.4,
+        "carbohydrates": 34.1
+      },
+      "manufacturer": {
+        "name": "АО «Калашникова Тетерина»",
+        "country": "Россия",
+        "website": "https://ip.biz",
+        "inn": "7593243531"
+      }
+    }
+  ],
+  "total_amount": 1335.31,
+  "payment_method": "card",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "д. Ребриха",
+    "street": "бул. Мельничный",
+    "house": "599",
+    "apartment": "2",
+    "postal_code": "591055"
+  },
+  "purchase_datetime": "2025-08-27T23:41:54.584666"
+}

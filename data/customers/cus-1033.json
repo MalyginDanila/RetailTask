@@ -1,0 +1,36 @@
+{
+  "customer_id": "cus-1033",
+  "first_name": "Гурий",
+  "last_name": "Денисова",
+  "email": "kirillovrostislav@example.net",
+  "phone": "+7 161 318 43 95",
+  "birth_date": "1985-09-29",
+  "gender": "male",
+  "registration_date": "2025-08-27T23:41:54.510980",
+  "is_loyalty_member": true,
+  "loyalty_card_number": "LOYAL-6F7D1C2B4E",
+  "purchase_location": {
+    "country": "Россия",
+    "city": "г. Томари",
+    "street": "бул. Торговый",
+    "house": "9/1",
+    "postal_code": "889465",
+    "coordinates": {
+      "latitude": -50.8350695,
+      "longitude": 55.791343
+    }
+  },
+  "delivery_address": {
+    "country": "Россия",
+    "city": "г. Томари",
+    "street": "ул. Кутузова",
+    "house": "635",
+    "apartment": "51",
+    "postal_code": "271728"
+  },
+  "preferences": {
+    "preferred_language": "ru",
+    "preferred_payment_method": "cash",
+    "receive_promotions": false
+  }
+}

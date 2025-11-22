@@ -1,0 +1,59 @@
+{
+  "purchase_id": "ord-00192",
+  "customer": {
+    "customer_id": "cus-1027",
+    "first_name": "Мария",
+    "last_name": "Савельев"
+  },
+  "store": {
+    "store_id": "store-029",
+    "store_name": "Большая Пикча — Магазин на ул. Строителей",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "д. Шенкурск",
+      "street": "пер. Щорса",
+      "house": "523",
+      "postal_code": "641349",
+      "coordinates": {
+        "latitude": 10.010981,
+        "longitude": 52.492904
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1013",
+      "name": "Более",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 4,
+      "unit": "шт",
+      "price_per_unit": 119.47,
+      "total_price": 477.88,
+      "kbju": {
+        "calories": 93.3,
+        "protein": 11.4,
+        "fat": 5.5,
+        "carbohydrates": 14.3
+      },
+      "manufacturer": {
+        "name": "РАО «Костина-Лихачева»",
+        "country": "Россия",
+        "website": "https://morozova.biz",
+        "inn": "1743396271"
+      }
+    }
+  ],
+  "total_amount": 477.88,
+  "payment_method": "cash",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "ст. Александров Гай",
+    "street": "наб. Есенина",
+    "house": "91",
+    "apartment": "36",
+    "postal_code": "022842"
+  },
+  "purchase_datetime": "2025-08-02T23:41:54.601662"
+}

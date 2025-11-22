@@ -1,0 +1,39 @@
+{
+  "store_id": "store-008",
+  "store_name": "Большая Пикча — Магазин на ш. Восьмого Марта",
+  "store_network": "Большая Пикча",
+  "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+  "type": "offline",
+  "categories": [
+    "🥖 Зерновые и хлебобулочные изделия",
+    "🥩 Мясо, рыба, яйца и бобовые",
+    "🥛 Молочные продукты",
+    "🍏 Фрукты и ягоды",
+    "🥦 Овощи и зелень"
+  ],
+  "manager": {
+    "name": "Орест Демьянович Казаков",
+    "phone": "+7 (396) 838-8510",
+    "email": "ealekseev@example.org"
+  },
+  "location": {
+    "country": "Россия",
+    "city": "г. Кизилюрт",
+    "street": "ул. Мостовая",
+    "house": "802",
+    "postal_code": "205771",
+    "coordinates": {
+      "latitude": 1.6638635,
+      "longitude": 132.360023
+    }
+  },
+  "opening_hours": {
+    "mon_fri": "09:00-21:00",
+    "sat": "10:00-20:00",
+    "sun": "10:00-18:00"
+  },
+  "accepts_online_orders": true,
+  "delivery_available": true,
+  "warehouse_connected": true,
+  "last_inventory_date": "2025-08-27"
+}

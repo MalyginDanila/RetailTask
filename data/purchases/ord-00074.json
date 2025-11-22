@@ -1,0 +1,59 @@
+{
+  "purchase_id": "ord-00074",
+  "customer": {
+    "customer_id": "cus-1016",
+    "first_name": "Ирина",
+    "last_name": "Исаев"
+  },
+  "store": {
+    "store_id": "store-031",
+    "store_name": "Маленькая Пикча — Магазин на пер. Нагорный",
+    "store_network": "Маленькая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "клх Тымовское",
+      "street": "ул. Щербакова",
+      "house": "4/5",
+      "postal_code": "963708",
+      "coordinates": {
+        "latitude": -76.078664,
+        "longitude": -83.984932
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1004",
+      "name": "Июнь",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 298.74,
+      "total_price": 896.22,
+      "kbju": {
+        "calories": 159.5,
+        "protein": 13.0,
+        "fat": 0.2,
+        "carbohydrates": 4.7
+      },
+      "manufacturer": {
+        "name": "РАО «Назаров Суворов»",
+        "country": "Россия",
+        "website": "https://tatenergosbit.edu",
+        "inn": "9987172661"
+      }
+    }
+  ],
+  "total_amount": 896.22,
+  "payment_method": "cash",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "с. Ачхой Мартан",
+    "street": "пер. Высоковольтный",
+    "house": "7/7",
+    "apartment": "59",
+    "postal_code": "376236"
+  },
+  "purchase_datetime": "2025-06-01T23:41:54.548406"
+}

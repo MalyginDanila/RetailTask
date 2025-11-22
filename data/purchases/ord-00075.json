@@ -1,0 +1,80 @@
+{
+  "purchase_id": "ord-00075",
+  "customer": {
+    "customer_id": "cus-1006",
+    "first_name": "Эммануил",
+    "last_name": "Анисимов"
+  },
+  "store": {
+    "store_id": "store-008",
+    "store_name": "Большая Пикча — Магазин на ш. Восьмого Марта",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "г. Кизилюрт",
+      "street": "ул. Мостовая",
+      "house": "802",
+      "postal_code": "205771",
+      "coordinates": {
+        "latitude": 1.6638635,
+        "longitude": 132.360023
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1010",
+      "name": "Спалить",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 91.37,
+      "total_price": 274.11,
+      "kbju": {
+        "calories": 292.4,
+        "protein": 18.1,
+        "fat": 5.4,
+        "carbohydrates": 10.1
+      },
+      "manufacturer": {
+        "name": "ИП «Якушева, Уварова и Кириллова»",
+        "country": "Россия",
+        "website": "https://ooo.com",
+        "inn": "6445802880"
+      }
+    },
+    {
+      "product_id": "prd-1009",
+      "name": "Дальний",
+      "category": "🥛 Молочные продукты",
+      "quantity": 5,
+      "unit": "шт",
+      "price_per_unit": 111.37,
+      "total_price": 556.85,
+      "kbju": {
+        "calories": 76.2,
+        "protein": 4.8,
+        "fat": 14.9,
+        "carbohydrates": 7.7
+      },
+      "manufacturer": {
+        "name": "НПО «Максимова, Кудрявцев и Гусева»",
+        "country": "Россия",
+        "website": "https://burov.net",
+        "inn": "2681948464"
+      }
+    }
+  ],
+  "total_amount": 830.96,
+  "payment_method": "cash",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "клх Тура",
+    "street": "бул. Макарова",
+    "house": "60",
+    "apartment": "31",
+    "postal_code": "540210"
+  },
+  "purchase_datetime": "2025-06-16T23:41:54.548935"
+}

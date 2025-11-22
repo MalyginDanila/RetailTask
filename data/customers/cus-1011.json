@@ -1,0 +1,36 @@
+{
+  "customer_id": "cus-1011",
+  "first_name": "Жанна",
+  "last_name": "Лукин",
+  "email": "ntimofeeva@example.org",
+  "phone": "8 (090) 410-1023",
+  "birth_date": "1989-03-13",
+  "gender": "male",
+  "registration_date": "2025-08-27T23:41:54.499979",
+  "is_loyalty_member": true,
+  "loyalty_card_number": "LOYAL-0D1E8307A6",
+  "purchase_location": {
+    "country": "Россия",
+    "city": "п. Балашов",
+    "street": "бул. Флотский",
+    "house": "876",
+    "postal_code": "845739",
+    "coordinates": {
+      "latitude": -57.6471125,
+      "longitude": -103.315927
+    }
+  },
+  "delivery_address": {
+    "country": "Россия",
+    "city": "п. Балашов",
+    "street": "алл. Победа",
+    "house": "2",
+    "apartment": "21",
+    "postal_code": "744947"
+  },
+  "preferences": {
+    "preferred_language": "ru",
+    "preferred_payment_method": "card",
+    "receive_promotions": true
+  }
+}

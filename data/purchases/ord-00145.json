@@ -1,0 +1,59 @@
+{
+  "purchase_id": "ord-00145",
+  "customer": {
+    "customer_id": "cus-1019",
+    "first_name": "Фотий",
+    "last_name": "Большаков"
+  },
+  "store": {
+    "store_id": "store-034",
+    "store_name": "Маленькая Пикча — Магазин на наб. Солнечная",
+    "store_network": "Маленькая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "г. Томари",
+      "street": "бул. Торговый",
+      "house": "9/1",
+      "postal_code": "889465",
+      "coordinates": {
+        "latitude": -50.8350695,
+        "longitude": 55.791343
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1000",
+      "name": "Добиться",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 4,
+      "unit": "шт",
+      "price_per_unit": 268.18,
+      "total_price": 1072.72,
+      "kbju": {
+        "calories": 85.4,
+        "protein": 1.0,
+        "fat": 4.1,
+        "carbohydrates": 23.4
+      },
+      "manufacturer": {
+        "name": "ОАО «Комиссарова»",
+        "country": "Россия",
+        "website": "https://ip.edu",
+        "inn": "6931536406"
+      }
+    }
+  ],
+  "total_amount": 1072.72,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "ст. Печенга",
+    "street": "бул. Бабушкина",
+    "house": "7/9",
+    "apartment": "84",
+    "postal_code": "868737"
+  },
+  "purchase_datetime": "2025-07-05T23:41:54.579665"
+}

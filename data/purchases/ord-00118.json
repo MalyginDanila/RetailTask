@@ -1,0 +1,80 @@
+{
+  "purchase_id": "ord-00118",
+  "customer": {
+    "customer_id": "cus-1028",
+    "first_name": "Никифор",
+    "last_name": "Никонов"
+  },
+  "store": {
+    "store_id": "store-042",
+    "store_name": "Маленькая Пикча — Магазин на бул. Урицкого",
+    "store_network": "Маленькая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "г. Каневская",
+      "street": "пр. Полевой",
+      "house": "4",
+      "postal_code": "052736",
+      "coordinates": {
+        "latitude": -63.941759,
+        "longitude": -32.348569
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1008",
+      "name": "Помолчать",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 4,
+      "unit": "шт",
+      "price_per_unit": 112.76,
+      "total_price": 451.04,
+      "kbju": {
+        "calories": 214.0,
+        "protein": 19.3,
+        "fat": 11.1,
+        "carbohydrates": 22.5
+      },
+      "manufacturer": {
+        "name": "ОАО «Сорокин Воронов»",
+        "country": "Россия",
+        "website": "https://ip.ru",
+        "inn": "6330685907"
+      }
+    },
+    {
+      "product_id": "prd-1009",
+      "name": "Дальний",
+      "category": "🥛 Молочные продукты",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 111.37,
+      "total_price": 222.74,
+      "kbju": {
+        "calories": 76.2,
+        "protein": 4.8,
+        "fat": 14.9,
+        "carbohydrates": 7.7
+      },
+      "manufacturer": {
+        "name": "НПО «Максимова, Кудрявцев и Гусева»",
+        "country": "Россия",
+        "website": "https://burov.net",
+        "inn": "2681948464"
+      }
+    }
+  ],
+  "total_amount": 673.78,
+  "payment_method": "card",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "д. Шенкурск",
+    "street": "пер. Веселый",
+    "house": "92",
+    "apartment": "39",
+    "postal_code": "355796"
+  },
+  "purchase_datetime": "2025-07-19T23:41:54.567662"
+}

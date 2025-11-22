@@ -1,0 +1,39 @@
+{
+  "store_id": "store-022",
+  "store_name": "Большая Пикча — Магазин на пер. Осипенко",
+  "store_network": "Большая Пикча",
+  "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+  "type": "offline",
+  "categories": [
+    "🥖 Зерновые и хлебобулочные изделия",
+    "🥩 Мясо, рыба, яйца и бобовые",
+    "🥛 Молочные продукты",
+    "🍏 Фрукты и ягоды",
+    "🥦 Овощи и зелень"
+  ],
+  "manager": {
+    "name": "Аверкий Эдуардович Сысоев",
+    "phone": "+77138158611",
+    "email": "mironovaakulina@example.com"
+  },
+  "location": {
+    "country": "Россия",
+    "city": "г. Пышма",
+    "street": "ш. Мельничное",
+    "house": "3/1",
+    "postal_code": "639615",
+    "coordinates": {
+      "latitude": -56.003641,
+      "longitude": -108.740603
+    }
+  },
+  "opening_hours": {
+    "mon_fri": "09:00-21:00",
+    "sat": "10:00-20:00",
+    "sun": "10:00-18:00"
+  },
+  "accepts_online_orders": true,
+  "delivery_available": true,
+  "warehouse_connected": true,
+  "last_inventory_date": "2025-08-27"
+}

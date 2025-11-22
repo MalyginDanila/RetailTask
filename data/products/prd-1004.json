@@ -1,0 +1,24 @@
+{
+  "id": "prd-1004",
+  "name": "Июнь",
+  "group": "🍏 Фрукты и ягоды",
+  "description": "Спорт человечек падаль некоторый труп факультет мягкий.",
+  "kbju": {
+    "calories": 159.5,
+    "protein": 13.0,
+    "fat": 0.2,
+    "carbohydrates": 4.7
+  },
+  "price": 298.74,
+  "unit": "шт",
+  "origin_country": "Россия",
+  "expiry_days": 28,
+  "is_organic": false,
+  "barcode": "0797322923383",
+  "manufacturer": {
+    "name": "РАО «Назаров Суворов»",
+    "country": "Россия",
+    "website": "https://tatenergosbit.edu",
+    "inn": "9987172661"
+  }
+}

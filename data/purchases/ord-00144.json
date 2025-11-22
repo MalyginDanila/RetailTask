@@ -1,0 +1,59 @@
+{
+  "purchase_id": "ord-00144",
+  "customer": {
+    "customer_id": "cus-1030",
+    "first_name": "Ратмир",
+    "last_name": "Гущин"
+  },
+  "store": {
+    "store_id": "store-022",
+    "store_name": "Большая Пикча — Магазин на пер. Осипенко",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "г. Пышма",
+      "street": "ш. Мельничное",
+      "house": "3/1",
+      "postal_code": "639615",
+      "coordinates": {
+        "latitude": -56.003641,
+        "longitude": -108.740603
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1011",
+      "name": "Тесно",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 294.57,
+      "total_price": 883.71,
+      "kbju": {
+        "calories": 144.0,
+        "protein": 6.6,
+        "fat": 7.4,
+        "carbohydrates": 15.1
+      },
+      "manufacturer": {
+        "name": "Национальная медиа группа",
+        "country": "Россия",
+        "website": "https://zao.ru",
+        "inn": "7305447548"
+      }
+    }
+  ],
+  "total_amount": 883.71,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "клх Тымовское",
+    "street": "алл. Труда",
+    "house": "24",
+    "apartment": "3",
+    "postal_code": "383577"
+  },
+  "purchase_datetime": "2025-06-20T23:41:54.579665"
+}

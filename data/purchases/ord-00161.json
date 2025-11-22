@@ -1,0 +1,59 @@
+{
+  "purchase_id": "ord-00161",
+  "customer": {
+    "customer_id": "cus-1012",
+    "first_name": "Изот",
+    "last_name": "Дьячкова"
+  },
+  "store": {
+    "store_id": "store-030",
+    "store_name": "Большая Пикча — Магазин на наб. Целинная",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "к. Вендинга",
+      "street": "пр. Воровского",
+      "house": "9",
+      "postal_code": "569482",
+      "coordinates": {
+        "latitude": 70.524335,
+        "longitude": -160.095065
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1010",
+      "name": "Спалить",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 91.37,
+      "total_price": 274.11,
+      "kbju": {
+        "calories": 292.4,
+        "protein": 18.1,
+        "fat": 5.4,
+        "carbohydrates": 10.1
+      },
+      "manufacturer": {
+        "name": "ИП «Якушева, Уварова и Кириллова»",
+        "country": "Россия",
+        "website": "https://ooo.com",
+        "inn": "6445802880"
+      }
+    }
+  ],
+  "total_amount": 274.11,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "к. Чусовой",
+    "street": "ул. Королева",
+    "house": "18",
+    "apartment": "33",
+    "postal_code": "748328"
+  },
+  "purchase_datetime": "2025-07-24T23:41:54.586662"
+}

@@ -1,0 +1,59 @@
+{
+  "purchase_id": "ord-00067",
+  "customer": {
+    "customer_id": "cus-1025",
+    "first_name": "Фока",
+    "last_name": "Ермаков"
+  },
+  "store": {
+    "store_id": "store-014",
+    "store_name": "Большая Пикча — Магазин на алл. Бригадная",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "с. Надым",
+      "street": "ул. Бабушкина",
+      "house": "970",
+      "postal_code": "709482",
+      "coordinates": {
+        "latitude": -23.834527,
+        "longitude": 174.881015
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1017",
+      "name": "Хлеб",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 4,
+      "unit": "шт",
+      "price_per_unit": 182.36,
+      "total_price": 729.44,
+      "kbju": {
+        "calories": 210.1,
+        "protein": 1.9,
+        "fat": 11.2,
+        "carbohydrates": 8.9
+      },
+      "manufacturer": {
+        "name": "ООО «Виноградов, Куликов и Носков»",
+        "country": "Россия",
+        "website": "https://kastorama.net",
+        "inn": "7465522321"
+      }
+    }
+  ],
+  "total_amount": 729.44,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "г. Нефтекамск",
+    "street": "ул. Запрудная",
+    "house": "8/2",
+    "apartment": "22",
+    "postal_code": "339410"
+  },
+  "purchase_datetime": "2025-07-25T23:41:54.544592"
+}

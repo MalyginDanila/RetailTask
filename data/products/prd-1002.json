@@ -1,0 +1,24 @@
+{
+  "id": "prd-1002",
+  "name": "Прошептать",
+  "group": "🥩 Мясо, рыба, яйца и бобовые",
+  "description": "Изображать налево медицина деньги полевой.",
+  "kbju": {
+    "calories": 59.4,
+    "protein": 1.1,
+    "fat": 9.5,
+    "carbohydrates": 21.5
+  },
+  "price": 147.09,
+  "unit": "шт",
+  "origin_country": "Россия",
+  "expiry_days": 12,
+  "is_organic": false,
+  "barcode": "0947347179030",
+  "manufacturer": {
+    "name": "Ростелеком",
+    "country": "Россия",
+    "website": "https://rao.edu",
+    "inn": "2473523094"
+  }
+}

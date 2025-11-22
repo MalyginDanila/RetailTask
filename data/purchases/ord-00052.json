@@ -1,0 +1,59 @@
+{
+  "purchase_id": "ord-00052",
+  "customer": {
+    "customer_id": "cus-1001",
+    "first_name": "Олимпий",
+    "last_name": "Андреев"
+  },
+  "store": {
+    "store_id": "store-030",
+    "store_name": "Большая Пикча — Магазин на наб. Целинная",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "к. Вендинга",
+      "street": "пр. Воровского",
+      "house": "9",
+      "postal_code": "569482",
+      "coordinates": {
+        "latitude": 70.524335,
+        "longitude": -160.095065
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1000",
+      "name": "Добиться",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 1,
+      "unit": "шт",
+      "price_per_unit": 268.18,
+      "total_price": 268.18,
+      "kbju": {
+        "calories": 85.4,
+        "protein": 1.0,
+        "fat": 4.1,
+        "carbohydrates": 23.4
+      },
+      "manufacturer": {
+        "name": "ОАО «Комиссарова»",
+        "country": "Россия",
+        "website": "https://ip.edu",
+        "inn": "6931536406"
+      }
+    }
+  ],
+  "total_amount": 268.18,
+  "payment_method": "cash",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "с. Астрахань",
+    "street": "ш. Панфилова",
+    "house": "24",
+    "apartment": "45",
+    "postal_code": "508325"
+  },
+  "purchase_datetime": "2025-08-20T23:41:54.538637"
+}

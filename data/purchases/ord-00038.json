@@ -1,0 +1,59 @@
+{
+  "purchase_id": "ord-00038",
+  "customer": {
+    "customer_id": "cus-1032",
+    "first_name": "Валерьян",
+    "last_name": "Панов"
+  },
+  "store": {
+    "store_id": "store-045",
+    "store_name": "Маленькая Пикча — Магазин на бул. Запорожский",
+    "store_network": "Маленькая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "ст. Яр-Сале",
+      "street": "алл. Черноморская",
+      "house": "8",
+      "postal_code": "273007",
+      "coordinates": {
+        "latitude": 17.49775,
+        "longitude": -105.94532
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1007",
+      "name": "Бровь",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 83.04,
+      "total_price": 166.08,
+      "kbju": {
+        "calories": 98.8,
+        "protein": 11.8,
+        "fat": 5.0,
+        "carbohydrates": 40.3
+      },
+      "manufacturer": {
+        "name": "АО «Аксенова-Бобров»",
+        "country": "Россия",
+        "website": "https://ip.com",
+        "inn": "4772789015"
+      }
+    }
+  ],
+  "total_amount": 166.08,
+  "payment_method": "card",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "г. Кедровый",
+    "street": "алл. Солнечная",
+    "house": "4",
+    "apartment": "56",
+    "postal_code": "947590"
+  },
+  "purchase_datetime": "2025-06-07T23:41:54.533638"
+}

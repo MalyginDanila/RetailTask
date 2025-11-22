@@ -1,0 +1,59 @@
+{
+  "purchase_id": "ord-00126",
+  "customer": {
+    "customer_id": "cus-1005",
+    "first_name": "Филарет",
+    "last_name": "Романов"
+  },
+  "store": {
+    "store_id": "store-043",
+    "store_name": "Маленькая Пикча — Магазин на пер. Кузнечный",
+    "store_network": "Маленькая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "ст. Терскол",
+      "street": "ш. З.Космодемьянской",
+      "house": "1/3",
+      "postal_code": "872908",
+      "coordinates": {
+        "latitude": 30.8174485,
+        "longitude": 28.861658
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1016",
+      "name": "Банк",
+      "category": "🥛 Молочные продукты",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 54.71,
+      "total_price": 164.13,
+      "kbju": {
+        "calories": 197.8,
+        "protein": 5.8,
+        "fat": 2.9,
+        "carbohydrates": 28.9
+      },
+      "manufacturer": {
+        "name": "НПО «Смирнова-Давыдов»",
+        "country": "Россия",
+        "website": "https://rao.biz",
+        "inn": "7106887162"
+      }
+    }
+  ],
+  "total_amount": 164.13,
+  "payment_method": "cash",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "д. Печора",
+    "street": "наб. Чайковского",
+    "house": "2/6",
+    "apartment": "91",
+    "postal_code": "044894"
+  },
+  "purchase_datetime": "2025-06-14T23:41:54.570663"
+}
