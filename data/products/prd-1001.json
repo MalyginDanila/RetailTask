@@ -1,0 +1,24 @@
+{
+  "id": "prd-1001",
+  "name": "Идея",
+  "group": "🥩 Мясо, рыба, яйца и бобовые",
+  "description": "Материя желание прошептать угол полевой слишком ребятишки.",
+  "kbju": {
+    "calories": 283.0,
+    "protein": 19.7,
+    "fat": 2.5,
+    "carbohydrates": 6.1
+  },
+  "price": 246.61,
+  "unit": "шт",
+  "origin_country": "Россия",
+  "expiry_days": 9,
+  "is_organic": true,
+  "barcode": "8645099566314",
+  "manufacturer": {
+    "name": "Жданов Инкорпорэйтед",
+    "country": "Россия",
+    "website": "https://rao.org",
+    "inn": "2241969306"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "purchase_id": "ord-00176",
+  "customer": {
+    "customer_id": "cus-1001",
+    "first_name": "Олимпий",
+    "last_name": "Андреев"
+  },
+  "store": {
+    "store_id": "store-004",
+    "store_name": "Большая Пикча — Магазин на алл. Щорса",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "д. Черусти",
+      "street": "ш. Раздольное",
+      "house": "2/9",
+      "postal_code": "403337",
+      "coordinates": {
+        "latitude": -80.9037285,
+        "longitude": -38.571639
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1006",
+      "name": "Горький",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 89.05,
+      "total_price": 178.1,
+      "kbju": {
+        "calories": 137.7,
+        "protein": 19.0,
+        "fat": 8.9,
+        "carbohydrates": 45.5
+      },
+      "manufacturer": {
+        "name": "ОАО «Молчанова Маслова»",
+        "country": "Россия",
+        "website": "https://zatsev.biz",
+        "inn": "4733679289"
+      }
+    },
+    {
+      "product_id": "prd-1018",
+      "name": "Песенка",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 118.7,
+      "total_price": 356.1,
+      "kbju": {
+        "calories": 232.8,
+        "protein": 19.7,
+        "fat": 7.2,
+        "carbohydrates": 22.0
+      },
+      "manufacturer": {
+        "name": "АО «Филатова, Турова и Титов»",
+        "country": "Россия",
+        "website": "https://rao.ru",
+        "inn": "3944322578"
+      }
+    },
+    {
+      "product_id": "prd-1015",
+      "name": "Мальчишка",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 1,
+      "unit": "шт",
+      "price_per_unit": 51.88,
+      "total_price": 51.88,
+      "kbju": {
+        "calories": 230.6,
+        "protein": 12.4,
+        "fat": 4.9,
+        "carbohydrates": 19.9
+      },
+      "manufacturer": {
+        "name": "Тетерин и партнеры",
+        "country": "Россия",
+        "website": "https://mosmetrostro.biz",
+        "inn": "9089425727"
+      }
+    }
+  ],
+  "total_amount": 586.08,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "с. Астрахань",
+    "street": "ш. Панфилова",
+    "house": "24",
+    "apartment": "45",
+    "postal_code": "508325"
+  },
+  "purchase_datetime": "2025-06-09T23:41:54.595663"
+}

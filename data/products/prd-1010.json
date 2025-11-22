@@ -1,0 +1,24 @@
+{
+  "id": "prd-1010",
+  "name": "Спалить",
+  "group": "🥖 Зерновые и хлебобулочные изделия",
+  "description": "Мрачно космос результат домашний вскинуть выкинуть житель.",
+  "kbju": {
+    "calories": 292.4,
+    "protein": 18.1,
+    "fat": 5.4,
+    "carbohydrates": 10.1
+  },
+  "price": 91.37,
+  "unit": "шт",
+  "origin_country": "Россия",
+  "expiry_days": 13,
+  "is_organic": false,
+  "barcode": "2792420774682",
+  "manufacturer": {
+    "name": "ИП «Якушева, Уварова и Кириллова»",
+    "country": "Россия",
+    "website": "https://ooo.com",
+    "inn": "6445802880"
+  }
+}

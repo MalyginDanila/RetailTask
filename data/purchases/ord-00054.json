@@ -1,0 +1,59 @@
+{
+  "purchase_id": "ord-00054",
+  "customer": {
+    "customer_id": "cus-1022",
+    "first_name": "Бажен",
+    "last_name": "Потапов"
+  },
+  "store": {
+    "store_id": "store-034",
+    "store_name": "Маленькая Пикча — Магазин на наб. Солнечная",
+    "store_network": "Маленькая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "г. Томари",
+      "street": "бул. Торговый",
+      "house": "9/1",
+      "postal_code": "889465",
+      "coordinates": {
+        "latitude": -50.8350695,
+        "longitude": 55.791343
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1005",
+      "name": "Выгнать",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 37.07,
+      "total_price": 74.14,
+      "kbju": {
+        "calories": 119.1,
+        "protein": 0.7,
+        "fat": 2.4,
+        "carbohydrates": 34.1
+      },
+      "manufacturer": {
+        "name": "АО «Калашникова Тетерина»",
+        "country": "Россия",
+        "website": "https://ip.biz",
+        "inn": "7593243531"
+      }
+    }
+  ],
+  "total_amount": 74.14,
+  "payment_method": "card",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "ст. Ардон",
+    "street": "наб. Строителей",
+    "house": "5/2",
+    "apartment": "84",
+    "postal_code": "814502"
+  },
+  "purchase_datetime": "2025-07-17T23:41:54.538637"
+}

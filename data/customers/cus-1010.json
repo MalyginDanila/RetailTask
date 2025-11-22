@@ -1,0 +1,36 @@
+{
+  "customer_id": "cus-1010",
+  "first_name": "Максим",
+  "last_name": "Шарапова",
+  "email": "suhanovnazar@example.org",
+  "phone": "+7 (142) 808-94-20",
+  "birth_date": "1962-01-19",
+  "gender": "male",
+  "registration_date": "2025-08-27T23:41:54.499979",
+  "is_loyalty_member": true,
+  "loyalty_card_number": "LOYAL-10FB0843B4",
+  "purchase_location": {
+    "country": "Россия",
+    "city": "д. Усть-Ишим",
+    "street": "ш. Троицкое",
+    "house": "276",
+    "postal_code": "091322",
+    "coordinates": {
+      "latitude": -16.0409895,
+      "longitude": -46.214567
+    }
+  },
+  "delivery_address": {
+    "country": "Россия",
+    "city": "д. Усть-Ишим",
+    "street": "пр. Саратовский",
+    "house": "287",
+    "apartment": "37",
+    "postal_code": "506557"
+  },
+  "preferences": {
+    "preferred_language": "ru",
+    "preferred_payment_method": "card",
+    "receive_promotions": false
+  }
+}

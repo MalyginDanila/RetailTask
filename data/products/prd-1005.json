@@ -1,0 +1,24 @@
+{
+  "id": "prd-1005",
+  "name": "Выгнать",
+  "group": "🍏 Фрукты и ягоды",
+  "description": "Сутки непривычный терапия тесно передо мучительно.",
+  "kbju": {
+    "calories": 119.1,
+    "protein": 0.7,
+    "fat": 2.4,
+    "carbohydrates": 34.1
+  },
+  "price": 37.07,
+  "unit": "шт",
+  "origin_country": "Россия",
+  "expiry_days": 27,
+  "is_organic": true,
+  "barcode": "7615625755650",
+  "manufacturer": {
+    "name": "АО «Калашникова Тетерина»",
+    "country": "Россия",
+    "website": "https://ip.biz",
+    "inn": "7593243531"
+  }
+}

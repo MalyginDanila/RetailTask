@@ -1,0 +1,101 @@
+{
+  "purchase_id": "ord-00154",
+  "customer": {
+    "customer_id": "cus-1017",
+    "first_name": "Ратмир",
+    "last_name": "Рябов"
+  },
+  "store": {
+    "store_id": "store-026",
+    "store_name": "Большая Пикча — Магазин на алл. Трудовая",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "г. Нефтекамск",
+      "street": "бул. Ворошилова",
+      "house": "5/5",
+      "postal_code": "275840",
+      "coordinates": {
+        "latitude": -9.4524415,
+        "longitude": 171.192204
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1013",
+      "name": "Более",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 119.47,
+      "total_price": 358.41,
+      "kbju": {
+        "calories": 93.3,
+        "protein": 11.4,
+        "fat": 5.5,
+        "carbohydrates": 14.3
+      },
+      "manufacturer": {
+        "name": "РАО «Костина-Лихачева»",
+        "country": "Россия",
+        "website": "https://morozova.biz",
+        "inn": "1743396271"
+      }
+    },
+    {
+      "product_id": "prd-1003",
+      "name": "Тяжелый",
+      "category": "🥛 Молочные продукты",
+      "quantity": 4,
+      "unit": "шт",
+      "price_per_unit": 278.85,
+      "total_price": 1115.4,
+      "kbju": {
+        "calories": 200.0,
+        "protein": 17.7,
+        "fat": 5.5,
+        "carbohydrates": 24.0
+      },
+      "manufacturer": {
+        "name": "ЗАО «Давыдов, Симонов и Соколова»",
+        "country": "Россия",
+        "website": "https://npo.info",
+        "inn": "9405013144"
+      }
+    },
+    {
+      "product_id": "prd-1007",
+      "name": "Бровь",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 1,
+      "unit": "шт",
+      "price_per_unit": 83.04,
+      "total_price": 83.04,
+      "kbju": {
+        "calories": 98.8,
+        "protein": 11.8,
+        "fat": 5.0,
+        "carbohydrates": 40.3
+      },
+      "manufacturer": {
+        "name": "АО «Аксенова-Бобров»",
+        "country": "Россия",
+        "website": "https://ip.com",
+        "inn": "4772789015"
+      }
+    }
+  ],
+  "total_amount": 1556.85,
+  "payment_method": "card",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "к. Рубцовск",
+    "street": "алл. Льва Толстого",
+    "house": "7",
+    "apartment": "33",
+    "postal_code": "507838"
+  },
+  "purchase_datetime": "2025-07-20T23:41:54.583662"
+}

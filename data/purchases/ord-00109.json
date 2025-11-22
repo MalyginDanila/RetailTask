@@ -1,0 +1,59 @@
+{
+  "purchase_id": "ord-00109",
+  "customer": {
+    "customer_id": "cus-1003",
+    "first_name": "Галактион",
+    "last_name": "Карпова"
+  },
+  "store": {
+    "store_id": "store-007",
+    "store_name": "Большая Пикча — Магазин на алл. Энгельса",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "клх Тура",
+      "street": "наб. Гончарова",
+      "house": "48",
+      "postal_code": "630063",
+      "coordinates": {
+        "latitude": 18.044341,
+        "longitude": -108.614589
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1009",
+      "name": "Дальний",
+      "category": "🥛 Молочные продукты",
+      "quantity": 5,
+      "unit": "шт",
+      "price_per_unit": 111.37,
+      "total_price": 556.85,
+      "kbju": {
+        "calories": 76.2,
+        "protein": 4.8,
+        "fat": 14.9,
+        "carbohydrates": 7.7
+      },
+      "manufacturer": {
+        "name": "НПО «Максимова, Кудрявцев и Гусева»",
+        "country": "Россия",
+        "website": "https://burov.net",
+        "inn": "2681948464"
+      }
+    }
+  ],
+  "total_amount": 556.85,
+  "payment_method": "card",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "д. Черусти",
+    "street": "алл. Белорусская",
+    "house": "3",
+    "apartment": "75",
+    "postal_code": "610885"
+  },
+  "purchase_datetime": "2025-08-11T23:41:54.563662"
+}

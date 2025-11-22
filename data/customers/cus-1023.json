@@ -1,0 +1,36 @@
+{
+  "customer_id": "cus-1023",
+  "first_name": "Корнил",
+  "last_name": "Никонов",
+  "email": "dorofe_11@example.net",
+  "phone": "8 (475) 817-4940",
+  "birth_date": "2006-04-28",
+  "gender": "male",
+  "registration_date": "2025-08-27T23:41:54.505979",
+  "is_loyalty_member": true,
+  "loyalty_card_number": "LOYAL-50B8BBCA3C",
+  "purchase_location": {
+    "country": "Россия",
+    "city": "ст. Моршанск",
+    "street": "алл. Колхозная",
+    "house": "5/8",
+    "postal_code": "397242",
+    "coordinates": {
+      "latitude": -36.42093,
+      "longitude": 10.518418
+    }
+  },
+  "delivery_address": {
+    "country": "Россия",
+    "city": "ст. Моршанск",
+    "street": "бул. Речной",
+    "house": "7/9",
+    "apartment": "32",
+    "postal_code": "738651"
+  },
+  "preferences": {
+    "preferred_language": "ru",
+    "preferred_payment_method": "card",
+    "receive_promotions": false
+  }
+}

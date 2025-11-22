@@ -1,0 +1,36 @@
+{
+  "customer_id": "cus-1017",
+  "first_name": "Ратмир",
+  "last_name": "Рябов",
+  "email": "novikovakim@example.net",
+  "phone": "+7 (754) 807-2883",
+  "birth_date": "2001-01-28",
+  "gender": "female",
+  "registration_date": "2025-08-27T23:41:54.503979",
+  "is_loyalty_member": true,
+  "loyalty_card_number": "LOYAL-0FB5AA8193",
+  "purchase_location": {
+    "country": "Россия",
+    "city": "к. Рубцовск",
+    "street": "ш. Радужное",
+    "house": "436",
+    "postal_code": "845411",
+    "coordinates": {
+      "latitude": 54.182005,
+      "longitude": -101.268418
+    }
+  },
+  "delivery_address": {
+    "country": "Россия",
+    "city": "к. Рубцовск",
+    "street": "алл. Льва Толстого",
+    "house": "7",
+    "apartment": "33",
+    "postal_code": "507838"
+  },
+  "preferences": {
+    "preferred_language": "ru",
+    "preferred_payment_method": "cash",
+    "receive_promotions": false
+  }
+}

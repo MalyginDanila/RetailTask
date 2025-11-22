@@ -1,0 +1,80 @@
+{
+  "purchase_id": "ord-00111",
+  "customer": {
+    "customer_id": "cus-1007",
+    "first_name": "Харлампий",
+    "last_name": "Орлова"
+  },
+  "store": {
+    "store_id": "store-028",
+    "store_name": "Большая Пикча — Магазин на алл. Сахалинская",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "ст. Александров Гай",
+      "street": "пер. Краснодарский",
+      "house": "9/7",
+      "postal_code": "551111",
+      "coordinates": {
+        "latitude": -58.918192,
+        "longitude": 59.77219
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1010",
+      "name": "Спалить",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 91.37,
+      "total_price": 182.74,
+      "kbju": {
+        "calories": 292.4,
+        "protein": 18.1,
+        "fat": 5.4,
+        "carbohydrates": 10.1
+      },
+      "manufacturer": {
+        "name": "ИП «Якушева, Уварова и Кириллова»",
+        "country": "Россия",
+        "website": "https://ooo.com",
+        "inn": "6445802880"
+      }
+    },
+    {
+      "product_id": "prd-1016",
+      "name": "Банк",
+      "category": "🥛 Молочные продукты",
+      "quantity": 4,
+      "unit": "шт",
+      "price_per_unit": 54.71,
+      "total_price": 218.84,
+      "kbju": {
+        "calories": 197.8,
+        "protein": 5.8,
+        "fat": 2.9,
+        "carbohydrates": 28.9
+      },
+      "manufacturer": {
+        "name": "НПО «Смирнова-Давыдов»",
+        "country": "Россия",
+        "website": "https://rao.biz",
+        "inn": "7106887162"
+      }
+    }
+  ],
+  "total_amount": 401.58,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "г. Кизилюрт",
+    "street": "ш. К.Маркса",
+    "house": "877",
+    "apartment": "99",
+    "postal_code": "818909"
+  },
+  "purchase_datetime": "2025-07-31T23:41:54.564662"
+}

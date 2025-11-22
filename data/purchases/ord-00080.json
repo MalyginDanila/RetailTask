@@ -1,0 +1,59 @@
+{
+  "purchase_id": "ord-00080",
+  "customer": {
+    "customer_id": "cus-1036",
+    "first_name": "Маргарита",
+    "last_name": "Архипов"
+  },
+  "store": {
+    "store_id": "store-013",
+    "store_name": "Большая Пикча — Магазин на алл. Льва Толстого",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "к. Чусовой",
+      "street": "наб. Заречная",
+      "house": "34",
+      "postal_code": "084978",
+      "coordinates": {
+        "latitude": 8.1306685,
+        "longitude": -170.196268
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1006",
+      "name": "Горький",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 1,
+      "unit": "шт",
+      "price_per_unit": 89.05,
+      "total_price": 89.05,
+      "kbju": {
+        "calories": 137.7,
+        "protein": 19.0,
+        "fat": 8.9,
+        "carbohydrates": 45.5
+      },
+      "manufacturer": {
+        "name": "ОАО «Молчанова Маслова»",
+        "country": "Россия",
+        "website": "https://zatsev.biz",
+        "inn": "4733679289"
+      }
+    }
+  ],
+  "total_amount": 89.05,
+  "payment_method": "card",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "г. Советский",
+    "street": "ш. Сплавное",
+    "house": "7",
+    "apartment": "82",
+    "postal_code": "220429"
+  },
+  "purchase_datetime": "2025-07-15T23:41:54.551418"
+}

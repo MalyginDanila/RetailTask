@@ -1,0 +1,59 @@
+{
+  "purchase_id": "ord-00107",
+  "customer": {
+    "customer_id": "cus-1034",
+    "first_name": "Андроник",
+    "last_name": "Карпова"
+  },
+  "store": {
+    "store_id": "store-043",
+    "store_name": "Маленькая Пикча — Магазин на пер. Кузнечный",
+    "store_network": "Маленькая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "ст. Терскол",
+      "street": "ш. З.Космодемьянской",
+      "house": "1/3",
+      "postal_code": "872908",
+      "coordinates": {
+        "latitude": 30.8174485,
+        "longitude": 28.861658
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1008",
+      "name": "Помолчать",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 1,
+      "unit": "шт",
+      "price_per_unit": 112.76,
+      "total_price": 112.76,
+      "kbju": {
+        "calories": 214.0,
+        "protein": 19.3,
+        "fat": 11.1,
+        "carbohydrates": 22.5
+      },
+      "manufacturer": {
+        "name": "ОАО «Сорокин Воронов»",
+        "country": "Россия",
+        "website": "https://ip.ru",
+        "inn": "6330685907"
+      }
+    }
+  ],
+  "total_amount": 112.76,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "г. Курск",
+    "street": "бул. Авиационный",
+    "house": "8",
+    "apartment": "72",
+    "postal_code": "593593"
+  },
+  "purchase_datetime": "2025-07-04T23:41:54.563662"
+}

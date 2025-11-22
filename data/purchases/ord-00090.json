@@ -1,0 +1,59 @@
+{
+  "purchase_id": "ord-00090",
+  "customer": {
+    "customer_id": "cus-1000",
+    "first_name": "Аверкий",
+    "last_name": "Михеева"
+  },
+  "store": {
+    "store_id": "store-037",
+    "store_name": "Маленькая Пикча — Магазин на пр. Чкалова",
+    "store_network": "Маленькая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "г. Советский",
+      "street": "наб. Транспортная",
+      "house": "2/8",
+      "postal_code": "592128",
+      "coordinates": {
+        "latitude": 48.8514225,
+        "longitude": 147.354786
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1004",
+      "name": "Июнь",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 298.74,
+      "total_price": 896.22,
+      "kbju": {
+        "calories": 159.5,
+        "protein": 13.0,
+        "fat": 0.2,
+        "carbohydrates": 4.7
+      },
+      "manufacturer": {
+        "name": "РАО «Назаров Суворов»",
+        "country": "Россия",
+        "website": "https://tatenergosbit.edu",
+        "inn": "9987172661"
+      }
+    }
+  ],
+  "total_amount": 896.22,
+  "payment_method": "cash",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "ст. Сунтар",
+    "street": "алл. Коминтерна",
+    "house": "37",
+    "apartment": "34",
+    "postal_code": "775802"
+  },
+  "purchase_datetime": "2025-07-16T23:41:54.555662"
+}

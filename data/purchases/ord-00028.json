@@ -1,0 +1,59 @@
+{
+  "purchase_id": "ord-00028",
+  "customer": {
+    "customer_id": "cus-1041",
+    "first_name": "Клавдия",
+    "last_name": "Анисимова"
+  },
+  "store": {
+    "store_id": "store-039",
+    "store_name": "Маленькая Пикча — Магазин на пер. Жуковского",
+    "store_network": "Маленькая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "д. Соликамск",
+      "street": "ул. Шоссейная",
+      "house": "489",
+      "postal_code": "454597",
+      "coordinates": {
+        "latitude": -21.881102,
+        "longitude": 124.949567
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1014",
+      "name": "Встать",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 1,
+      "unit": "шт",
+      "price_per_unit": 101.48,
+      "total_price": 101.48,
+      "kbju": {
+        "calories": 121.5,
+        "protein": 18.1,
+        "fat": 14.1,
+        "carbohydrates": 31.1
+      },
+      "manufacturer": {
+        "name": "Группа Синара",
+        "country": "Россия",
+        "website": "https://oao.ru",
+        "inn": "2104427261"
+      }
+    }
+  ],
+  "total_amount": 101.48,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "г. Каневская",
+    "street": "пер. Буденного",
+    "house": "45",
+    "apartment": "37",
+    "postal_code": "842632"
+  },
+  "purchase_datetime": "2025-08-14T23:41:54.528639"
+}

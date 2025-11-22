@@ -1,0 +1,101 @@
+{
+  "purchase_id": "ord-00151",
+  "customer": {
+    "customer_id": "cus-1012",
+    "first_name": "Изот",
+    "last_name": "Дьячкова"
+  },
+  "store": {
+    "store_id": "store-034",
+    "store_name": "Маленькая Пикча — Магазин на наб. Солнечная",
+    "store_network": "Маленькая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "г. Томари",
+      "street": "бул. Торговый",
+      "house": "9/1",
+      "postal_code": "889465",
+      "coordinates": {
+        "latitude": -50.8350695,
+        "longitude": 55.791343
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1015",
+      "name": "Мальчишка",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 51.88,
+      "total_price": 103.76,
+      "kbju": {
+        "calories": 230.6,
+        "protein": 12.4,
+        "fat": 4.9,
+        "carbohydrates": 19.9
+      },
+      "manufacturer": {
+        "name": "Тетерин и партнеры",
+        "country": "Россия",
+        "website": "https://mosmetrostro.biz",
+        "inn": "9089425727"
+      }
+    },
+    {
+      "product_id": "prd-1009",
+      "name": "Дальний",
+      "category": "🥛 Молочные продукты",
+      "quantity": 1,
+      "unit": "шт",
+      "price_per_unit": 111.37,
+      "total_price": 111.37,
+      "kbju": {
+        "calories": 76.2,
+        "protein": 4.8,
+        "fat": 14.9,
+        "carbohydrates": 7.7
+      },
+      "manufacturer": {
+        "name": "НПО «Максимова, Кудрявцев и Гусева»",
+        "country": "Россия",
+        "website": "https://burov.net",
+        "inn": "2681948464"
+      }
+    },
+    {
+      "product_id": "prd-1017",
+      "name": "Хлеб",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 1,
+      "unit": "шт",
+      "price_per_unit": 182.36,
+      "total_price": 182.36,
+      "kbju": {
+        "calories": 210.1,
+        "protein": 1.9,
+        "fat": 11.2,
+        "carbohydrates": 8.9
+      },
+      "manufacturer": {
+        "name": "ООО «Виноградов, Куликов и Носков»",
+        "country": "Россия",
+        "website": "https://kastorama.net",
+        "inn": "7465522321"
+      }
+    }
+  ],
+  "total_amount": 397.49,
+  "payment_method": "card",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "к. Чусовой",
+    "street": "ул. Королева",
+    "house": "18",
+    "apartment": "33",
+    "postal_code": "748328"
+  },
+  "purchase_datetime": "2025-06-19T23:41:54.582662"
+}

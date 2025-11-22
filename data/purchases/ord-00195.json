@@ -1,0 +1,59 @@
+{
+  "purchase_id": "ord-00195",
+  "customer": {
+    "customer_id": "cus-1000",
+    "first_name": "Аверкий",
+    "last_name": "Михеева"
+  },
+  "store": {
+    "store_id": "store-041",
+    "store_name": "Маленькая Пикча — Магазин на пер. Просвещения",
+    "store_network": "Маленькая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "д. Партизанск",
+      "street": "наб. Сахалинская",
+      "house": "10",
+      "postal_code": "421167",
+      "coordinates": {
+        "latitude": -46.8065635,
+        "longitude": 153.072497
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1015",
+      "name": "Мальчишка",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 5,
+      "unit": "шт",
+      "price_per_unit": 51.88,
+      "total_price": 259.4,
+      "kbju": {
+        "calories": 230.6,
+        "protein": 12.4,
+        "fat": 4.9,
+        "carbohydrates": 19.9
+      },
+      "manufacturer": {
+        "name": "Тетерин и партнеры",
+        "country": "Россия",
+        "website": "https://mosmetrostro.biz",
+        "inn": "9089425727"
+      }
+    }
+  ],
+  "total_amount": 259.4,
+  "payment_method": "card",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "ст. Сунтар",
+    "street": "алл. Коминтерна",
+    "house": "37",
+    "apartment": "34",
+    "postal_code": "775802"
+  },
+  "purchase_datetime": "2025-06-23T23:41:54.603689"
+}

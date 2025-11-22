@@ -1,0 +1,59 @@
+{
+  "purchase_id": "ord-00121",
+  "customer": {
+    "customer_id": "cus-1019",
+    "first_name": "Фотий",
+    "last_name": "Большаков"
+  },
+  "store": {
+    "store_id": "store-023",
+    "store_name": "Большая Пикча — Магазин на ш. Леваневского",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "ст. Ардон",
+      "street": "наб. Красная",
+      "house": "86",
+      "postal_code": "871158",
+      "coordinates": {
+        "latitude": 10.433254,
+        "longitude": 32.879597
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1001",
+      "name": "Идея",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 1,
+      "unit": "шт",
+      "price_per_unit": 246.61,
+      "total_price": 246.61,
+      "kbju": {
+        "calories": 283.0,
+        "protein": 19.7,
+        "fat": 2.5,
+        "carbohydrates": 6.1
+      },
+      "manufacturer": {
+        "name": "Жданов Инкорпорэйтед",
+        "country": "Россия",
+        "website": "https://rao.org",
+        "inn": "2241969306"
+      }
+    }
+  ],
+  "total_amount": 246.61,
+  "payment_method": "card",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "ст. Печенга",
+    "street": "бул. Бабушкина",
+    "house": "7/9",
+    "apartment": "84",
+    "postal_code": "868737"
+  },
+  "purchase_datetime": "2025-06-11T23:41:54.568664"
+}

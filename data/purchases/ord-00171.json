@@ -1,0 +1,101 @@
+{
+  "purchase_id": "ord-00171",
+  "customer": {
+    "customer_id": "cus-1036",
+    "first_name": "Маргарита",
+    "last_name": "Архипов"
+  },
+  "store": {
+    "store_id": "store-036",
+    "store_name": "Маленькая Пикча — Магазин на наб. Крымская",
+    "store_network": "Маленькая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "г. Тосно",
+      "street": "пр. Коммуны",
+      "house": "61",
+      "postal_code": "729340",
+      "coordinates": {
+        "latitude": -81.8197575,
+        "longitude": 147.628444
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1018",
+      "name": "Песенка",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 118.7,
+      "total_price": 356.1,
+      "kbju": {
+        "calories": 232.8,
+        "protein": 19.7,
+        "fat": 7.2,
+        "carbohydrates": 22.0
+      },
+      "manufacturer": {
+        "name": "АО «Филатова, Турова и Титов»",
+        "country": "Россия",
+        "website": "https://rao.ru",
+        "inn": "3944322578"
+      }
+    },
+    {
+      "product_id": "prd-1001",
+      "name": "Идея",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 246.61,
+      "total_price": 493.22,
+      "kbju": {
+        "calories": 283.0,
+        "protein": 19.7,
+        "fat": 2.5,
+        "carbohydrates": 6.1
+      },
+      "manufacturer": {
+        "name": "Жданов Инкорпорэйтед",
+        "country": "Россия",
+        "website": "https://rao.org",
+        "inn": "2241969306"
+      }
+    },
+    {
+      "product_id": "prd-1012",
+      "name": "Основание",
+      "category": "🥛 Молочные продукты",
+      "quantity": 1,
+      "unit": "шт",
+      "price_per_unit": 171.88,
+      "total_price": 171.88,
+      "kbju": {
+        "calories": 145.7,
+        "protein": 11.3,
+        "fat": 4.3,
+        "carbohydrates": 10.1
+      },
+      "manufacturer": {
+        "name": "Уваров Инк",
+        "country": "Россия",
+        "website": "https://rao.ru",
+        "inn": "4118233430"
+      }
+    }
+  ],
+  "total_amount": 1021.2,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "г. Советский",
+    "street": "ш. Сплавное",
+    "house": "7",
+    "apartment": "82",
+    "postal_code": "220429"
+  },
+  "purchase_datetime": "2025-06-18T23:41:54.591663"
+}

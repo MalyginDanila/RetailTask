@@ -1,0 +1,59 @@
+{
+  "purchase_id": "ord-00110",
+  "customer": {
+    "customer_id": "cus-1021",
+    "first_name": "Мирослав",
+    "last_name": "Петров"
+  },
+  "store": {
+    "store_id": "store-029",
+    "store_name": "Большая Пикча — Магазин на ул. Строителей",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "д. Шенкурск",
+      "street": "пер. Щорса",
+      "house": "523",
+      "postal_code": "641349",
+      "coordinates": {
+        "latitude": 10.010981,
+        "longitude": 52.492904
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1002",
+      "name": "Прошептать",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 1,
+      "unit": "шт",
+      "price_per_unit": 147.09,
+      "total_price": 147.09,
+      "kbju": {
+        "calories": 59.4,
+        "protein": 1.1,
+        "fat": 9.5,
+        "carbohydrates": 21.5
+      },
+      "manufacturer": {
+        "name": "Ростелеком",
+        "country": "Россия",
+        "website": "https://rao.edu",
+        "inn": "2473523094"
+      }
+    }
+  ],
+  "total_amount": 147.09,
+  "payment_method": "card",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "г. Пышма",
+    "street": "ул. Культуры",
+    "house": "14",
+    "apartment": "50",
+    "postal_code": "952696"
+  },
+  "purchase_datetime": "2025-06-01T23:41:54.564662"
+}

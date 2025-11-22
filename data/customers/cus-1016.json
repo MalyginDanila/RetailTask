@@ -1,0 +1,36 @@
+{
+  "customer_id": "cus-1016",
+  "first_name": "Ирина",
+  "last_name": "Исаев",
+  "email": "konovalovsaveli@example.org",
+  "phone": "8 235 449 0140",
+  "birth_date": "1976-12-03",
+  "gender": "female",
+  "registration_date": "2025-08-27T23:41:54.502978",
+  "is_loyalty_member": true,
+  "loyalty_card_number": "LOYAL-F46330C008",
+  "purchase_location": {
+    "country": "Россия",
+    "city": "с. Ачхой Мартан",
+    "street": "пер. Советской Армии",
+    "house": "8",
+    "postal_code": "897062",
+    "coordinates": {
+      "latitude": -75.76193,
+      "longitude": 3.20946
+    }
+  },
+  "delivery_address": {
+    "country": "Россия",
+    "city": "с. Ачхой Мартан",
+    "street": "пер. Высоковольтный",
+    "house": "7/7",
+    "apartment": "59",
+    "postal_code": "376236"
+  },
+  "preferences": {
+    "preferred_language": "ru",
+    "preferred_payment_method": "card",
+    "receive_promotions": false
+  }
+}

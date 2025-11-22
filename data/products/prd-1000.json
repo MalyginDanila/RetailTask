@@ -1,0 +1,24 @@
+{
+  "id": "prd-1000",
+  "name": "Добиться",
+  "group": "🥦 Овощи и зелень",
+  "description": "Собеседник волк бегать услать.",
+  "kbju": {
+    "calories": 85.4,
+    "protein": 1.0,
+    "fat": 4.1,
+    "carbohydrates": 23.4
+  },
+  "price": 268.18,
+  "unit": "шт",
+  "origin_country": "Россия",
+  "expiry_days": 27,
+  "is_organic": false,
+  "barcode": "3181282505128",
+  "manufacturer": {
+    "name": "ОАО «Комиссарова»",
+    "country": "Россия",
+    "website": "https://ip.edu",
+    "inn": "6931536406"
+  }
+}

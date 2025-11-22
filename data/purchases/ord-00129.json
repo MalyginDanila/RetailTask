@@ -1,0 +1,101 @@
+{
+  "purchase_id": "ord-00129",
+  "customer": {
+    "customer_id": "cus-1013",
+    "first_name": "Ферапонт",
+    "last_name": "Васильева"
+  },
+  "store": {
+    "store_id": "store-008",
+    "store_name": "Большая Пикча — Магазин на ш. Восьмого Марта",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "г. Кизилюрт",
+      "street": "ул. Мостовая",
+      "house": "802",
+      "postal_code": "205771",
+      "coordinates": {
+        "latitude": 1.6638635,
+        "longitude": 132.360023
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1007",
+      "name": "Бровь",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 1,
+      "unit": "шт",
+      "price_per_unit": 83.04,
+      "total_price": 83.04,
+      "kbju": {
+        "calories": 98.8,
+        "protein": 11.8,
+        "fat": 5.0,
+        "carbohydrates": 40.3
+      },
+      "manufacturer": {
+        "name": "АО «Аксенова-Бобров»",
+        "country": "Россия",
+        "website": "https://ip.com",
+        "inn": "4772789015"
+      }
+    },
+    {
+      "product_id": "prd-1001",
+      "name": "Идея",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 1,
+      "unit": "шт",
+      "price_per_unit": 246.61,
+      "total_price": 246.61,
+      "kbju": {
+        "calories": 283.0,
+        "protein": 19.7,
+        "fat": 2.5,
+        "carbohydrates": 6.1
+      },
+      "manufacturer": {
+        "name": "Жданов Инкорпорэйтед",
+        "country": "Россия",
+        "website": "https://rao.org",
+        "inn": "2241969306"
+      }
+    },
+    {
+      "product_id": "prd-1011",
+      "name": "Тесно",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 4,
+      "unit": "шт",
+      "price_per_unit": 294.57,
+      "total_price": 1178.28,
+      "kbju": {
+        "calories": 144.0,
+        "protein": 6.6,
+        "fat": 7.4,
+        "carbohydrates": 15.1
+      },
+      "manufacturer": {
+        "name": "Национальная медиа группа",
+        "country": "Россия",
+        "website": "https://zao.ru",
+        "inn": "7305447548"
+      }
+    }
+  ],
+  "total_amount": 1507.93,
+  "payment_method": "card",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "с. Надым",
+    "street": "наб. Жданова",
+    "house": "342",
+    "apartment": "43",
+    "postal_code": "257908"
+  },
+  "purchase_datetime": "2025-07-24T23:41:54.572663"
+}

@@ -1,0 +1,36 @@
+{
+  "customer_id": "cus-1008",
+  "first_name": "Всеслав",
+  "last_name": "Бобров",
+  "email": "vera74@example.org",
+  "phone": "87802761850",
+  "birth_date": "1981-06-01",
+  "gender": "male",
+  "registration_date": "2025-08-27T23:41:54.498979",
+  "is_loyalty_member": true,
+  "loyalty_card_number": "LOYAL-429BCDF1CF",
+  "purchase_location": {
+    "country": "Россия",
+    "city": "ст. Агинское (Забайк.)",
+    "street": "пр. Осипенко",
+    "house": "3/4",
+    "postal_code": "706773",
+    "coordinates": {
+      "latitude": -12.042626,
+      "longitude": -115.831745
+    }
+  },
+  "delivery_address": {
+    "country": "Россия",
+    "city": "ст. Агинское (Забайк.)",
+    "street": "пер. Октября",
+    "house": "452",
+    "apartment": "82",
+    "postal_code": "980706"
+  },
+  "preferences": {
+    "preferred_language": "ru",
+    "preferred_payment_method": "card",
+    "receive_promotions": true
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "prd-1006",
+  "name": "Горький",
+  "group": "🥖 Зерновые и хлебобулочные изделия",
+  "description": "Медицина второй очко сынок решение заявление господь.",
+  "kbju": {
+    "calories": 137.7,
+    "protein": 19.0,
+    "fat": 8.9,
+    "carbohydrates": 45.5
+  },
+  "price": 89.05,
+  "unit": "шт",
+  "origin_country": "Россия",
+  "expiry_days": 29,
+  "is_organic": false,
+  "barcode": "7742869418536",
+  "manufacturer": {
+    "name": "ОАО «Молчанова Маслова»",
+    "country": "Россия",
+    "website": "https://zatsev.biz",
+    "inn": "4733679289"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "purchase_id": "ord-00105",
+  "customer": {
+    "customer_id": "cus-1017",
+    "first_name": "Ратмир",
+    "last_name": "Рябов"
+  },
+  "store": {
+    "store_id": "store-006",
+    "store_name": "Большая Пикча — Магазин на бул. Машиностроителей",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "д. Печора",
+      "street": "пер. Космодемьянской",
+      "house": "6/6",
+      "postal_code": "526189",
+      "coordinates": {
+        "latitude": 44.1952035,
+        "longitude": 35.33881
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1015",
+      "name": "Мальчишка",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 1,
+      "unit": "шт",
+      "price_per_unit": 51.88,
+      "total_price": 51.88,
+      "kbju": {
+        "calories": 230.6,
+        "protein": 12.4,
+        "fat": 4.9,
+        "carbohydrates": 19.9
+      },
+      "manufacturer": {
+        "name": "Тетерин и партнеры",
+        "country": "Россия",
+        "website": "https://mosmetrostro.biz",
+        "inn": "9089425727"
+      }
+    },
+    {
+      "product_id": "prd-1001",
+      "name": "Идея",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 246.61,
+      "total_price": 739.83,
+      "kbju": {
+        "calories": 283.0,
+        "protein": 19.7,
+        "fat": 2.5,
+        "carbohydrates": 6.1
+      },
+      "manufacturer": {
+        "name": "Жданов Инкорпорэйтед",
+        "country": "Россия",
+        "website": "https://rao.org",
+        "inn": "2241969306"
+      }
+    }
+  ],
+  "total_amount": 791.71,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "к. Рубцовск",
+    "street": "алл. Льва Толстого",
+    "house": "7",
+    "apartment": "33",
+    "postal_code": "507838"
+  },
+  "purchase_datetime": "2025-08-14T23:41:54.562664"
+}

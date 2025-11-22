@@ -1,0 +1,39 @@
+{
+  "store_id": "store-010",
+  "store_name": "Большая Пикча — Магазин на пр. Снежный",
+  "store_network": "Большая Пикча",
+  "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+  "type": "offline",
+  "categories": [
+    "🥖 Зерновые и хлебобулочные изделия",
+    "🥩 Мясо, рыба, яйца и бобовые",
+    "🥛 Молочные продукты",
+    "🍏 Фрукты и ягоды",
+    "🥦 Овощи и зелень"
+  ],
+  "manager": {
+    "name": "Королева Вера Аркадьевна",
+    "phone": "+7 (135) 721-9977",
+    "email": "olebedev@example.com"
+  },
+  "location": {
+    "country": "Россия",
+    "city": "ст. Снежинск",
+    "street": "алл. Кирпичная",
+    "house": "11",
+    "postal_code": "764344",
+    "coordinates": {
+      "latitude": 9.0973155,
+      "longitude": 134.371614
+    }
+  },
+  "opening_hours": {
+    "mon_fri": "09:00-21:00",
+    "sat": "10:00-20:00",
+    "sun": "10:00-18:00"
+  },
+  "accepts_online_orders": true,
+  "delivery_available": true,
+  "warehouse_connected": true,
+  "last_inventory_date": "2025-08-27"
+}

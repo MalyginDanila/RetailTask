@@ -1,0 +1,36 @@
+{
+  "customer_id": "cus-1039",
+  "first_name": "Василиса",
+  "last_name": "Егорова",
+  "email": "simon2020@example.net",
+  "phone": "89609791381",
+  "birth_date": "1991-09-21",
+  "gender": "female",
+  "registration_date": "2025-08-27T23:41:54.513980",
+  "is_loyalty_member": true,
+  "loyalty_card_number": "LOYAL-A928F89319",
+  "purchase_location": {
+    "country": "Россия",
+    "city": "ст. Арсеньев",
+    "street": "ш. Космодемьянской",
+    "house": "1",
+    "postal_code": "013957",
+    "coordinates": {
+      "latitude": 9.869659,
+      "longitude": 55.415197
+    }
+  },
+  "delivery_address": {
+    "country": "Россия",
+    "city": "ст. Арсеньев",
+    "street": "наб. Локомотивная",
+    "house": "3",
+    "apartment": "17",
+    "postal_code": "043468"
+  },
+  "preferences": {
+    "preferred_language": "ru",
+    "preferred_payment_method": "cash",
+    "receive_promotions": true
+  }
+}

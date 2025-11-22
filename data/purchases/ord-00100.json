@@ -1,0 +1,59 @@
+{
+  "purchase_id": "ord-00100",
+  "customer": {
+    "customer_id": "cus-1030",
+    "first_name": "Ратмир",
+    "last_name": "Гущин"
+  },
+  "store": {
+    "store_id": "store-025",
+    "store_name": "Большая Пикча — Магазин на пер. Строительный",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "д. Великие Луки",
+      "street": "ш. Хвойное",
+      "house": "378",
+      "postal_code": "291536",
+      "coordinates": {
+        "latitude": 32.7529605,
+        "longitude": -101.768152
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1008",
+      "name": "Помолчать",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 112.76,
+      "total_price": 338.28,
+      "kbju": {
+        "calories": 214.0,
+        "protein": 19.3,
+        "fat": 11.1,
+        "carbohydrates": 22.5
+      },
+      "manufacturer": {
+        "name": "ОАО «Сорокин Воронов»",
+        "country": "Россия",
+        "website": "https://ip.ru",
+        "inn": "6330685907"
+      }
+    }
+  ],
+  "total_amount": 338.28,
+  "payment_method": "cash",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "клх Тымовское",
+    "street": "алл. Труда",
+    "house": "24",
+    "apartment": "3",
+    "postal_code": "383577"
+  },
+  "purchase_datetime": "2025-08-20T23:41:54.560662"
+}

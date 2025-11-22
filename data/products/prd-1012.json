@@ -1,0 +1,24 @@
+{
+  "id": "prd-1012",
+  "name": "Основание",
+  "group": "🥛 Молочные продукты",
+  "description": "Написать построить триста стакан низкий.",
+  "kbju": {
+    "calories": 145.7,
+    "protein": 11.3,
+    "fat": 4.3,
+    "carbohydrates": 10.1
+  },
+  "price": 171.88,
+  "unit": "шт",
+  "origin_country": "Россия",
+  "expiry_days": 11,
+  "is_organic": true,
+  "barcode": "3086851007211",
+  "manufacturer": {
+    "name": "Уваров Инк",
+    "country": "Россия",
+    "website": "https://rao.ru",
+    "inn": "4118233430"
+  }
+}

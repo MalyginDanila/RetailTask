@@ -1,0 +1,39 @@
+{
+  "store_id": "store-037",
+  "store_name": "Маленькая Пикча — Магазин на пр. Чкалова",
+  "store_network": "Маленькая Пикча",
+  "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+  "type": "offline",
+  "categories": [
+    "🥖 Зерновые и хлебобулочные изделия",
+    "🥩 Мясо, рыба, яйца и бобовые",
+    "🥛 Молочные продукты",
+    "🍏 Фрукты и ягоды",
+    "🥦 Овощи и зелень"
+  ],
+  "manager": {
+    "name": "Елизар Алексеевич Николаев",
+    "phone": "+78544530659",
+    "email": "trofimovgennadi@example.org"
+  },
+  "location": {
+    "country": "Россия",
+    "city": "г. Советский",
+    "street": "наб. Транспортная",
+    "house": "2/8",
+    "postal_code": "592128",
+    "coordinates": {
+      "latitude": 48.8514225,
+      "longitude": 147.354786
+    }
+  },
+  "opening_hours": {
+    "mon_fri": "09:00-21:00",
+    "sat": "10:00-20:00",
+    "sun": "10:00-18:00"
+  },
+  "accepts_online_orders": true,
+  "delivery_available": true,
+  "warehouse_connected": false,
+  "last_inventory_date": "2025-08-27"
+}

@@ -1,0 +1,36 @@
+{
+  "customer_id": "cus-1002",
+  "first_name": "Капитон",
+  "last_name": "Панфилова",
+  "email": "vasilevauljana@example.net",
+  "phone": "8 (975) 568-3365",
+  "birth_date": "1988-02-16",
+  "gender": "female",
+  "registration_date": "2025-08-27T23:41:54.494979",
+  "is_loyalty_member": true,
+  "loyalty_card_number": "LOYAL-6F6A1A8093",
+  "purchase_location": {
+    "country": "Россия",
+    "city": "г. Нарткала",
+    "street": "наб. Больничная",
+    "house": "5",
+    "postal_code": "931826",
+    "coordinates": {
+      "latitude": -61.184223,
+      "longitude": 100.022746
+    }
+  },
+  "delivery_address": {
+    "country": "Россия",
+    "city": "г. Нарткала",
+    "street": "алл. Специалистов",
+    "house": "1",
+    "apartment": "73",
+    "postal_code": "848993"
+  },
+  "preferences": {
+    "preferred_language": "ru",
+    "preferred_payment_method": "card",
+    "receive_promotions": false
+  }
+}

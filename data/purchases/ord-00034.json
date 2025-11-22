@@ -1,0 +1,80 @@
+{
+  "purchase_id": "ord-00034",
+  "customer": {
+    "customer_id": "cus-1014",
+    "first_name": "Глеб",
+    "last_name": "Костин"
+  },
+  "store": {
+    "store_id": "store-018",
+    "store_name": "Большая Пикча — Магазин на бул. Садовый",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "к. Рубцовск",
+      "street": "ш. Радужное",
+      "house": "436",
+      "postal_code": "845411",
+      "coordinates": {
+        "latitude": 54.182005,
+        "longitude": -101.268418
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1016",
+      "name": "Банк",
+      "category": "🥛 Молочные продукты",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 54.71,
+      "total_price": 164.13,
+      "kbju": {
+        "calories": 197.8,
+        "protein": 5.8,
+        "fat": 2.9,
+        "carbohydrates": 28.9
+      },
+      "manufacturer": {
+        "name": "НПО «Смирнова-Давыдов»",
+        "country": "Россия",
+        "website": "https://rao.biz",
+        "inn": "7106887162"
+      }
+    },
+    {
+      "product_id": "prd-1010",
+      "name": "Спалить",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 5,
+      "unit": "шт",
+      "price_per_unit": 91.37,
+      "total_price": 456.85,
+      "kbju": {
+        "calories": 292.4,
+        "protein": 18.1,
+        "fat": 5.4,
+        "carbohydrates": 10.1
+      },
+      "manufacturer": {
+        "name": "ИП «Якушева, Уварова и Кириллова»",
+        "country": "Россия",
+        "website": "https://ooo.com",
+        "inn": "6445802880"
+      }
+    }
+  ],
+  "total_amount": 620.98,
+  "payment_method": "card",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "клх Кирово-Чепецк",
+    "street": "алл. Ленинская",
+    "house": "6",
+    "apartment": "32",
+    "postal_code": "299635"
+  },
+  "purchase_datetime": "2025-08-22T23:41:54.531638"
+}

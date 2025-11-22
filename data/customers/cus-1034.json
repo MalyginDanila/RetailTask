@@ -1,0 +1,36 @@
+{
+  "customer_id": "cus-1034",
+  "first_name": "Андроник",
+  "last_name": "Карпова",
+  "email": "abramovaalevtina@example.org",
+  "phone": "8 (247) 043-2725",
+  "birth_date": "1989-06-24",
+  "gender": "male",
+  "registration_date": "2025-08-27T23:41:54.511979",
+  "is_loyalty_member": true,
+  "loyalty_card_number": "LOYAL-4851146CC3",
+  "purchase_location": {
+    "country": "Россия",
+    "city": "г. Курск",
+    "street": "ул. Войкова",
+    "house": "99",
+    "postal_code": "675470",
+    "coordinates": {
+      "latitude": 2.300757,
+      "longitude": -157.630499
+    }
+  },
+  "delivery_address": {
+    "country": "Россия",
+    "city": "г. Курск",
+    "street": "бул. Авиационный",
+    "house": "8",
+    "apartment": "72",
+    "postal_code": "593593"
+  },
+  "preferences": {
+    "preferred_language": "ru",
+    "preferred_payment_method": "cash",
+    "receive_promotions": false
+  }
+}

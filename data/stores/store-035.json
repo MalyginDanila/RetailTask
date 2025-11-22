@@ -1,0 +1,39 @@
+{
+  "store_id": "store-035",
+  "store_name": "Маленькая Пикча — Магазин на алл. Речная",
+  "store_network": "Маленькая Пикча",
+  "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+  "type": "offline",
+  "categories": [
+    "🥖 Зерновые и хлебобулочные изделия",
+    "🥩 Мясо, рыба, яйца и бобовые",
+    "🥛 Молочные продукты",
+    "🍏 Фрукты и ягоды",
+    "🥦 Овощи и зелень"
+  ],
+  "manager": {
+    "name": "Тимофей Дмитриевич Горшков",
+    "phone": "83272418740",
+    "email": "nikon_1988@example.net"
+  },
+  "location": {
+    "country": "Россия",
+    "city": "г. Курск",
+    "street": "ул. Войкова",
+    "house": "99",
+    "postal_code": "675470",
+    "coordinates": {
+      "latitude": 2.300757,
+      "longitude": -157.630499
+    }
+  },
+  "opening_hours": {
+    "mon_fri": "09:00-21:00",
+    "sat": "10:00-20:00",
+    "sun": "10:00-18:00"
+  },
+  "accepts_online_orders": true,
+  "delivery_available": true,
+  "warehouse_connected": false,
+  "last_inventory_date": "2025-08-27"
+}

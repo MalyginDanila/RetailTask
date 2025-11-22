@@ -1,0 +1,39 @@
+{
+  "store_id": "store-001",
+  "store_name": "Большая Пикча — Магазин на ш. Покровское",
+  "store_network": "Большая Пикча",
+  "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+  "type": "offline",
+  "categories": [
+    "🥖 Зерновые и хлебобулочные изделия",
+    "🥩 Мясо, рыба, яйца и бобовые",
+    "🥛 Молочные продукты",
+    "🍏 Фрукты и ягоды",
+    "🥦 Овощи и зелень"
+  ],
+  "manager": {
+    "name": "Вера Игоревна Кудрявцева",
+    "phone": "+7 806 018 92 56",
+    "email": "gorde1983@example.net"
+  },
+  "location": {
+    "country": "Россия",
+    "city": "ст. Сунтар",
+    "street": "ш. Приморское",
+    "house": "634",
+    "postal_code": "312213",
+    "coordinates": {
+      "latitude": -27.576079,
+      "longitude": -97.62843
+    }
+  },
+  "opening_hours": {
+    "mon_fri": "09:00-21:00",
+    "sat": "10:00-20:00",
+    "sun": "10:00-18:00"
+  },
+  "accepts_online_orders": true,
+  "delivery_available": true,
+  "warehouse_connected": false,
+  "last_inventory_date": "2025-08-27"
+}

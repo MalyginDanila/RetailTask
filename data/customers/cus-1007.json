@@ -1,0 +1,36 @@
+{
+  "customer_id": "cus-1007",
+  "first_name": "Харлампий",
+  "last_name": "Орлова",
+  "email": "sofija_1987@example.net",
+  "phone": "8 (526) 597-8733",
+  "birth_date": "1956-10-16",
+  "gender": "male",
+  "registration_date": "2025-08-27T23:41:54.497980",
+  "is_loyalty_member": true,
+  "loyalty_card_number": "LOYAL-8EB3B1BD05",
+  "purchase_location": {
+    "country": "Россия",
+    "city": "г. Кизилюрт",
+    "street": "ул. Мостовая",
+    "house": "802",
+    "postal_code": "205771",
+    "coordinates": {
+      "latitude": 1.6638635,
+      "longitude": 132.360023
+    }
+  },
+  "delivery_address": {
+    "country": "Россия",
+    "city": "г. Кизилюрт",
+    "street": "ш. К.Маркса",
+    "house": "877",
+    "apartment": "99",
+    "postal_code": "818909"
+  },
+  "preferences": {
+    "preferred_language": "ru",
+    "preferred_payment_method": "cash",
+    "receive_promotions": false
+  }
+}

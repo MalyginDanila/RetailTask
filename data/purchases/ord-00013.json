@@ -1,0 +1,80 @@
+{
+  "purchase_id": "ord-00013",
+  "customer": {
+    "customer_id": "cus-1031",
+    "first_name": "Ксения",
+    "last_name": "Шашкова"
+  },
+  "store": {
+    "store_id": "store-030",
+    "store_name": "Большая Пикча — Магазин на наб. Целинная",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "к. Вендинга",
+      "street": "пр. Воровского",
+      "house": "9",
+      "postal_code": "569482",
+      "coordinates": {
+        "latitude": 70.524335,
+        "longitude": -160.095065
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1007",
+      "name": "Бровь",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 83.04,
+      "total_price": 249.12,
+      "kbju": {
+        "calories": 98.8,
+        "protein": 11.8,
+        "fat": 5.0,
+        "carbohydrates": 40.3
+      },
+      "manufacturer": {
+        "name": "АО «Аксенова-Бобров»",
+        "country": "Россия",
+        "website": "https://ip.com",
+        "inn": "4772789015"
+      }
+    },
+    {
+      "product_id": "prd-1014",
+      "name": "Встать",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 4,
+      "unit": "шт",
+      "price_per_unit": 101.48,
+      "total_price": 405.92,
+      "kbju": {
+        "calories": 121.5,
+        "protein": 18.1,
+        "fat": 14.1,
+        "carbohydrates": 31.1
+      },
+      "manufacturer": {
+        "name": "Группа Синара",
+        "country": "Россия",
+        "website": "https://oao.ru",
+        "inn": "2104427261"
+      }
+    }
+  ],
+  "total_amount": 655.04,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "д. Нязепетровск",
+    "street": "алл. Мелиораторов",
+    "house": "1/9",
+    "apartment": "40",
+    "postal_code": "644342"
+  },
+  "purchase_datetime": "2025-08-14T23:41:54.522639"
+}

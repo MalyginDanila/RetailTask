@@ -1,0 +1,80 @@
+{
+  "purchase_id": "ord-00082",
+  "customer": {
+    "customer_id": "cus-1043",
+    "first_name": "Юрий",
+    "last_name": "Родионова"
+  },
+  "store": {
+    "store_id": "store-001",
+    "store_name": "Большая Пикча — Магазин на ш. Покровское",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "ст. Сунтар",
+      "street": "ш. Приморское",
+      "house": "634",
+      "postal_code": "312213",
+      "coordinates": {
+        "latitude": -27.576079,
+        "longitude": -97.62843
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1017",
+      "name": "Хлеб",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 5,
+      "unit": "шт",
+      "price_per_unit": 182.36,
+      "total_price": 911.8,
+      "kbju": {
+        "calories": 210.1,
+        "protein": 1.9,
+        "fat": 11.2,
+        "carbohydrates": 8.9
+      },
+      "manufacturer": {
+        "name": "ООО «Виноградов, Куликов и Носков»",
+        "country": "Россия",
+        "website": "https://kastorama.net",
+        "inn": "7465522321"
+      }
+    },
+    {
+      "product_id": "prd-1008",
+      "name": "Помолчать",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 4,
+      "unit": "шт",
+      "price_per_unit": 112.76,
+      "total_price": 451.04,
+      "kbju": {
+        "calories": 214.0,
+        "protein": 19.3,
+        "fat": 11.1,
+        "carbohydrates": 22.5
+      },
+      "manufacturer": {
+        "name": "ОАО «Сорокин Воронов»",
+        "country": "Россия",
+        "website": "https://ip.ru",
+        "inn": "6330685907"
+      }
+    }
+  ],
+  "total_amount": 1362.84,
+  "payment_method": "card",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "д. Ребриха",
+    "street": "бул. Мельничный",
+    "house": "599",
+    "apartment": "2",
+    "postal_code": "591055"
+  },
+  "purchase_datetime": "2025-08-04T23:41:54.552500"
+}

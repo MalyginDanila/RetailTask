@@ -1,0 +1,101 @@
+{
+  "purchase_id": "ord-00193",
+  "customer": {
+    "customer_id": "cus-1033",
+    "first_name": "Гурий",
+    "last_name": "Денисова"
+  },
+  "store": {
+    "store_id": "store-009",
+    "store_name": "Большая Пикча — Магазин на ш. Восточное",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "ст. Агинское (Забайк.)",
+      "street": "пр. Осипенко",
+      "house": "3/4",
+      "postal_code": "706773",
+      "coordinates": {
+        "latitude": -12.042626,
+        "longitude": -115.831745
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1016",
+      "name": "Банк",
+      "category": "🥛 Молочные продукты",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 54.71,
+      "total_price": 164.13,
+      "kbju": {
+        "calories": 197.8,
+        "protein": 5.8,
+        "fat": 2.9,
+        "carbohydrates": 28.9
+      },
+      "manufacturer": {
+        "name": "НПО «Смирнова-Давыдов»",
+        "country": "Россия",
+        "website": "https://rao.biz",
+        "inn": "7106887162"
+      }
+    },
+    {
+      "product_id": "prd-1003",
+      "name": "Тяжелый",
+      "category": "🥛 Молочные продукты",
+      "quantity": 4,
+      "unit": "шт",
+      "price_per_unit": 278.85,
+      "total_price": 1115.4,
+      "kbju": {
+        "calories": 200.0,
+        "protein": 17.7,
+        "fat": 5.5,
+        "carbohydrates": 24.0
+      },
+      "manufacturer": {
+        "name": "ЗАО «Давыдов, Симонов и Соколова»",
+        "country": "Россия",
+        "website": "https://npo.info",
+        "inn": "9405013144"
+      }
+    },
+    {
+      "product_id": "prd-1001",
+      "name": "Идея",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 246.61,
+      "total_price": 493.22,
+      "kbju": {
+        "calories": 283.0,
+        "protein": 19.7,
+        "fat": 2.5,
+        "carbohydrates": 6.1
+      },
+      "manufacturer": {
+        "name": "Жданов Инкорпорэйтед",
+        "country": "Россия",
+        "website": "https://rao.org",
+        "inn": "2241969306"
+      }
+    }
+  ],
+  "total_amount": 1772.75,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "г. Томари",
+    "street": "ул. Кутузова",
+    "house": "635",
+    "apartment": "51",
+    "postal_code": "271728"
+  },
+  "purchase_datetime": "2025-07-01T23:41:54.602690"
+}

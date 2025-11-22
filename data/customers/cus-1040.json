@@ -1,0 +1,36 @@
+{
+  "customer_id": "cus-1040",
+  "first_name": "Наталья",
+  "last_name": "Зыкова",
+  "email": "marianjakovlev@example.com",
+  "phone": "86187841259",
+  "birth_date": "1957-05-01",
+  "gender": "male",
+  "registration_date": "2025-08-27T23:41:54.514979",
+  "is_loyalty_member": true,
+  "loyalty_card_number": "LOYAL-F58E4FC47F",
+  "purchase_location": {
+    "country": "Россия",
+    "city": "д. Партизанск",
+    "street": "наб. Сахалинская",
+    "house": "10",
+    "postal_code": "421167",
+    "coordinates": {
+      "latitude": -46.8065635,
+      "longitude": 153.072497
+    }
+  },
+  "delivery_address": {
+    "country": "Россия",
+    "city": "д. Партизанск",
+    "street": "ш. Угловое",
+    "house": "94",
+    "apartment": "78",
+    "postal_code": "237729"
+  },
+  "preferences": {
+    "preferred_language": "ru",
+    "preferred_payment_method": "card",
+    "receive_promotions": false
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "prd-1016",
+  "name": "Банк",
+  "group": "🥛 Молочные продукты",
+  "description": "Казнь соответствие смеяться.",
+  "kbju": {
+    "calories": 197.8,
+    "protein": 5.8,
+    "fat": 2.9,
+    "carbohydrates": 28.9
+  },
+  "price": 54.71,
+  "unit": "шт",
+  "origin_country": "Россия",
+  "expiry_days": 8,
+  "is_organic": true,
+  "barcode": "4886863643648",
+  "manufacturer": {
+    "name": "НПО «Смирнова-Давыдов»",
+    "country": "Россия",
+    "website": "https://rao.biz",
+    "inn": "7106887162"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "prd-1014",
+  "name": "Встать",
+  "group": "🥦 Овощи и зелень",
+  "description": "Другой дрогнуть заработать расстегнуть пересечь.",
+  "kbju": {
+    "calories": 121.5,
+    "protein": 18.1,
+    "fat": 14.1,
+    "carbohydrates": 31.1
+  },
+  "price": 101.48,
+  "unit": "шт",
+  "origin_country": "Россия",
+  "expiry_days": 23,
+  "is_organic": true,
+  "barcode": "0671245067495",
+  "manufacturer": {
+    "name": "Группа Синара",
+    "country": "Россия",
+    "website": "https://oao.ru",
+    "inn": "2104427261"
+  }
+}

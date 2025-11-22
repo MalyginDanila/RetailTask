@@ -1,0 +1,101 @@
+{
+  "purchase_id": "ord-00177",
+  "customer": {
+    "customer_id": "cus-1037",
+    "first_name": "Валерий",
+    "last_name": "Жукова"
+  },
+  "store": {
+    "store_id": "store-016",
+    "store_name": "Большая Пикча — Магазин на пр. Рябиновый",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "д. Воркута",
+      "street": "ул. Кузнецкая",
+      "house": "8/4",
+      "postal_code": "431712",
+      "coordinates": {
+        "latitude": -13.2545385,
+        "longitude": -102.821593
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1014",
+      "name": "Встать",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 4,
+      "unit": "шт",
+      "price_per_unit": 101.48,
+      "total_price": 405.92,
+      "kbju": {
+        "calories": 121.5,
+        "protein": 18.1,
+        "fat": 14.1,
+        "carbohydrates": 31.1
+      },
+      "manufacturer": {
+        "name": "Группа Синара",
+        "country": "Россия",
+        "website": "https://oao.ru",
+        "inn": "2104427261"
+      }
+    },
+    {
+      "product_id": "prd-1015",
+      "name": "Мальчишка",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 5,
+      "unit": "шт",
+      "price_per_unit": 51.88,
+      "total_price": 259.4,
+      "kbju": {
+        "calories": 230.6,
+        "protein": 12.4,
+        "fat": 4.9,
+        "carbohydrates": 19.9
+      },
+      "manufacturer": {
+        "name": "Тетерин и партнеры",
+        "country": "Россия",
+        "website": "https://mosmetrostro.biz",
+        "inn": "9089425727"
+      }
+    },
+    {
+      "product_id": "prd-1004",
+      "name": "Июнь",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 1,
+      "unit": "шт",
+      "price_per_unit": 298.74,
+      "total_price": 298.74,
+      "kbju": {
+        "calories": 159.5,
+        "protein": 13.0,
+        "fat": 0.2,
+        "carbohydrates": 4.7
+      },
+      "manufacturer": {
+        "name": "РАО «Назаров Суворов»",
+        "country": "Россия",
+        "website": "https://tatenergosbit.edu",
+        "inn": "9987172661"
+      }
+    }
+  ],
+  "total_amount": 964.06,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "д. Кедровый",
+    "street": "ул. Строительная",
+    "house": "5",
+    "apartment": "36",
+    "postal_code": "564172"
+  },
+  "purchase_datetime": "2025-07-19T23:41:54.595663"
+}

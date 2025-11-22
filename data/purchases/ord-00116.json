@@ -1,0 +1,80 @@
+{
+  "purchase_id": "ord-00116",
+  "customer": {
+    "customer_id": "cus-1033",
+    "first_name": "Гурий",
+    "last_name": "Денисова"
+  },
+  "store": {
+    "store_id": "store-015",
+    "store_name": "Большая Пикча — Магазин на ул. Водников",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "клх Кирово-Чепецк",
+      "street": "ул. Тупиковая",
+      "house": "5",
+      "postal_code": "110105",
+      "coordinates": {
+        "latitude": 46.6386465,
+        "longitude": -99.724143
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1009",
+      "name": "Дальний",
+      "category": "🥛 Молочные продукты",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 111.37,
+      "total_price": 222.74,
+      "kbju": {
+        "calories": 76.2,
+        "protein": 4.8,
+        "fat": 14.9,
+        "carbohydrates": 7.7
+      },
+      "manufacturer": {
+        "name": "НПО «Максимова, Кудрявцев и Гусева»",
+        "country": "Россия",
+        "website": "https://burov.net",
+        "inn": "2681948464"
+      }
+    },
+    {
+      "product_id": "prd-1012",
+      "name": "Основание",
+      "category": "🥛 Молочные продукты",
+      "quantity": 4,
+      "unit": "шт",
+      "price_per_unit": 171.88,
+      "total_price": 687.52,
+      "kbju": {
+        "calories": 145.7,
+        "protein": 11.3,
+        "fat": 4.3,
+        "carbohydrates": 10.1
+      },
+      "manufacturer": {
+        "name": "Уваров Инк",
+        "country": "Россия",
+        "website": "https://rao.ru",
+        "inn": "4118233430"
+      }
+    }
+  ],
+  "total_amount": 910.26,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "г. Томари",
+    "street": "ул. Кутузова",
+    "house": "635",
+    "apartment": "51",
+    "postal_code": "271728"
+  },
+  "purchase_datetime": "2025-06-12T23:41:54.566664"
+}

@@ -1,0 +1,36 @@
+{
+  "customer_id": "cus-1009",
+  "first_name": "Алексей",
+  "last_name": "Бирюкова",
+  "email": "glafira1994@example.com",
+  "phone": "+7 (365) 769-8649",
+  "birth_date": "1969-09-13",
+  "gender": "female",
+  "registration_date": "2025-08-27T23:41:54.498979",
+  "is_loyalty_member": true,
+  "loyalty_card_number": "LOYAL-D7D73E3D3F",
+  "purchase_location": {
+    "country": "Россия",
+    "city": "ст. Снежинск",
+    "street": "алл. Кирпичная",
+    "house": "11",
+    "postal_code": "764344",
+    "coordinates": {
+      "latitude": 9.0973155,
+      "longitude": 134.371614
+    }
+  },
+  "delivery_address": {
+    "country": "Россия",
+    "city": "ст. Снежинск",
+    "street": "пр. Степана Разина",
+    "house": "644",
+    "apartment": "96",
+    "postal_code": "131143"
+  },
+  "preferences": {
+    "preferred_language": "ru",
+    "preferred_payment_method": "cash",
+    "receive_promotions": true
+  }
+}

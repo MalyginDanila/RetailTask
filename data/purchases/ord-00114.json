@@ -1,0 +1,59 @@
+{
+  "purchase_id": "ord-00114",
+  "customer": {
+    "customer_id": "cus-1020",
+    "first_name": "Валерия",
+    "last_name": "Евсеева"
+  },
+  "store": {
+    "store_id": "store-008",
+    "store_name": "Большая Пикча — Магазин на ш. Восьмого Марта",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "г. Кизилюрт",
+      "street": "ул. Мостовая",
+      "house": "802",
+      "postal_code": "205771",
+      "coordinates": {
+        "latitude": 1.6638635,
+        "longitude": 132.360023
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1004",
+      "name": "Июнь",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 298.74,
+      "total_price": 896.22,
+      "kbju": {
+        "calories": 159.5,
+        "protein": 13.0,
+        "fat": 0.2,
+        "carbohydrates": 4.7
+      },
+      "manufacturer": {
+        "name": "РАО «Назаров Суворов»",
+        "country": "Россия",
+        "website": "https://tatenergosbit.edu",
+        "inn": "9987172661"
+      }
+    }
+  ],
+  "total_amount": 896.22,
+  "payment_method": "cash",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "к. Печора",
+    "street": "алл. Вишневая",
+    "house": "3",
+    "apartment": "34",
+    "postal_code": "142891"
+  },
+  "purchase_datetime": "2025-08-06T23:41:54.565663"
+}

@@ -1,0 +1,59 @@
+{
+  "purchase_id": "ord-00165",
+  "customer": {
+    "customer_id": "cus-1001",
+    "first_name": "Олимпий",
+    "last_name": "Андреев"
+  },
+  "store": {
+    "store_id": "store-035",
+    "store_name": "Маленькая Пикча — Магазин на алл. Речная",
+    "store_network": "Маленькая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "г. Курск",
+      "street": "ул. Войкова",
+      "house": "99",
+      "postal_code": "675470",
+      "coordinates": {
+        "latitude": 2.300757,
+        "longitude": -157.630499
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1007",
+      "name": "Бровь",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 83.04,
+      "total_price": 249.12,
+      "kbju": {
+        "calories": 98.8,
+        "protein": 11.8,
+        "fat": 5.0,
+        "carbohydrates": 40.3
+      },
+      "manufacturer": {
+        "name": "АО «Аксенова-Бобров»",
+        "country": "Россия",
+        "website": "https://ip.com",
+        "inn": "4772789015"
+      }
+    }
+  ],
+  "total_amount": 249.12,
+  "payment_method": "cash",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "с. Астрахань",
+    "street": "ш. Панфилова",
+    "house": "24",
+    "apartment": "45",
+    "postal_code": "508325"
+  },
+  "purchase_datetime": "2025-07-23T23:41:54.588663"
+}

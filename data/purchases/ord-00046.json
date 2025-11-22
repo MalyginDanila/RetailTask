@@ -1,0 +1,59 @@
+{
+  "purchase_id": "ord-00046",
+  "customer": {
+    "customer_id": "cus-1028",
+    "first_name": "Никифор",
+    "last_name": "Никонов"
+  },
+  "store": {
+    "store_id": "store-007",
+    "store_name": "Большая Пикча — Магазин на алл. Энгельса",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "клх Тура",
+      "street": "наб. Гончарова",
+      "house": "48",
+      "postal_code": "630063",
+      "coordinates": {
+        "latitude": 18.044341,
+        "longitude": -108.614589
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1012",
+      "name": "Основание",
+      "category": "🥛 Молочные продукты",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 171.88,
+      "total_price": 343.76,
+      "kbju": {
+        "calories": 145.7,
+        "protein": 11.3,
+        "fat": 4.3,
+        "carbohydrates": 10.1
+      },
+      "manufacturer": {
+        "name": "Уваров Инк",
+        "country": "Россия",
+        "website": "https://rao.ru",
+        "inn": "4118233430"
+      }
+    }
+  ],
+  "total_amount": 343.76,
+  "payment_method": "card",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "д. Шенкурск",
+    "street": "пер. Веселый",
+    "house": "92",
+    "apartment": "39",
+    "postal_code": "355796"
+  },
+  "purchase_datetime": "2025-08-24T23:41:54.535637"
+}

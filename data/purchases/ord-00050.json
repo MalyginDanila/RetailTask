@@ -1,0 +1,80 @@
+{
+  "purchase_id": "ord-00050",
+  "customer": {
+    "customer_id": "cus-1004",
+    "first_name": "Анастасия",
+    "last_name": "Щукина"
+  },
+  "store": {
+    "store_id": "store-038",
+    "store_name": "Маленькая Пикча — Магазин на наб. Горького",
+    "store_network": "Маленькая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "д. Кедровый",
+      "street": "алл. Советов",
+      "house": "410",
+      "postal_code": "903354",
+      "coordinates": {
+        "latitude": -74.625605,
+        "longitude": 85.002637
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1003",
+      "name": "Тяжелый",
+      "category": "🥛 Молочные продукты",
+      "quantity": 5,
+      "unit": "шт",
+      "price_per_unit": 278.85,
+      "total_price": 1394.25,
+      "kbju": {
+        "calories": 200.0,
+        "protein": 17.7,
+        "fat": 5.5,
+        "carbohydrates": 24.0
+      },
+      "manufacturer": {
+        "name": "ЗАО «Давыдов, Симонов и Соколова»",
+        "country": "Россия",
+        "website": "https://npo.info",
+        "inn": "9405013144"
+      }
+    },
+    {
+      "product_id": "prd-1000",
+      "name": "Добиться",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 4,
+      "unit": "шт",
+      "price_per_unit": 268.18,
+      "total_price": 1072.72,
+      "kbju": {
+        "calories": 85.4,
+        "protein": 1.0,
+        "fat": 4.1,
+        "carbohydrates": 23.4
+      },
+      "manufacturer": {
+        "name": "ОАО «Комиссарова»",
+        "country": "Россия",
+        "website": "https://ip.edu",
+        "inn": "6931536406"
+      }
+    }
+  ],
+  "total_amount": 2466.97,
+  "payment_method": "cash",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "д. Галич",
+    "street": "пр. Ленский",
+    "house": "54",
+    "apartment": "42",
+    "postal_code": "604328"
+  },
+  "purchase_datetime": "2025-07-24T23:41:54.537637"
+}

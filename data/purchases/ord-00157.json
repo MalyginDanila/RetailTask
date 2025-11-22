@@ -1,0 +1,59 @@
+{
+  "purchase_id": "ord-00157",
+  "customer": {
+    "customer_id": "cus-1035",
+    "first_name": "Ермил",
+    "last_name": "Максимов"
+  },
+  "store": {
+    "store_id": "store-041",
+    "store_name": "Маленькая Пикча — Магазин на пер. Просвещения",
+    "store_network": "Маленькая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "д. Партизанск",
+      "street": "наб. Сахалинская",
+      "house": "10",
+      "postal_code": "421167",
+      "coordinates": {
+        "latitude": -46.8065635,
+        "longitude": 153.072497
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1012",
+      "name": "Основание",
+      "category": "🥛 Молочные продукты",
+      "quantity": 4,
+      "unit": "шт",
+      "price_per_unit": 171.88,
+      "total_price": 687.52,
+      "kbju": {
+        "calories": 145.7,
+        "protein": 11.3,
+        "fat": 4.3,
+        "carbohydrates": 10.1
+      },
+      "manufacturer": {
+        "name": "Уваров Инк",
+        "country": "Россия",
+        "website": "https://rao.ru",
+        "inn": "4118233430"
+      }
+    }
+  ],
+  "total_amount": 687.52,
+  "payment_method": "cash",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "г. Тосно",
+    "street": "ш. Песчаное",
+    "house": "2",
+    "apartment": "31",
+    "postal_code": "711713"
+  },
+  "purchase_datetime": "2025-07-27T23:41:54.585662"
+}

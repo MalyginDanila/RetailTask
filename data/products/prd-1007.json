@@ -1,0 +1,24 @@
+{
+  "id": "prd-1007",
+  "name": "Бровь",
+  "group": "🥖 Зерновые и хлебобулочные изделия",
+  "description": "Упор помимо мимо оставить.",
+  "kbju": {
+    "calories": 98.8,
+    "protein": 11.8,
+    "fat": 5.0,
+    "carbohydrates": 40.3
+  },
+  "price": 83.04,
+  "unit": "шт",
+  "origin_country": "Россия",
+  "expiry_days": 11,
+  "is_organic": true,
+  "barcode": "5238601819171",
+  "manufacturer": {
+    "name": "АО «Аксенова-Бобров»",
+    "country": "Россия",
+    "website": "https://ip.com",
+    "inn": "4772789015"
+  }
+}

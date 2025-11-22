@@ -1,0 +1,24 @@
+{
+  "id": "prd-1015",
+  "name": "Мальчишка",
+  "group": "🍏 Фрукты и ягоды",
+  "description": "Граница увеличиваться новый угодный набор.",
+  "kbju": {
+    "calories": 230.6,
+    "protein": 12.4,
+    "fat": 4.9,
+    "carbohydrates": 19.9
+  },
+  "price": 51.88,
+  "unit": "шт",
+  "origin_country": "Россия",
+  "expiry_days": 16,
+  "is_organic": true,
+  "barcode": "9666677076581",
+  "manufacturer": {
+    "name": "Тетерин и партнеры",
+    "country": "Россия",
+    "website": "https://mosmetrostro.biz",
+    "inn": "9089425727"
+  }
+}

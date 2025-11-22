@@ -1,0 +1,36 @@
+{
+  "customer_id": "cus-1006",
+  "first_name": "Эммануил",
+  "last_name": "Анисимов",
+  "email": "marian_46@example.com",
+  "phone": "8 246 853 3380",
+  "birth_date": "2005-02-03",
+  "gender": "female",
+  "registration_date": "2025-08-27T23:41:54.497980",
+  "is_loyalty_member": true,
+  "loyalty_card_number": "LOYAL-F624AEF0F0",
+  "purchase_location": {
+    "country": "Россия",
+    "city": "клх Тура",
+    "street": "наб. Гончарова",
+    "house": "48",
+    "postal_code": "630063",
+    "coordinates": {
+      "latitude": 18.044341,
+      "longitude": -108.614589
+    }
+  },
+  "delivery_address": {
+    "country": "Россия",
+    "city": "клх Тура",
+    "street": "бул. Макарова",
+    "house": "60",
+    "apartment": "31",
+    "postal_code": "540210"
+  },
+  "preferences": {
+    "preferred_language": "ru",
+    "preferred_payment_method": "card",
+    "receive_promotions": true
+  }
+}

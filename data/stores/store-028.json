@@ -1,0 +1,39 @@
+{
+  "store_id": "store-028",
+  "store_name": "Большая Пикча — Магазин на алл. Сахалинская",
+  "store_network": "Большая Пикча",
+  "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+  "type": "offline",
+  "categories": [
+    "🥖 Зерновые и хлебобулочные изделия",
+    "🥩 Мясо, рыба, яйца и бобовые",
+    "🥛 Молочные продукты",
+    "🍏 Фрукты и ягоды",
+    "🥦 Овощи и зелень"
+  ],
+  "manager": {
+    "name": "Баранов Спартак Артурович",
+    "phone": "8 (890) 191-0252",
+    "email": "david_1991@example.org"
+  },
+  "location": {
+    "country": "Россия",
+    "city": "ст. Александров Гай",
+    "street": "пер. Краснодарский",
+    "house": "9/7",
+    "postal_code": "551111",
+    "coordinates": {
+      "latitude": -58.918192,
+      "longitude": 59.77219
+    }
+  },
+  "opening_hours": {
+    "mon_fri": "09:00-21:00",
+    "sat": "10:00-20:00",
+    "sun": "10:00-18:00"
+  },
+  "accepts_online_orders": true,
+  "delivery_available": true,
+  "warehouse_connected": true,
+  "last_inventory_date": "2025-08-27"
+}

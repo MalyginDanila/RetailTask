@@ -1,0 +1,59 @@
+{
+  "purchase_id": "ord-00091",
+  "customer": {
+    "customer_id": "cus-1043",
+    "first_name": "Юрий",
+    "last_name": "Родионова"
+  },
+  "store": {
+    "store_id": "store-039",
+    "store_name": "Маленькая Пикча — Магазин на пер. Жуковского",
+    "store_network": "Маленькая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "д. Соликамск",
+      "street": "ул. Шоссейная",
+      "house": "489",
+      "postal_code": "454597",
+      "coordinates": {
+        "latitude": -21.881102,
+        "longitude": 124.949567
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1001",
+      "name": "Идея",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 5,
+      "unit": "шт",
+      "price_per_unit": 246.61,
+      "total_price": 1233.05,
+      "kbju": {
+        "calories": 283.0,
+        "protein": 19.7,
+        "fat": 2.5,
+        "carbohydrates": 6.1
+      },
+      "manufacturer": {
+        "name": "Жданов Инкорпорэйтед",
+        "country": "Россия",
+        "website": "https://rao.org",
+        "inn": "2241969306"
+      }
+    }
+  ],
+  "total_amount": 1233.05,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "д. Ребриха",
+    "street": "бул. Мельничный",
+    "house": "599",
+    "apartment": "2",
+    "postal_code": "591055"
+  },
+  "purchase_datetime": "2025-08-10T23:41:54.556662"
+}

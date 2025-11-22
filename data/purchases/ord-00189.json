@@ -1,0 +1,59 @@
+{
+  "purchase_id": "ord-00189",
+  "customer": {
+    "customer_id": "cus-1023",
+    "first_name": "Корнил",
+    "last_name": "Никонов"
+  },
+  "store": {
+    "store_id": "store-026",
+    "store_name": "Большая Пикча — Магазин на алл. Трудовая",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "г. Нефтекамск",
+      "street": "бул. Ворошилова",
+      "house": "5/5",
+      "postal_code": "275840",
+      "coordinates": {
+        "latitude": -9.4524415,
+        "longitude": 171.192204
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1008",
+      "name": "Помолчать",
+      "category": "🥦 Овощи и зелень",
+      "quantity": 5,
+      "unit": "шт",
+      "price_per_unit": 112.76,
+      "total_price": 563.8,
+      "kbju": {
+        "calories": 214.0,
+        "protein": 19.3,
+        "fat": 11.1,
+        "carbohydrates": 22.5
+      },
+      "manufacturer": {
+        "name": "ОАО «Сорокин Воронов»",
+        "country": "Россия",
+        "website": "https://ip.ru",
+        "inn": "6330685907"
+      }
+    }
+  ],
+  "total_amount": 563.8,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "ст. Моршанск",
+    "street": "бул. Речной",
+    "house": "7/9",
+    "apartment": "32",
+    "postal_code": "738651"
+  },
+  "purchase_datetime": "2025-06-11T23:41:54.600662"
+}

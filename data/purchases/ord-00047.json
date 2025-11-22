@@ -1,0 +1,59 @@
+{
+  "purchase_id": "ord-00047",
+  "customer": {
+    "customer_id": "cus-1023",
+    "first_name": "Корнил",
+    "last_name": "Никонов"
+  },
+  "store": {
+    "store_id": "store-001",
+    "store_name": "Большая Пикча — Магазин на ш. Покровское",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "ст. Сунтар",
+      "street": "ш. Приморское",
+      "house": "634",
+      "postal_code": "312213",
+      "coordinates": {
+        "latitude": -27.576079,
+        "longitude": -97.62843
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1005",
+      "name": "Выгнать",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 37.07,
+      "total_price": 111.21,
+      "kbju": {
+        "calories": 119.1,
+        "protein": 0.7,
+        "fat": 2.4,
+        "carbohydrates": 34.1
+      },
+      "manufacturer": {
+        "name": "АО «Калашникова Тетерина»",
+        "country": "Россия",
+        "website": "https://ip.biz",
+        "inn": "7593243531"
+      }
+    }
+  ],
+  "total_amount": 111.21,
+  "payment_method": "cash",
+  "is_delivery": false,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "ст. Моршанск",
+    "street": "бул. Речной",
+    "house": "7/9",
+    "apartment": "32",
+    "postal_code": "738651"
+  },
+  "purchase_datetime": "2025-06-09T23:41:54.536637"
+}

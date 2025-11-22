@@ -1,0 +1,101 @@
+{
+  "purchase_id": "ord-00166",
+  "customer": {
+    "customer_id": "cus-1004",
+    "first_name": "Анастасия",
+    "last_name": "Щукина"
+  },
+  "store": {
+    "store_id": "store-021",
+    "store_name": "Большая Пикча — Магазин на ш. Нагорное",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "к. Печора",
+      "street": "ул. Рязанская",
+      "house": "7",
+      "postal_code": "563495",
+      "coordinates": {
+        "latitude": 58.4520685,
+        "longitude": -174.683371
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1005",
+      "name": "Выгнать",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 5,
+      "unit": "шт",
+      "price_per_unit": 37.07,
+      "total_price": 185.35,
+      "kbju": {
+        "calories": 119.1,
+        "protein": 0.7,
+        "fat": 2.4,
+        "carbohydrates": 34.1
+      },
+      "manufacturer": {
+        "name": "АО «Калашникова Тетерина»",
+        "country": "Россия",
+        "website": "https://ip.biz",
+        "inn": "7593243531"
+      }
+    },
+    {
+      "product_id": "prd-1019",
+      "name": "Нажать",
+      "category": "🥩 Мясо, рыба, яйца и бобовые",
+      "quantity": 3,
+      "unit": "шт",
+      "price_per_unit": 212.0,
+      "total_price": 636.0,
+      "kbju": {
+        "calories": 83.4,
+        "protein": 18.7,
+        "fat": 11.9,
+        "carbohydrates": 46.3
+      },
+      "manufacturer": {
+        "name": "ИП «Князева, Самсонова и Тимофеева»",
+        "country": "Россия",
+        "website": "https://oao.com",
+        "inn": "4675158013"
+      }
+    },
+    {
+      "product_id": "prd-1010",
+      "name": "Спалить",
+      "category": "🥖 Зерновые и хлебобулочные изделия",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 91.37,
+      "total_price": 182.74,
+      "kbju": {
+        "calories": 292.4,
+        "protein": 18.1,
+        "fat": 5.4,
+        "carbohydrates": 10.1
+      },
+      "manufacturer": {
+        "name": "ИП «Якушева, Уварова и Кириллова»",
+        "country": "Россия",
+        "website": "https://ooo.com",
+        "inn": "6445802880"
+      }
+    }
+  ],
+  "total_amount": 1004.09,
+  "payment_method": "cash",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "д. Галич",
+    "street": "пр. Ленский",
+    "house": "54",
+    "apartment": "42",
+    "postal_code": "604328"
+  },
+  "purchase_datetime": "2025-06-02T23:41:54.588663"
+}

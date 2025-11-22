@@ -1,0 +1,59 @@
+{
+  "purchase_id": "ord-00024",
+  "customer": {
+    "customer_id": "cus-1009",
+    "first_name": "Алексей",
+    "last_name": "Бирюкова"
+  },
+  "store": {
+    "store_id": "store-002",
+    "store_name": "Большая Пикча — Магазин на бул. Огородный",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "с. Астрахань",
+      "street": "ул. Партизанская",
+      "house": "3",
+      "postal_code": "764561",
+      "coordinates": {
+        "latitude": 78.5301425,
+        "longitude": 70.89821
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1004",
+      "name": "Июнь",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 2,
+      "unit": "шт",
+      "price_per_unit": 298.74,
+      "total_price": 597.48,
+      "kbju": {
+        "calories": 159.5,
+        "protein": 13.0,
+        "fat": 0.2,
+        "carbohydrates": 4.7
+      },
+      "manufacturer": {
+        "name": "РАО «Назаров Суворов»",
+        "country": "Россия",
+        "website": "https://tatenergosbit.edu",
+        "inn": "9987172661"
+      }
+    }
+  ],
+  "total_amount": 597.48,
+  "payment_method": "card",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "ст. Снежинск",
+    "street": "пр. Степана Разина",
+    "house": "644",
+    "apartment": "96",
+    "postal_code": "131143"
+  },
+  "purchase_datetime": "2025-07-10T23:41:54.526639"
+}

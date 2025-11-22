@@ -1,0 +1,36 @@
+{
+  "customer_id": "cus-1035",
+  "first_name": "Ермил",
+  "last_name": "Максимов",
+  "email": "noskovtvorimir@example.org",
+  "phone": "+79875315950",
+  "birth_date": "1974-01-13",
+  "gender": "male",
+  "registration_date": "2025-08-27T23:41:54.511979",
+  "is_loyalty_member": true,
+  "loyalty_card_number": "LOYAL-B2F4B3E123",
+  "purchase_location": {
+    "country": "Россия",
+    "city": "г. Тосно",
+    "street": "пр. Коммуны",
+    "house": "61",
+    "postal_code": "729340",
+    "coordinates": {
+      "latitude": -81.8197575,
+      "longitude": 147.628444
+    }
+  },
+  "delivery_address": {
+    "country": "Россия",
+    "city": "г. Тосно",
+    "street": "ш. Песчаное",
+    "house": "2",
+    "apartment": "31",
+    "postal_code": "711713"
+  },
+  "preferences": {
+    "preferred_language": "ru",
+    "preferred_payment_method": "card",
+    "receive_promotions": false
+  }
+}

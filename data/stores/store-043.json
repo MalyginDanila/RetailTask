@@ -1,0 +1,39 @@
+{
+  "store_id": "store-043",
+  "store_name": "Маленькая Пикча — Магазин на пер. Кузнечный",
+  "store_network": "Маленькая Пикча",
+  "store_type_description": "Магазин у дома менее 100 кв.м. Входит в сеть из 15 магазинов.",
+  "type": "offline",
+  "categories": [
+    "🥖 Зерновые и хлебобулочные изделия",
+    "🥩 Мясо, рыба, яйца и бобовые",
+    "🥛 Молочные продукты",
+    "🍏 Фрукты и ягоды",
+    "🥦 Овощи и зелень"
+  ],
+  "manager": {
+    "name": "Наталья Рубеновна Николаева",
+    "phone": "80407810108",
+    "email": "nifontknjazev@example.net"
+  },
+  "location": {
+    "country": "Россия",
+    "city": "ст. Терскол",
+    "street": "ш. З.Космодемьянской",
+    "house": "1/3",
+    "postal_code": "872908",
+    "coordinates": {
+      "latitude": 30.8174485,
+      "longitude": 28.861658
+    }
+  },
+  "opening_hours": {
+    "mon_fri": "09:00-21:00",
+    "sat": "10:00-20:00",
+    "sun": "10:00-18:00"
+  },
+  "accepts_online_orders": true,
+  "delivery_available": true,
+  "warehouse_connected": true,
+  "last_inventory_date": "2025-08-27"
+}

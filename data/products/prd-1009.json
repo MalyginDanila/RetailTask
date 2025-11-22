@@ -1,0 +1,24 @@
+{
+  "id": "prd-1009",
+  "name": "Дальний",
+  "group": "🥛 Молочные продукты",
+  "description": "Инфекция второй костер.",
+  "kbju": {
+    "calories": 76.2,
+    "protein": 4.8,
+    "fat": 14.9,
+    "carbohydrates": 7.7
+  },
+  "price": 111.37,
+  "unit": "шт",
+  "origin_country": "Россия",
+  "expiry_days": 20,
+  "is_organic": false,
+  "barcode": "5581531931155",
+  "manufacturer": {
+    "name": "НПО «Максимова, Кудрявцев и Гусева»",
+    "country": "Россия",
+    "website": "https://burov.net",
+    "inn": "2681948464"
+  }
+}

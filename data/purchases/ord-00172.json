@@ -1,0 +1,59 @@
+{
+  "purchase_id": "ord-00172",
+  "customer": {
+    "customer_id": "cus-1030",
+    "first_name": "Ратмир",
+    "last_name": "Гущин"
+  },
+  "store": {
+    "store_id": "store-020",
+    "store_name": "Большая Пикча — Магазин на наб. Высоковольтная",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "ст. Печенга",
+      "street": "наб. Сахалинская",
+      "house": "24",
+      "postal_code": "041632",
+      "coordinates": {
+        "latitude": -61.78412,
+        "longitude": 121.602396
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1017",
+      "name": "Хлеб",
+      "category": "🍏 Фрукты и ягоды",
+      "quantity": 4,
+      "unit": "шт",
+      "price_per_unit": 182.36,
+      "total_price": 729.44,
+      "kbju": {
+        "calories": 210.1,
+        "protein": 1.9,
+        "fat": 11.2,
+        "carbohydrates": 8.9
+      },
+      "manufacturer": {
+        "name": "ООО «Виноградов, Куликов и Носков»",
+        "country": "Россия",
+        "website": "https://kastorama.net",
+        "inn": "7465522321"
+      }
+    }
+  ],
+  "total_amount": 729.44,
+  "payment_method": "cash",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "клх Тымовское",
+    "street": "алл. Труда",
+    "house": "24",
+    "apartment": "3",
+    "postal_code": "383577"
+  },
+  "purchase_datetime": "2025-06-22T23:41:54.592665"
+}

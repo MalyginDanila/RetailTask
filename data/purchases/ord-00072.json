@@ -1,0 +1,59 @@
+{
+  "purchase_id": "ord-00072",
+  "customer": {
+    "customer_id": "cus-1000",
+    "first_name": "Аверкий",
+    "last_name": "Михеева"
+  },
+  "store": {
+    "store_id": "store-012",
+    "store_name": "Большая Пикча — Магазин на пр. Совхозный",
+    "store_network": "Большая Пикча",
+    "location": {
+      "country": "Россия",
+      "city": "п. Балашов",
+      "street": "бул. Флотский",
+      "house": "876",
+      "postal_code": "845739",
+      "coordinates": {
+        "latitude": -57.6471125,
+        "longitude": -103.315927
+      }
+    }
+  },
+  "items": [
+    {
+      "product_id": "prd-1003",
+      "name": "Тяжелый",
+      "category": "🥛 Молочные продукты",
+      "quantity": 4,
+      "unit": "шт",
+      "price_per_unit": 278.85,
+      "total_price": 1115.4,
+      "kbju": {
+        "calories": 200.0,
+        "protein": 17.7,
+        "fat": 5.5,
+        "carbohydrates": 24.0
+      },
+      "manufacturer": {
+        "name": "ЗАО «Давыдов, Симонов и Соколова»",
+        "country": "Россия",
+        "website": "https://npo.info",
+        "inn": "9405013144"
+      }
+    }
+  ],
+  "total_amount": 1115.4,
+  "payment_method": "card",
+  "is_delivery": true,
+  "delivery_address": {
+    "country": "Россия",
+    "city": "ст. Сунтар",
+    "street": "алл. Коминтерна",
+    "house": "37",
+    "apartment": "34",
+    "postal_code": "775802"
+  },
+  "purchase_datetime": "2025-08-03T23:41:54.547239"
+}

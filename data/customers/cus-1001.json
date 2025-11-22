@@ -1,0 +1,36 @@
+{
+  "customer_id": "cus-1001",
+  "first_name": "Олимпий",
+  "last_name": "Андреев",
+  "email": "fortunat59@example.org",
+  "phone": "+7 061 702 68 10",
+  "birth_date": "1974-05-28",
+  "gender": "male",
+  "registration_date": "2025-08-27T23:41:54.494979",
+  "is_loyalty_member": true,
+  "loyalty_card_number": "LOYAL-7A66629FB6",
+  "purchase_location": {
+    "country": "Россия",
+    "city": "с. Астрахань",
+    "street": "ул. Партизанская",
+    "house": "3",
+    "postal_code": "764561",
+    "coordinates": {
+      "latitude": 78.5301425,
+      "longitude": 70.89821
+    }
+  },
+  "delivery_address": {
+    "country": "Россия",
+    "city": "с. Астрахань",
+    "street": "ш. Панфилова",
+    "house": "24",
+    "apartment": "45",
+    "postal_code": "508325"
+  },
+  "preferences": {
+    "preferred_language": "ru",
+    "preferred_payment_method": "cash",
+    "receive_promotions": false
+  }
+}

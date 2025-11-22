@@ -1,0 +1,39 @@
+{
+  "store_id": "store-006",
+  "store_name": "Большая Пикча — Магазин на бул. Машиностроителей",
+  "store_network": "Большая Пикча",
+  "store_type_description": "Супермаркет более 200 кв.м. Входит в сеть из 30 магазинов.",
+  "type": "offline",
+  "categories": [
+    "🥖 Зерновые и хлебобулочные изделия",
+    "🥩 Мясо, рыба, яйца и бобовые",
+    "🥛 Молочные продукты",
+    "🍏 Фрукты и ягоды",
+    "🥦 Овощи и зелень"
+  ],
+  "manager": {
+    "name": "Устинова Любовь Вячеславовна",
+    "phone": "+7 259 116 1788",
+    "email": "arefi_2012@example.net"
+  },
+  "location": {
+    "country": "Россия",
+    "city": "д. Печора",
+    "street": "пер. Космодемьянской",
+    "house": "6/6",
+    "postal_code": "526189",
+    "coordinates": {
+      "latitude": 44.1952035,
+      "longitude": 35.33881
+    }
+  },
+  "opening_hours": {
+    "mon_fri": "09:00-21:00",
+    "sat": "10:00-20:00",
+    "sun": "10:00-18:00"
+  },
+  "accepts_online_orders": true,
+  "delivery_available": true,
+  "warehouse_connected": false,
+  "last_inventory_date": "2025-08-27"
+}
