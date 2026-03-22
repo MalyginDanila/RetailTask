@@ -1,0 +1,7 @@
+apiVersion: storage.k8s.io/v1
+kind: StorageClass
+metadata:
+  name: clickhouse-storage
+provisioner: kubernetes.io/no-provisioner  # Замените на ваш CSI driver
+reclaimPolicy: Retain
+volumeBindingMode: WaitForFirstConsumer
