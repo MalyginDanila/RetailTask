@@ -23,6 +23,8 @@ services:
       - "2181:2181"
     environment:
       ZOOKEEPER_CLIENT_PORT: 2181
+    volumes:
+      - zookeeper_data:/var/lib/zookeeper/data
     networks:
       - retail_network
 
@@ -36,6 +38,8 @@ services:
       KAFKA_ZOOKEEPER_CONNECT: zookeeper:2181
       KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://localhost:9092
       KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+    volumes:
+      - kafka_data:/var/lib/kafka/data
     networks:
       - retail_network
     healthcheck:
@@ -51,10 +55,12 @@ services:
       - "3000:3000"
     environment:
       GF_SECURITY_ADMIN_PASSWORD: admin
-      GF_INSTALL_PLUGINS: grafana-clock-panel,grafana-simple-json-datasource
+      GF_INSTALL_PLUGINS: grafana-clock-panel,grafana-clickhouse-datasource
     volumes:
       - grafana_data:/var/lib/grafana
       - ./config/grafana_datasource.yml:/etc/grafana/provisioning/datasources/datasource.yml
+      - ./config/grafana_dashboards.yml:/etc/grafana/provisioning/dashboards/dashboards.yml
+      - ./config/dashboards:/var/lib/grafana/dashboards
     depends_on:
       - clickhouse
     networks:
@@ -87,3 +93,7 @@ services:
   
 volumes:
   mongodb_data:
+  kafka_data:
+  zookeeper_data:
+  clickhouse_data:
+  grafana_data:

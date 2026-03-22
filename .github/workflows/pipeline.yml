@@ -1,0 +1,371 @@
+name: Retail Pipeline CI/CD
+
+on:
+  push:
+    branches: [main, downloadData]
+  pull_request:
+    branches: [main]
+
+env:
+  PYTHON_VERSION: "3.11"
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Pipeline stages:
+#   lint → test → integration → deploy (main only)
+# ─────────────────────────────────────────────────────────────────────────────
+
+jobs:
+
+  # ───────────────────────────────────────────────
+  # Stage 1: Lint
+  # ───────────────────────────────────────────────
+  lint:
+    name: Lint
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+
+      - name: Install linter
+        run: pip install ruff==0.4.4
+
+      - name: Lint Python scripts (ruff)
+        # E/F — pycodestyle + pyflakes errors; E501 ignored (long lines acceptable)
+        # F401 ignored — known unused datetime imports in kafkaConsumer.py / alerts.py
+        run: |
+          ruff check scripts/ \
+            --select E,F,W \
+            --ignore E501,F401 \
+            --output-format github
+
+      - name: Verify all SQL schema files exist
+        run: |
+          for f in \
+            scripts_sql/raw.sql \
+            scripts_sql/mart.sql \
+            scripts_sql/etl.sql \
+            scripts_sql/monitoring.sql; do
+            [ -f "$f" ] || { echo "::error::Missing SQL file: $f"; exit 1; }
+          done
+          echo "All SQL files present."
+
+  # ───────────────────────────────────────────────
+  # Stage 2: Unit Tests
+  # ───────────────────────────────────────────────
+  test:
+    name: Unit Tests
+    runs-on: ubuntu-latest
+    needs: lint
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+
+      - name: Install Python dependencies
+        run: |
+          pip install \
+            pymongo==4.6.3 \
+            kafka-python==2.0.2 \
+            clickhouse-driver==0.2.9 \
+            requests==2.31.0 \
+            python-dotenv==1.0.1 \
+            pytest==8.2.0 \
+            pytest-cov==5.0.0
+
+      - name: Run unit tests
+        run: |
+          pytest tests/ -v --tb=short \
+            --cov=scripts \
+            --cov-report=xml \
+            --cov-report=term-missing
+
+      - name: Upload coverage report
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: coverage-report
+          path: coverage.xml
+
+  # ───────────────────────────────────────────────
+  # Stage 3: Integration Tests
+  # ───────────────────────────────────────────────
+  integration:
+    name: Integration Tests
+    runs-on: ubuntu-latest
+    needs: test
+
+    steps:
+      - uses: actions/checkout@v4
+
+      # Python scripts run on the host → use localhost for all services
+      - name: Create CI .env
+        run: |
+          cat > .env << 'EOF'
+          KAFKA_BOOTSTRAP=localhost:9092
+          MONGO_URI=mongodb://localhost:27017/
+          MONGO_DB=admin
+          CLICKHOUSE_HOST=localhost
+          CLICKHOUSE_PORT=9000
+          CLICKHOUSE_USER=default
+          CLICKHOUSE_PASSWORD=password
+          TELEGRAM_BOT_TOKEN=ci_stub_token
+          TELEGRAM_CHAT_ID=0
+          DATA_DIR=./data
+          LOG_LEVEL=INFO
+          EOF
+
+      - name: Start infrastructure (without Grafana)
+        run: docker compose up -d mongo zookeeper kafka clickhouse
+
+      - name: Wait for ClickHouse
+        run: |
+          echo "Waiting for ClickHouse..."
+          for i in $(seq 1 40); do
+            curl -sf http://localhost:8123/ping && { echo "ClickHouse ready."; break; }
+            echo "  attempt $i/40..."; sleep 3
+          done
+
+      - name: Wait for MongoDB
+        run: |
+          echo "Waiting for MongoDB..."
+          for i in $(seq 1 30); do
+            docker compose exec -T mongo \
+              mongosh --quiet --eval "db.runCommand('ping').ok" 2>/dev/null \
+              && { echo "MongoDB ready."; break; }
+            echo "  attempt $i/30..."; sleep 2
+          done
+
+      - name: Wait for Kafka
+        # Kafka + ZooKeeper need extra warm-up time
+        run: |
+          echo "Waiting for Kafka..."
+          for i in $(seq 1 30); do
+            docker compose exec -T kafka \
+              kafka-broker-api-versions.sh --bootstrap-server kafka:9092 \
+              > /dev/null 2>&1 && { echo "Kafka ready."; break; }
+            echo "  attempt $i/30..."; sleep 3
+          done
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+
+      - name: Install Python dependencies
+        run: |
+          pip install \
+            pymongo==4.6.3 \
+            kafka-python==2.0.2 \
+            clickhouse-driver==0.2.9 \
+            requests==2.31.0 \
+            python-dotenv==1.0.1
+
+      # ── Apply schemas in correct order ────────────────────────
+      - name: Apply SQL schemas to ClickHouse
+        run: |
+          apply_sql() {
+            echo "Applying $1..."
+            RESULT=$(curl -s -w "\n%{http_code}" -u default:password \
+              http://localhost:8123/ --data-binary @"$1")
+            HTTP_CODE=$(echo "$RESULT" | tail -1)
+            BODY=$(echo "$RESULT" | head -n -1)
+            if [ "$HTTP_CODE" != "200" ]; then
+              echo "::error::Failed to apply $1 (HTTP $HTTP_CODE): $BODY"
+              exit 1
+            fi
+          }
+          apply_sql scripts_sql/raw.sql
+          apply_sql scripts_sql/mart.sql
+          apply_sql scripts_sql/etl.sql
+          apply_sql scripts_sql/monitoring.sql
+          echo "All SQL schemas applied."
+
+      - name: Verify ClickHouse tables created
+        run: |
+          TABLES=$(curl -s -u default:password \
+            "http://localhost:8123/?query=SELECT+name+FROM+system.tables+WHERE+database+IN+('pickcha_raw','pickcha_mart')+ORDER+BY+name")
+          echo "Tables: $TABLES"
+          for t in customers_raw products_raw purchases_raw stores_raw \
+                   customers_mart products_mart purchases_mart stores_mart; do
+            echo "$TABLES" | grep -q "$t" \
+              || { echo "::error::Table $t was not created"; exit 1; }
+          done
+          echo "All expected tables present."
+
+      # ── MongoDB ───────────────────────────────────────────────
+      - name: Load JSON data into MongoDB
+        run: python scripts/updateMongo.py
+
+      - name: Verify MongoDB collections populated
+        run: |
+          for col in customers products purchases stores; do
+            COUNT=$(docker compose exec -T mongo \
+              mongosh --quiet --eval \
+              "db.getSiblingDB('admin')['$col'].countDocuments()")
+            echo "  $col: $COUNT documents"
+            [ "$COUNT" -gt 0 ] \
+              || { echo "::error::MongoDB collection '$col' is empty"; exit 1; }
+          done
+
+      # ── Kafka Producer ────────────────────────────────────────
+      - name: Run Kafka Producer
+        run: python scripts/kafkaProducer.py
+
+      - name: Verify Kafka topics exist
+        run: |
+          TOPICS=$(docker compose exec -T kafka \
+            kafka-topics.sh --bootstrap-server kafka:9092 --list)
+          echo "Kafka topics: $TOPICS"
+          for topic in mongo_customers mongo_products mongo_purchases mongo_stores; do
+            echo "$TOPICS" | grep -q "$topic" \
+              || { echo "::error::Kafka topic '$topic' missing"; exit 1; }
+          done
+
+      # ── Kafka Consumer → ClickHouse RAW ──────────────────────
+      - name: Run Kafka Consumer (45 s window)
+        # Consumer is a long-running process; 45 s is enough to drain all topics.
+        # Exit code 124 = timeout (expected); other non-zero codes = real error.
+        run: |
+          timeout 45 python scripts/kafkaConsumer.py
+          EXIT=$?
+          [ $EXIT -eq 0 ] || [ $EXIT -eq 124 ] \
+            || { echo "::error::kafkaConsumer.py exited with $EXIT"; exit 1; }
+
+      # ── Verify RAW layer ──────────────────────────────────────
+      - name: Verify pickcha_raw tables populated
+        run: |
+          for table in customers_raw products_raw purchases_raw stores_raw; do
+            COUNT=$(curl -s -u default:password \
+              "http://localhost:8123/?query=SELECT+count()+FROM+pickcha_raw.$table" \
+              | tr -d '[:space:]')
+            echo "  pickcha_raw.$table: $COUNT rows"
+            [ "$COUNT" -gt 0 ] \
+              || { echo "::error::pickcha_raw.$table is empty after consumer run"; exit 1; }
+          done
+
+      # ── Verify MART layer (materialized views) ────────────────
+      - name: Verify pickcha_mart tables populated
+        run: |
+          for table in customers_mart products_mart stores_mart; do
+            COUNT=$(curl -s -u default:password \
+              "http://localhost:8123/?query=SELECT+count()+FROM+pickcha_mart.$table" \
+              | tr -d '[:space:]')
+            echo "  pickcha_mart.$table: $COUNT rows"
+            [ "$COUNT" -gt 0 ] \
+              || { echo "::error::pickcha_mart.$table empty — check materialized views"; exit 1; }
+          done
+
+      # ── Collect logs on failure ───────────────────────────────
+      - name: Collect service logs on failure
+        if: failure()
+        run: |
+          docker compose logs --no-color kafka      > /tmp/kafka.log      2>&1 || true
+          docker compose logs --no-color clickhouse > /tmp/clickhouse.log 2>&1 || true
+          docker compose logs --no-color mongo      > /tmp/mongo.log      2>&1 || true
+
+      - name: Upload failure logs
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: failure-logs
+          path: /tmp/*.log
+
+  # ───────────────────────────────────────────────
+  # Stage 4: Deploy to Kubernetes
+  # Runs only on push to main after all tests pass.
+  # Requires secret KUBE_CONFIG (base64-encoded kubeconfig).
+  # ───────────────────────────────────────────────
+  deploy:
+    name: Deploy to Kubernetes
+    runs-on: ubuntu-latest
+    needs: integration
+    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    environment: production
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install kubectl
+        uses: azure/setup-kubectl@v4
+        with:
+          version: "v1.29.0"
+
+      - name: Configure kubeconfig
+        run: |
+          mkdir -p ~/.kube
+          echo "${{ secrets.KUBE_CONFIG }}" | base64 -d > ~/.kube/config
+          chmod 600 ~/.kube/config
+
+      - name: Verify cluster connection
+        run: kubectl cluster-info
+
+      # ── Namespaces first ──────────────────────────────────────
+      - name: Create namespaces
+        run: |
+          kubectl apply -f Infrastucture/Clickhouse/namespace.yaml
+          kubectl apply -f Infrastucture/Kafka/namespace.yaml
+          kubectl apply -f Infrastucture/Grafana/namespace.yaml
+          kubectl apply -f Infrastucture/Airflow/namespace.yaml
+
+      # ── ClickHouse ────────────────────────────────────────────
+      - name: Deploy ClickHouse
+        run: |
+          kubectl apply -f Infrastucture/Clickhouse/secret.yaml
+          kubectl apply -f Infrastucture/Clickhouse/config.yaml
+          kubectl apply -f Infrastucture/Clickhouse/storage.yaml
+          kubectl apply -f Infrastucture/Clickhouse/pvc.yaml
+          kubectl apply -f Infrastucture/Clickhouse/deployment.yaml
+          kubectl apply -f Infrastucture/Clickhouse/service.yaml
+
+      # ── Kafka + ZooKeeper ─────────────────────────────────────
+      - name: Deploy Kafka
+        run: |
+          kubectl apply -f Infrastucture/Kafka/zookeeper.yaml
+          kubectl apply -f Infrastucture/Kafka/kafka.yaml
+
+      # ── Grafana ───────────────────────────────────────────────
+      - name: Deploy Grafana
+        run: |
+          kubectl apply -f Infrastucture/Grafana/configmap.yaml
+          kubectl apply -f Infrastucture/Grafana/deployment.yaml
+          kubectl apply -f Infrastucture/Grafana/service.yaml
+
+      # ── Airflow ───────────────────────────────────────────────
+      - name: Deploy Airflow
+        run: |
+          kubectl apply -f Infrastucture/Airflow/secret.yaml
+          kubectl apply -f Infrastucture/Airflow/configmap.yaml
+          kubectl apply -f Infrastucture/Airflow/pvc.yaml
+          kubectl apply -f Infrastucture/Airflow/deployment.yaml
+
+      # ── Spark / Jupyter ───────────────────────────────────────
+      - name: Deploy Spark
+        run: kubectl apply -f Infrastucture/Spark/spark.yaml
+
+      # ── Wait for rollouts ─────────────────────────────────────
+      - name: Wait for ClickHouse rollout
+        run: |
+          kubectl rollout status deployment \
+            -n clickhouse --timeout=180s 2>/dev/null \
+          || kubectl rollout status statefulset \
+            -n clickhouse --timeout=180s 2>/dev/null \
+          || echo "::warning::Could not determine ClickHouse rollout status"
+
+      # ── Summary ───────────────────────────────────────────────
+      - name: Deployment summary
+        run: |
+          echo "═══════════ Namespaces ═══════════"
+          kubectl get namespaces | grep -E "clickhouse|kafka|grafana|airflow" || true
+          echo "═══════════ Pods ════════════════"
+          kubectl get pods -A | grep -E "clickhouse|kafka|grafana|airflow|spark" || true
+          echo "═══════════ Services ════════════"
+          kubectl get services -A | grep -E "clickhouse|kafka|grafana|airflow" || true

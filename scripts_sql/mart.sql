@@ -1,3 +1,6 @@
+CREATE DATABASE IF NOT EXISTS pickcha_mart;
+USE pickcha_mart;
+
 -- Таблица магазинов после очистки
 CREATE TABLE IF NOT EXISTS stores_mart (
     store_id String,
@@ -9,8 +12,8 @@ CREATE TABLE IF NOT EXISTS stores_mart (
     manager_name String,
     location_city String,
     location_street String,
-    location_coordinates_latitude Float64,
-    location_coordinates_longitude Float64,
+    location_latitude Float64,
+    location_longitude Float64,
     accepts_online_orders UInt8,
     delivery_available UInt8,
     processed_at DateTime DEFAULT now()

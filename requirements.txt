@@ -1,0 +1,9 @@
+pymongo==4.6.3
+kafka-python==2.0.2
+clickhouse-driver==0.2.9
+requests==2.31.0
+python-dotenv==1.0.1
+pyspark==3.5.1
+boto3==1.34.69
+apache-airflow==2.9.1
+pandas==2.2.2

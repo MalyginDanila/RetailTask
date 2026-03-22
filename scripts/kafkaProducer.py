@@ -1,13 +1,17 @@
 from pymongo import MongoClient
 from kafka import KafkaProducer
+from dotenv import load_dotenv
 import json
 import time
+import os
+
+load_dotenv()
 
 # Настройки
-MONGO_URI = "mongodb://localhost:27017/"
-DB_NAME = "admin"
+MONGO_URI = os.getenv('MONGO_URI', 'mongodb://localhost:27017/')
+DB_NAME = os.getenv('MONGO_DB', 'admin')
 COLLECTIONS = ["customers", "products", "purchases", "stores"]
-KAFKA_BOOTSTRAP = "localhost:9092"
+KAFKA_BOOTSTRAP = os.getenv('KAFKA_BOOTSTRAP', 'localhost:9092')
 TOPIC_PREFIX = "mongo_"
 
 # Kafka producer — сериализуем JSON, конвертируем ObjectId/datetime в строку

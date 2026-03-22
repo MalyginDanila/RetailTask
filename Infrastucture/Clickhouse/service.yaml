@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: clickhouse-service
+  namespace: clickhouse
+spec:
+  selector:
+    app: clickhouse-server
+  ports:
+  - name: http
+    port: 8123
+    targetPort: 8123
+  - name: native
+    port: 9000
+    targetPort: 9000
+  type: ClusterIP  # LoadBalancer/NodePort для внешнего доступа
